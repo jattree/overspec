@@ -307,9 +307,10 @@ To boot NextZXOS you need two files of your own, which OverSpec doesn't supply:
 - **The Next's FPGA boot ROM:** a file of exactly 8,192 bytes.
 - **A raw SD card image:** a byte-for-byte copy of a whole SD card, usually an
   `.img` file of hundreds of megabytes or more. A folder of the card's files, or a
-  ZIP of them, won't work. The System/Next distribution's emulator package includes
-  a ready-made card image, or you can make an image of your own Next's card with a
-  disk imaging tool (`dd` on Linux or a Mac, or an imaging program on Windows).
+  ZIP of them, won't work. Make one from your own Next's card with a disk imaging
+  tool (`dd` on Linux or a Mac, or an imaging program on Windows). The card image
+  in System/Next's emulator package doesn't boot this way: it is made for emulators
+  that skip the boot ROM, and the Next's own firmware can't read its file system.
 
 Then:
 
