@@ -2,100 +2,106 @@
 
 ## 0.8.20261129
 
-The Spectrum Next becomes the machine real Nexts run today, core 3.03.03 with
-its blitter, and can be the Kickstarter 3's 4 MB board. Spectrum games can be
-recorded as RZX replays, and a Spectrum replay opens and plays as a game. Saves
-and resume points from 0.7.20261122 carry over.
+OverSpec now emulates Spectrum Next core 3.03.03, including its blitter, and
+the Kickstarter 3 board's 4 MB of memory. Next timing and the Raspberry Pi
+link's pace were measured on a real Next and the Pi Zero inside it.
 
-Spectrum Next.
+Spectrum games can now be recorded as RZX replays, and existing Spectrum
+replays can be opened directly from the library.
 
-- **Measured on a real Next.** The Next's timing below was measured on a real
-  one, and the Raspberry Pi link's pace on the Pi Zero inside it, with test
-  programs written for both.
-- **Core 3.03.03 and its blitter.** A Next starts as the core real Nexts run
-  since System/Next 26.11, with the DMA working as a blitter: rectangles, fills,
-  a colour left out, and Layer 2 addressed by X and Y. `--next-core 3.02.05`
-  gives the core before it. A save keeps the core it was made on.
-- **The 4 MB board.** `--next-board 5` gives the Next an issue 5 board's 4 MB of
-  memory, as a Kickstarter 3 has.
-- **Timing as a real Next keeps it.** The DMA's prescaler, the CTC's counter as
-  a program reads it, memory contention, and a change of picture rate or timing
-  part way through now keep the time a real Next keeps, measured on one with
-  test programs. Two Z80N instructions set their flags as a real Next does:
-  ADD HL,A (and DE, BC) clears the carry, and LDWS sets the flags of ADD D,1.
-- **The NMI and Drive buttons.** F7 and F8 press the two buttons on a Next's
-  case, in a game started through NextZXOS: NextZXOS answers NMI with its menu.
-  The Next's machine page has a row for each, and also sets the picture rate
-  (50 or 60 Hz) and how fast the SD card answers.
-- **WiFi that connects every time.** A Next program's network connection could
-  fail at once, about every other time, with nothing wrong on the network.
-  GetIt's installs now finish, and a connection that is not made says why.
-- **Patches.** A .nxc patch whose build has no room for its start-up menu plays
-  without it. A patch's loading screen shows while it builds, as a Next shows
-  it, and from the right place in each copy of the game it takes, a tape kept as
-  a .tap or as a .tzx alike. A patch can say what it changes in the way the game
-  plays: Game options shows that under the switches.
+Saves and resume points from 0.7.20261122 remain compatible.
 
-Spectrum.
+### Spectrum Next
 
-- **Record a replay.** Record replay, in Picture & sound, records a game as an
-  RZX file that other Spectrum emulators play. `--record-rzx FILE` records the
-  game named on the command line from its start.
-- **Replays play as games.** Open a Spectrum game's .rzx like any game and it
-  plays through, picture and sound. Take over, or the replay's end, hands you
-  the game from that moment. Replays are a kind of their own in the library's
-  Show menu. One that cannot be played, such as an encrypted one, says why.
-- **Game details online.** Turned on in Updates, OverSpec looks up the games it
-  cannot name, sending ZXInfo only a fingerprint of each file (its MD5), and the
-  library then names them and finds their artwork. It is off until you turn it
-  on.
+- **Core 3.03.03 and blitter support.** The default Next core is now 3.03.03,
+  as supplied with System/Next 26.11. DMA blitter operations include
+  rectangles, fills, transparent colour and Layer 2 addressing by X and Y.
+  Use `--next-core 3.02.05` for the previous core. Saved states keep their
+  core version.
+- **4 MB board support.** Use `--next-board 5` to emulate an issue 5 board
+  with 4 MB of memory, as fitted to the Kickstarter 3 Next.
+- **Hardware timing measured on a real Next.** Test programs run on a real
+  Next were used to check DMA prescaling, CTC counter reads, memory
+  contention, and changes to display rate or timing part way through a
+  frame. OverSpec now follows those measurements.
+- **Z80N instruction flags corrected.** ADD HL,A and its DE and BC forms now
+  clear carry. LDWS sets flags as ADD D,1 does.
+- **NMI and Drive buttons.** F7 and F8 press the Next's case buttons. When
+  running through NextZXOS, NMI opens its menu. Both buttons are also on the
+  Next machine page, alongside display rate and SD card speed settings.
+- **Intermittent WiFi connection failures fixed.** Connections could fail
+  immediately on about every other attempt, even when the network was
+  working. GetIt installations now complete, and a failed connection reports
+  a reason.
+- **NexClash patch loading fixes.** Patches without room for their start-up
+  menu now run without it. Loading screens appear while a patch is prepared,
+  and are read from the correct place in both TAP and TZX copies of a game.
+- **Descriptions for game options.** Patches can explain what their gameplay
+  switches change. The descriptions appear beneath the switches in Game
+  options.
 
-For programmers.
+### Spectrum
 
-- **A developer guide.** DEV-GUIDE.html, beside the user guide, gathers
-  everything for people writing Spectrum and Next programs: the debugger,
-  DeZog, the MCP server, tests without a screen, and the rest.
-- **I/O watches.** The debugger stops when a port, a NextREG or a sound chip
-  register is read or written, with a condition on the value if wanted, and
-  says whether the processor, the Copper or the DMA made the access.
-- **The Next's sound taken apart.** `--sound-log FILE` lists the writes to its
-  sound with the instruction that made each, and its label or source line when
-  the program's source map or symbols are beside it.
-  `--sound-export PREFIX` writes each chip's writes as a .psg and each sound
-  source alone as a WAV.
-- **Start held.** `--stopped` holds a program at its first instruction, and
-  `--break-at ADDRESS` sets a breakpoint before anything runs. A .sym or .map
-  file beside the program gives the debugger its labels.
-- **Tests that stop where they fail.** A scenario can keep the picture and the
-  whole machine at its first failure, and `GAME --state FILE` opens the game
-  there, paused, with the debugger on F12. `--control tcp:PORT` lets a test
-  harness save and load the machine as it runs.
-- **The Pi's link at a real Pi's pace.** `--pi-speed real` slows a program
-  standing in for the Raspberry Pi to the pace of the Pi Zero inside a real
-  Next, as measured on one: the link no faster than 10 MHz, a tenth of a
-  millisecond for each transfer, and the Pi's own work taken 35 times over. The
-  link can also tell the Next's own time and take a sleep. README.txt has the
-  details.
+- **Record RZX replays.** Use Record replay in Picture & sound to record a
+  Spectrum game. From the command line, `--record-rzx FILE` records the named
+  game from start-up. The files play in other Spectrum emulators that
+  support RZX.
+- **Open RZX replays directly.** Open a Spectrum RZX file like a game to play
+  it with picture and sound. Take over at any point, or carry on playing when
+  the recording ends. Replays have their own category in the library's Show
+  menu. Recordings that cannot be played, such as encrypted ones, say why.
+- **Optional game identification.** Turn on Game details online in Updates to
+  identify unrecognised games through ZXInfo. Only each file's MD5 fingerprint
+  is sent. Matched games get names and artwork in the library. It is off by
+  default.
 
-Under the surface.
+### For programmers
 
-- A mistake in how OverSpec was started, such as a wrong option, is shown in a
-  box when it was started from a launcher or a file manager, where nothing
-  showed before.
-- The Mac and Windows builds are now tested as the Linux one is, and every game
-  in the library gives the same machine and picture on every frame of its first
-  20 seconds on all three.
-- A saved position, or a rewind, brings the sound chips back exactly as they
-  were. Since 0.7.20261122 a rising envelope came back in another form that
+- **Developer guide.** DEV-GUIDE.html brings together the documentation for
+  the debugger, DeZog, the MCP server, tests without a display and the other
+  development tools.
+- **I/O watches.** Stop on reads or writes of ports, NextREGs and sound chip
+  registers, optionally only for a given value. The debugger says whether the
+  access came from the CPU, the Copper or the DMA.
+- **Sound logging and export.** `--sound-log FILE` records sound register
+  writes and the instructions that made them, with labels or source lines
+  when symbols or a source map are available. `--sound-export PREFIX` exports
+  each chip's register writes as PSG files and each sound source as a WAV.
+- **Start paused or at a breakpoint.** `--stopped` pauses before the first
+  instruction. `--break-at ADDRESS` sets a breakpoint before anything runs.
+  Put a SYM or MAP file beside the program to load its labels.
+- **Inspect failed tests.** A test scenario can keep the screen and the whole
+  machine state at its first failure. Open that state with
+  `GAME --state FILE` to inspect it, paused; F12 opens the debugger.
+  `--control tcp:PORT` lets a test harness save and restore the machine while
+  it runs.
+- **Pi Zero timing model.** `--pi-speed real` runs a program standing in for
+  the Raspberry Pi at the pace of the Pi Zero inside a real Next, as measured
+  on one: the SPI link runs at 10 MHz at most, each byte costs 13 clock
+  periods, each transfer costs 104 microseconds, and the computing time the
+  program reports for each request is multiplied by 35, as a Pi Zero computes
+  about that much slower than a recent laptop. Time the program sleeps is not
+  multiplied. The program can also read the Next's own time over the link, to
+  keep time by the emulated machine. See README.txt for details.
+
+### Other fixes and compatibility
+
+- Invalid start-up options now show an error dialog when OverSpec is
+  launched from a file manager or launcher.
+- Mac and Windows builds now go through the same tests as Linux. Across our
+  test library, all three produce identical machine states and pictures on
+  every frame of each game's first 20 seconds.
+- Saved positions and rewind now restore the sound chips exactly. Since
+  0.7.20261122, a rising envelope could come back in a different form that
   sounded the same.
-- On a Mac with macOS 26 or later, OverSpec's icon is drawn in the system's
-  own shape, where it was shrunk into a grey box.
-- On a first start, the games that come with OverSpec are found wherever it
-  was started from. On a Mac started from a terminal, it could take the
-  home folder's Library for its games and show none.
-- Online play needs both players on this version, as with every release.
-- Next replays recorded with earlier versions may part from the recording where
-  this version's timing differs.
+- On macOS 26 and later, the application icon now uses the system's shape
+  instead of appearing inside a grey box.
+- The games that come with OverSpec are found whatever folder it was started
+  from. On a Mac started from a terminal, OverSpec could take the home
+  folder's Library for its games folder.
+- Online play needs both players on this version.
+- Next replays recorded with earlier versions may diverge where the hardware
+  timing has changed.
 
 ## 0.7.20261122
 
