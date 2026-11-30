@@ -1,323 +1,615 @@
 # OverSpec developer guide
 
-OverSpec is a player first, and under the library is a development platform for the Spectrum and the Spectrum
-Next: a debugger that shows your source, the protocols DeZog and scripts speak, an MCP server for AI agents, runs
-with no screen for tests, and ways to take a program's picture, sound and timing apart. This guide is for people
-writing Spectrum and Next programs. The [user guide](USER-GUIDE.md) covers playing.
+OverSpec includes development tools for Spectrum and Spectrum Next programs: a source-level debugger, DeZog
+support, automated tests that run without a display, hardware inspection views and an MCP server for AI agents.
+
+This guide explains how to run, debug and test your own programs. For playing games and configuring machines, see
+the [user guide](USER-GUIDE.md).
 
 ## Contents
 
-- [Running your program](#running-your-program)
-- [The debugger](#the-debugger)
-- [Break instructions](#break-instructions)
-- [DeZog](#dezog)
-- [ZRCP: ZEsarUX's remote protocol](#zrcp-zesaruxs-remote-protocol)
-- [MCP server](#mcp-server)
-- [Tests without a screen](#tests-without-a-screen)
-- [Picture, sound and timing](#picture-sound-and-timing)
-- [Serial ports and the Raspberry Pi](#serial-ports-and-the-raspberry-pi)
-- [Options for programmers](#options-for-programmers)
+1. [Quick start](#quick-start)
+2. [The debugger](#the-debugger)
+3. [DeZog](#dezog)
+4. [Automated tests](#automated-tests)
+5. [Picture, sound and profiling](#picture-sound-and-profiling)
+6. [Serial ports and the Raspberry Pi](#serial-ports-and-the-raspberry-pi)
+7. [MCP server](#mcp-server)
+8. [Numbers and expressions](#numbers-and-expressions)
+9. [ZRCP reference](#zrcp-reference)
+10. [Options for programmers](#options-for-programmers)
 
-## Running your program
+## Quick start
 
-`overspec game.nex` starts a program, as do `.sna`, `.z80`, `.szx`, `.tap`, `.tzx` and the other files the
-library plays. A `.nex` started this way runs directly, with no NextZXOS: when it opens files, it reads the folder
-it is in, and what it writes goes to `files/` in your data folder. To run it under NextZXOS from your own SD card
-image instead, see the user guide's [NextZXOS from your own card](USER-GUIDE.md#nextzxos-from-your-own-card).
+Assemble your program with a source map, then start it stopped at its first instruction:
 
-Give the debugger your source: put the `.sld` file that sjasmplus writes with `--sld` beside the program with the
-same name (`game.sld` for `game.nex`), and keep your source files where it says. With no `.sld`, a `game.sym` or
-`game.map` there (sjasmplus's `--sym`, z88dk's map) gives it your labels.
+```
+sjasmplus --sld=game.sld --sym=game.sym game.asm
+overspec game.nex --stopped
+```
 
-To have the debugger from the program's first instruction, start OverSpec with `--stopped` and the program: it
-opens stopped there. `--break-at ADDRESS` (a number, `$8000`, or one of your labels) sets a breakpoint before
-anything has run, and the debugger opens when it is met. A program started either way begins at its beginning, not
-where you left it, and your place in it is kept as it was.
+The debugger window opens showing your source, with the program counter on the first instruction. Press S to step
+one instruction, N to step over a call, F5 to run, and F12 to close the debugger and let the program run.
 
-A script can have a running OverSpec load what it has just built: see [ZRCP](#zrcp-zesaruxs-remote-protocol).
+OverSpec finds the source map by name: `game.sld` beside `game.nex`. Keep your source files where the source map
+says they are. Without a source map, `game.sym` or `game.map` beside the program (sjasmplus `--sym`, or a z88dk map
+file) gives the debugger your labels.
+
+`--break-at ADDRESS` sets a breakpoint before anything runs and lets the program run until it reaches it. The
+address is a number, `$8000`, or one of your labels, such as `--break-at main`. With `--stopped` or `--break-at` the
+program starts from the beginning, not from a resume point, and your resume point for that game is kept.
+
+`.sna`, `.z80`, `.szx`, `.tap`, `.tzx` and the other formats the library plays start the same way. A `.nex` started
+from the command line runs directly, without NextZXOS: files it opens are read from its own folder, and files it
+writes go to `files/` in your data folder. To run it under NextZXOS from your own SD card image, see
+[NextZXOS from your own card](USER-GUIDE.md#nextzxos-from-your-own-card).
+
+To have a running OverSpec load each new build, see [Loading a build from a script](#loading-a-build-from-a-script).
 
 ## The debugger
 
-Start a Spectrum or Next game and press F12. The game stops, and beside a smaller picture you see its code, its
-registers (those that changed are highlighted), the flags, the Next's memory pages, the stack, memory, the
-breakpoints and the I/O watches. The debugger shows your source where it has a source map, and the disassembly
-where it cannot, with labels and source line numbers where it has them.
+Press F12 in a Spectrum or Next game. The game stops, and beside a smaller picture you see the code, the registers
+(those that changed are highlighted), the flags, the Next's memory pages, the stack, memory, the breakpoints and the
+I/O watches. With a source map the code view shows your source; without one it shows the disassembly, with labels
+and line numbers where it has them.
 
-| Key | Does |
+| Key | Action |
 |---|---|
 | F5 or C | Run until a breakpoint |
-| S or Space | Step |
-| N | Step over a call, a restart or a repeating instruction |
-| O | Step out of the routine |
+| S or Space | Step one instruction |
+| N | Step over a CALL, RST, DJNZ, a repeating block instruction such as LDIR, or HALT |
+| O | Step out of the current routine |
 | P | Stop |
-| B, or click the margin | A breakpoint on the marked line, or off again |
-| I | Watch a port, a NextREG or a sound chip register (below) |
-| Up, Down, Page Up, Page Down | Move the mark |
-| Tab | Source or disassembly |
-| M | Memory at HL, SP, IX, DE or PC |
-| F12 or Escape | Close |
+| B, or click the margin | Toggle a breakpoint on the selected line |
+| I | Add or remove an I/O watch (below) |
+| Up, Down, Page Up, Page Down | Move the selected line |
+| Tab | Switch between source and disassembly |
+| M | Point the memory view at HL, SP, IX, DE or PC in turn |
+| F12 or Escape | Close the debugger |
 
-A breakpoint set in the disassembly keeps the memory page that was paged in there, so a routine at the same address
-as another in a different page stops only for its own. One set on a source line is set at every place that line was
-assembled, each in its own page. (In the Next's ROM a breakpoint stops in any page.) Close the debugger with
-breakpoints set and the game runs on; the debugger opens again when one is met. A pause you had on before is back
-when it closes.
+A breakpoint set in the disassembly applies only to the memory page that was mapped at that address when you set
+it, so the same address in another page does not trigger it. A breakpoint on a source line is set at every address
+that line was assembled to, each in its own page. In the Next's ROM a breakpoint triggers in any page.
 
-An I/O watch stops the game when a port, a NextREG or a sound chip register is written or read, and says which,
-with what value, and whether the processor, the Copper or the DMA did it. Press I and type what to watch, then
-Enter:
+If you close the debugger while breakpoints or watches are set, the game runs on and the debugger opens again when
+one is hit. If the game was paused when you opened the debugger, it is paused again when you close it.
 
-| Typed | Stops when |
+### I/O watches
+
+An I/O watch stops the game when a port, a NextREG or a sound chip register is written or read. The debugger shows
+which one, the value, and whether the CPU, the Copper or the DMA made the access. Press I, type the watch and press
+Enter; Escape cancels.
+
+| Type | Stops when |
 |---|---|
 | `nr 15` | NextREG $15 is written |
-| `port fe` | Any port ending $FE is written; four digits (`port 243b`) for that port alone |
+| `port fe` | Any port whose low byte is $FE is written; give four digits (`port 243b`) for one exact port |
 | `ay 7` | Register 7 of any of the sound chips is written |
 | `port fe r`, `nr 15 rw` | It is read, or either read or written |
-| `nr 15 if value == 3` | It is written with 3; `value` is the byte |
-| `-2`, `-` | Watch 2 is taken out, or all of them |
+| `nr 15 if value == 3` | It is written with the value 3 |
+| `-2`, `-` | Remove watch 2, or all watches |
 
-Escape leaves what you are typing and sets nothing. A condition is weighed at the moment of the read or write, with
-the registers as they are then, so a write that does not meet it neither stops the game nor hides a breakpoint on
-the instruction after it. The watches are listed beside the breakpoints, and like them they keep the debugger on
-after you close it, to open again when one is met.
+NextREG and port numbers are hexadecimal with no prefix; the sound chip register is decimal, 0 to 15. The condition
+after `if` uses the [MCP expression syntax](#numbers-and-expressions), with `value` as the byte read or written. It
+is evaluated at the moment of the access, with the registers as they are then. An access that does not satisfy it
+neither stops the game nor hides a breakpoint on the next instruction.
 
-There is one debugger, and one thing has it at a time. The F12 window and an agent on the MCP server share it; while
-they have it, DeZog waits to attach and a program on the ZRCP port is refused. While DeZog has it, the others are
-refused, and while a program on the ZRCP port has it, DeZog is turned away. It is not available in an online game or
-while a replay is being recorded. A position cannot be saved while the debugger
-has stopped a game part way through a frame.
+The F12 window cannot set a condition on a breakpoint. Conditional breakpoints are set by an agent over MCP, by
+DeZog, or by a ZRCP client.
 
-## Break instructions
+### Break instructions
 
-With a debugger attached (F12, DeZog, ZRCP or an agent), these stop your program just after them:
+With a debugger attached (the F12 window, DeZog, a ZRCP client or an agent), these instructions stop the program just
+after they execute:
 
-- **FD 00**, which sjasmplus's `BREAK` makes (with `--zxnext=cspect`).
+- **FD 00**, which sjasmplus generates for `BREAK` (with `--zxnext=cspect`).
 - **ED FF**.
 
-Both do nothing on a real Z80 or Next, so the program runs the same on the machine. With no debugger attached they
-do nothing here either. DD 01 is not a break instruction: it is LD BC,nn behind a prefix that changes nothing, and
-runs as that, taking the two bytes after it, as on the machine.
+Both are no-ops on a real Z80 or Next, so the program behaves the same on hardware. With no debugger attached they
+are no-ops in OverSpec too. DD 01 is not a break instruction: it executes as LD BC,nn behind a DD prefix that has no
+effect, and consumes the two bytes after it, as on hardware.
 
-`--exit-opcode` makes **DD 00** (sjasmplus's `EXIT`) end OverSpec, with A as its exit status: for tests that run a
-program to its end.
+`--exit-opcode` makes **DD 00** (sjasmplus's `EXIT`) end OverSpec, with register A as the exit status, for tests
+that run a program to completion.
+
+### One debugger at a time
+
+OverSpec has one debugger, and one client holds it at a time. The F12 window and an agent on the MCP server share it
+and see each other's breakpoints and watches. Otherwise the first client to take it keeps it until it releases it:
+
+| Held by | F12 window | Agent's debugger tools | DeZog on the `--debugger` port | ZRCP client |
+|---|---|---|---|---|
+| F12 window or agent | Shared | Shared | Connection not answered until they release it; DeZog may time out first | Connected: reading commands work; commands that change, load, reset or step answer `Error.` with the reason |
+| DeZog | Does not open; a notice says why | Refused, with the reason | Holds it | As above |
+| ZRCP client | Does not open; a notice says why | Refused, with the reason | Connection accepted and closed at once | Holds it; one client at a time |
+
+Each holds the debugger for this long:
+
+- **The F12 window:** while it is open, and after it closes as long as it has breakpoints or watches set or
+  OverSpec is running as an MCP server.
+- **An agent:** from its first debugger tool until it calls `detach`.
+- **DeZog:** while it is connected.
+- **A ZRCP client:** only while it needs to. That is while it is in cpu-step mode, has breakpoints, memory
+  breakpoints, CPU history or code coverage enabled, or is waiting for a step or run to finish. A connected client
+  doing none of these holds nothing.
+
+The debugger is not available during online play or while a replay is being recorded. While the debugger has
+stopped a game part way through a frame, the position cannot be saved.
 
 ## DeZog
 
-Start OverSpec with `--debugger 11000` and DeZog in Visual Studio Code can attach to a Spectrum or Next program over
-DeZog's own protocol. In DeZog's `launch.json`:
+DeZog, the Z80 debugger for Visual Studio Code, can connect to OverSpec in two ways. Both give breakpoints with
+conditions and hit counts, stepping, the call stack, registers, memory, loading your program, and on a Next the
+sprite and pattern views. They differ in what else DeZog can do:
+
+| | DeZog's protocol | ZRCP |
+|---|---|---|
+| Start OverSpec with | `--debugger 11000` | `--zrcp 10000` |
+| DeZog's `remoteType` | `"cspect"` | `"zrcp"` |
+| Reverse debugging | Only through instructions you stepped | Full: OverSpec records every instruction while the program runs |
+| Code coverage | No | Yes |
+| T-state counts | No | Yes |
+| Memory watchpoints (`WPMEM`) | No | Yes |
+| Logpoints (`LOGPOINT`) and break reasons | Yes | No |
+
+Use ZRCP for reverse debugging, code coverage, timing and memory watchpoints. Use DeZog's protocol if you rely on
+logpoints. Both ports accept connections from this computer only.
+
+A complete `.vscode/launch.json` with both, which you choose between in Visual Studio Code's Run and Debug view:
 
 ```json
-"remoteType": "cspect",
-"cspect": { "hostname": "localhost", "port": 11000 }
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "dezog",
+      "request": "launch",
+      "name": "OverSpec over ZRCP",
+      "remoteType": "zrcp",
+      "zrcp": { "hostname": "localhost", "port": 10000 },
+      "history": { "reverseDebugInstructionCount": 100000, "codeCoverageEnabled": true },
+      "sjasmplus": [ { "path": "game.sld" } ],
+      "load": "game.nex",
+      "startAutomatically": false,
+      "rootFolder": "${workspaceFolder}"
+    },
+    {
+      "type": "dezog",
+      "request": "launch",
+      "name": "OverSpec over DeZog's protocol",
+      "remoteType": "cspect",
+      "cspect": { "hostname": "localhost", "port": 11000 },
+      "sjasmplus": [ { "path": "game.sld" } ],
+      "load": "game.nex",
+      "startAutomatically": false,
+      "rootFolder": "${workspaceFolder}"
+    }
+  ]
+}
 ```
 
-With `--stopped` as well, the program waits at its first instruction until DeZog attaches. DeZog gets breakpoints,
-stepping, registers, memory, loading your program, and on a Next its sprite views; memory moved by the DMA trips a
-watchpoint. OverSpec listens on this computer only.
+Start OverSpec with the matching option, then start debugging in Visual Studio Code. DeZog loads `game.nex` and,
+with `"startAutomatically": false`, stops at its first instruction. With DeZog's protocol you can instead start the
+program yourself with `overspec --debugger 11000 game.nex --stopped` and leave `"load"` out of the configuration:
+the program waits at its first instruction until DeZog connects.
 
-DeZog can also attach over [ZRCP](#zrcp-zesaruxs-remote-protocol), its "zrcp" setting, which brings its reverse
-debugging and code coverage with it.
+Over ZRCP, OverSpec reports itself as ZEsarUX 13.0 to `get-version`, because DeZog requires 12.1 or later, and
+answers DeZog's commands in the same format as ZEsarUX 13.0. The [ZRCP reference](#zrcp-reference) lists the
+commands.
 
-## ZRCP: ZEsarUX's remote protocol
+## Automated tests
 
-Start OverSpec with `--zrcp 10000` and it speaks ZEsarUX's remote command protocol (ZRCP) on that port: lines of
-text in, answers out. ZEsarUX uses 10000. OverSpec listens on this computer only, and takes one program at a time.
+A scenario is a JSON file of MCP tool calls, each with the answer it expects. OverSpec runs it with no display or
+sound, as fast as it can, prints one line of JSON per step, and exits with a status your build can check.
 
-### DeZog over ZRCP
+This example tests a small Next program. `hello.asm`:
 
-In DeZog's `launch.json`:
+```
+; hello.asm: a Next program that stores 42 in `result` and then waits.
+        DEVICE ZXSPECTRUMNEXT
+        ORG $8000
+start:  di
+        ld sp, stack_top
+        ld a, 42
+        ld (result), a
+wait:   jr wait
+result: db 0
+        ds 32
+stack_top:
+        SAVENEX OPEN "hello.nex", start, stack_top
+        SAVENEX AUTO
+        SAVENEX CLOSE
+```
+
+`test.json` loads it, reads its labels, runs 50 frames and checks that `result` holds 42 ($2A):
 
 ```json
-"remoteType": "zrcp",
-"zrcp": { "hostname": "localhost", "port": 10000 },
-"load": "game.nex"
+{
+  "max_frames": 500,
+  "on_failure": {"save": "fail.png", "state": "fail.sav"},
+  "steps": [
+    {"tool": "load", "args": {"path": "hello.nex"}},
+    {"tool": "symbols", "args": {"path": "hello.sym"}},
+    {"tool": "run", "args": {"frames": 50}},
+    {"tool": "read_memory", "args": {"address": "result", "length": 1},
+     "expect": {"text": "2A"}}
+  ]
+}
 ```
 
-DeZog loads the program, stops it at its start, and has breakpoints with conditions and hit counts, stepping over
-and out, the call stack, memory and registers, the Next's registers, sprites, patterns and palettes, and its two
-ZRCP extras: **reverse debugging**, stepping back through the instructions run, and **code coverage**, marking the
-lines that have run. OverSpec answers DeZog's commands as ZEsarUX 13.0 does, to the character where DeZog reads
-them; `get-version` says 13.0 for that reason.
-
-### Scripts
-
-Any program that can open a socket can drive OverSpec. A build script can have it load what was just built:
+Assemble and run it:
 
 ```
-printf 'smartload "/home/you/game/game.nex"\nquit\n' | nc localhost 10000
+sjasmplus --sld=hello.sld --sym=hello.sym hello.asm
+overspec --headless --data-dir test-data --scenario test.json
 ```
 
-`smartload` loads and starts anything OverSpec opens, from its beginning. Some of the commands:
+Output, with exit status 0:
 
-| Command | Does |
+```
+{"step":1,"tool":"load","ok":true,"frame":0}
+{"step":2,"tool":"symbols","ok":true,"frame":1}
+{"step":3,"tool":"run","ok":true,"frame":52}
+{"step":4,"tool":"read_memory","ok":true,"frame":52}
+{"scenario":"passed","steps":4,"failed":0,"frames":52}
+```
+
+To see a failure, change the expected text to `"2B"`. Step 4 fails, `why` gives the actual answer, and the exit
+status is 1:
+
+```
+{"step":4,"tool":"read_memory","ok":false,"frame":52,"why":"text: 2A","picture":"fail.png","state":"fail.sav"}
+{"scenario":"failed","steps":4,"failed":1,"frames":52}
+```
+
+`on_failure` saved the screen as `fail.png` and the whole machine as `fail.sav` at the moment of the failure. Open
+that state to inspect it:
+
+```
+overspec hello.nex --state fail.sav
+```
+
+The game opens paused exactly there. Press F12 for the debugger, or F10 to let it run. A state belongs to the build
+that made it: after rebuilding, run the test again for a new one.
+
+### Scenario format
+
+Paths in a scenario are relative to the scenario file. At the top level:
+
+| Key | Meaning |
 |---|---|
-| `smartload FILE`, `snapshot-load FILE` | Load and start a program, or a snapshot or an OverSpec save of the game running |
-| `snapshot-save FILE` | Save the machine: `.sav` (OverSpec's own, a classic Spectrum or a Next) or `.z80` (a classic Spectrum) |
-| `enter-cpu-step`, `exit-cpu-step` | Stop the machine for stepping, or let it run |
-| `cpu-step`, `cpu-step-over`, `run [N]` | Step, step over, run until something stops it (or N instructions) |
-| `get-registers`, `set-register DE=3344H` | The registers, or change one |
-| `read-memory ADDR LEN`, `write-memory ADDR BYTES...`, `hexdump ADDR LEN` | Memory |
-| `disassemble [ADDR] [LINES]` | Disassembly, from PC when no address is given |
-| `set-breakpoint N CONDITION`, `enable-breakpoint N`, `disable-breakpoint N` | Breakpoints, 1 to 100 |
-| `set-membreakpoint ADDR TYPE [COUNT]` | Stop after memory is read (1), written (2) or either (3); 0 takes it off |
-| `cpu-history ...`, `cpu-code-coverage ...` | The instructions run, and where code ran |
-| `tbblue-get-register N`, `tbblue-set-register N V` | A Next register |
-| `tbblue-get-sprite`, `-pattern`, `-palette`, `-clipwindow`; `tbblue-set-sprite`, `-pattern`, `-palette` | A Next's sprites, patterns, palettes and clip windows |
-| `load-binary FILE ADDR LEN`, `save-binary FILE ADDR LEN` | A file into memory, or memory to a file |
-| `save-screen FILE` | The screen as `.scr` or `.png` |
-| `hard-reset-cpu`, `reset-cpu`, `generate-nmi` | Start the game again from its file (either reset); press a Next's NMI button |
-| `exit-emulator`, `quit` | End OverSpec; end the connection |
+| `steps` | The tool calls, in order |
+| `max_frames`, `max_seconds` | Stop a run that hangs: 100,000 frames and 600 seconds unless given |
+| `on_failure` | `save`: a PNG of the screen; `state`: a `.sav` of the machine. Written at the first step that fails while a game is running, or when the run hangs |
 
-`help` lists them all, and `help COMMAND` says what one takes. Numbers are decimal, or hexadecimal with an H after
-them (`8000H`), as ZEsarUX writes them; `0x8000` and `$8000` are taken too. An error begins `Error.`, or is
-written as ZEsarUX writes it (`ERROR loading file`, `ERROR: index out of range`, `Error changing register`); DeZog
-takes them all. On a Next, T states are
-counted at 3.5 MHz whatever speed the program has set, so that a count and `get-cpu-frequency` give the time taken.
+Each step has `tool`, optional `args`, and optional `expect`:
 
-A load or a reset first finishes the frame the machine stood in, as a game is replaced only between frames, and
-the machine stands still in cpu-step mode afterwards whether it worked or not.
-
-While the F12 window, DeZog or an agent has the debugger, the commands that change the machine (registers, memory,
-ports, loading, resetting) and those that step say so and do nothing; reading it still works. So do they in an online
-game and while a replay is recorded. DeZog's own protocol is turned away while this line has the machine.
-
-### Breakpoint conditions
-
-A breakpoint is a condition, weighed before each instruction. It stops the machine where the condition holds:
-
-| Condition | Stops |
+| `expect` key | Passes when |
 |---|---|
-| `PC=8005H` | At $8005 |
-| `PC=8005H AND SEG3=20` | At $8005 with page 20 in the Next's slot 3 |
-| `SP>=FF00H` | Once the stack is back to $FF00 (the end of a call stepped over) |
-| `PC=PEEKW(SP-2) AND SP>=FF00H` | On the way out of a routine |
-| `A=10 AND FZ=1` | Where A is 10 and the zero flag is set |
-| `PEEK(5C3AH)&0FH=3` | Where a byte's low four bits are 3 |
+| `text` | The answer is exactly this |
+| `contains` | The answer contains this |
+| `ok: false` | The call fails, as it should |
+| `image_hash` | A screenshot's PNG has this FNV-1a hash |
+| `save` | Always; keeps the screenshot as this file |
+| `continue: true` | Carries on past this step when it fails |
 
-The registers (A to L, AF to HL, IX, IY, their halves, SP, PC, I, R and the second set with `'`), the flags (FS,
-FZ, FH, FP, FV, FN, FC), IFF1 and IFF2, OPCODE1 to OPCODE4, SEG0 to SEG7 (the Next's slots, a ROM from 8000H), RAM
-and ROM (a 128K's), TSTATES and TSTATESP can be used, with PEEK, PEEKW, FPEEK, NOT, ABS, BYTE and WORD, and the
-operators `= <> < > <= >= + - * / & | ^`, `AND`, `OR` and `XOR`. As in ZEsarUX, `&`, `|` and `^` are weighed before
-a comparison: `HL&FFH=0` is `(HL&FFH)=0`. A condition that is `PC=` and a number, alone or with others after `AND`, costs nothing until the PC is there; any
-other is weighed before every instruction.
+A step can call any tool of the [MCP server](#mcp-server): `load`, `run`, `keys`, `joystick`, `read_memory`,
+`write_memory`, `registers`, `nextreg`, `screenshot`, `symbols`, `breakpoint`, `continue`, `step`, `save_state`,
+`load_state` and the rest.
 
-`set-breakpointpasscount N COUNT` makes a breakpoint stop the COUNTth time it is met, and every COUNTth after.
-`set-breakpointaction N prints TEXT` (or `printe EXPRESSION`, or `printregs`) says something and runs on instead
-of stopping: it is printed on OverSpec's output, and sent on the line as a `log>` line, which DeZog shows.
+Exit status: 0 when every step passes; 1 when an answer differs from its `expect`; 2 when a tool fails, the run
+exceeds `max_frames` or `max_seconds`, or it ends before its steps are done; 3 when the scenario cannot be read or a
+step is malformed.
 
-### What it writes
+`--data-dir` is required with `--headless`, so a test run never touches your settings, and it leaves out your games
+and the bundled ones. `--headless` and `--scenario` work only on the command line.
 
-Anyone on this computer can reach the port, as with ZEsarUX's own. So OverSpec writes a file only of the kind the
-command makes, by its name, and never by following a link that stands in the file's place: `snapshot-save` writes `.sav` and `.z80`, `save-screen`
-`.scr` and `.png`, and `save-binary` `.bin`, `.raw`, `.dat`, `.obj`, `.mem`, `.scr`, `.chr` and `.spr`. It never
-writes a script or a program's settings. Turn the port on only when you want it, on a computer you do not share.
+### Other test tools
+
+- `--record-rzx FILE` with `--headless` and a scenario records what the scenario plays as an RZX replay (Spectrum
+  games only).
+- `--control tcp:PORT` lets a test harness save and restore the machine while it runs. Send `save NAME`,
+  `load NAME`, `pause` or `resume` as lines of text; each is answered `ok`, or `error` and the reason, between two
+  frames. Saves go in the data folder's `states/`.
+- `--exit-opcode` ends OverSpec at DD 00 with A as the exit status (see [Break instructions](#break-instructions)).
+
+## Picture, sound and profiling
+
+The **Developer view** (Picture & sound, Developer view) marks where the Copper and the DMA wrote, where interrupts
+occurred and where each sprite is; hides layers and mutes sound sources; and shows the palettes, sprite patterns,
+tile shapes, every NextREG and the sound state in place of the picture. The user guide has
+[the details](USER-GUIDE.md#the-developer-view). `--show`, `--hide`, `--mute`, `--page` and `--native` set it from
+the command line.
+
+For Next programs:
+
+- `--profile FILE` writes the time spent at each instruction address when OverSpec exits.
+- `--history FILE` writes the last 4,096 instructions executed, with their registers, when OverSpec exits.
+- `--sound-export PREFIX` records the sound from start to exit. Each sound chip's register writes go to
+  `PREFIX-ay1.psg`, `PREFIX-ay2.psg` and `PREFIX-ay3.psg`, and each source to its own WAV: `PREFIX-beeper.wav`,
+  `PREFIX-dacs.wav`, `PREFIX-ay1.wav`, `PREFIX-ay2.wav` and `PREFIX-ay3.wav`, with the full mix in `PREFIX-mix.wav`.
+  The source files add up to the mix: a source muted in the Developer view is silent in both. Sound from the Pi is
+  in the mix only.
+- `--sound-log FILE` writes the last 8,192 sound register writes when OverSpec exits. Each entry has its frame, the
+  value written, the instruction that wrote it (with its label or source line when a source map or symbols are
+  beside the program), and whether the CPU, the Copper or the DMA wrote it. A write made by a debugger or an agent
+  is marked as coming from outside the machine.
+- `--nex-info FILE` prints a `.nex` file's header and exits.
+- `--next-core 3.02.05` runs the core before 3.03.03, and `--next-board 5` emulates the issue 5 board with 4 MB of
+  memory.
+
+For Spectrum programs, `--record-rzx FILE` records an RZX replay of the game named on the command line, from its
+start until OverSpec exits; useful for reproducing a bug.
+
+## Serial ports and the Raspberry Pi
+
+### Serial ports
+
+The Next has two UARTs: one wired to the WiFi module (ESP) and one to the Raspberry Pi header. A Next program can
+route either UART to one of the two joystick connectors instead, so a connection can be attached at four places:
+`--uart-esp`, `--uart-pi`, `--uart-joy-left` and `--uart-joy-right`. Each takes one of:
+
+| Value | Connection |
+|---|---|
+| `tcp:PORT` | OverSpec listens on PORT (1024 to 65535), for one client at a time, from this computer only |
+| `connect:HOST:PORT` | OverSpec connects to a program listening there, and reconnects if the connection drops |
+| `pty` | A pseudo-terminal, whose name OverSpec prints; not on Windows |
+
+Bytes pass through unchanged, at the baud rate the Next program has set. For example,
+`overspec game.nex --uart-esp tcp:11300` puts the WiFi UART on port 11300, where a terminal program or a bridge to
+a real module (such as socat to a USB serial adapter) can connect. Serial connections are off during online play. A
+Next replay records what arrived through them, so playing it back needs nothing connected.
+
+### A program in place of the Pi
+
+On a Next with a Raspberry Pi, the Pi can read and write the Next's memory, NextREGs and CPU registers, and stop,
+step and start the CPU, over an SPI link that the Next program enables with NextREG $A0 bit 1. With
+
+```
+overspec game.nex --pi-spi tcp:11400
+```
+
+a program of yours on this computer can take the Pi's place by connecting to port 11400. Each SPI transaction is
+sent as a two-byte length (1 to 4096) followed by that many bytes. The reply is a length and the bytes received,
+one for each byte sent, or a length of 0 when the Next has the link turned off. The bytes are the Pi's debug
+commands, $A0 to $AE.
+
+A transaction takes the Next's time, as on hardware: eight SPI clock periods a byte at the SPI clock, 2 MHz unless
+`--pi-spi-hz` or the program sets another. Data written lands part way down a frame, and the reply is sent when the
+last byte has been transferred.
+
+Control messages are sent in place of a length. All numbers are little-endian.
+
+| Send | Followed by | Reply |
+|---|---|---|
+| `$8001` | Clock in Hz (4 bytes) | `$8001` and the clock in force, at once |
+| `$8002` | Microseconds (4 bytes) | `$8002` and the same 4 bytes, once that much of the Next's time has passed: the Pi was busy computing |
+| `$8006` | Microseconds (4 bytes) | As `$8002`, for time the Pi sleeps; [`--pi-speed`](#measured-pi-zero-timing) does not multiply it |
+| `$8005` | 4 bytes, ignored | `$8005` and the Next's time in microseconds (8 bytes), at once |
+| `$8003` | Sample count, 1 to 1024 (4 bytes), then the samples | `$8003` and the number of samples waiting to be played |
+| `$8004` | Sample rate in Hz (4 bytes) | `$8004` and the rate in force |
+
+A `$8002` or `$8006` wait is at most 10 seconds, after any `--pi-speed` multiplier; send a longer one in parts. After
+each reply, OverSpec briefly waits for the next message, so a program that sends its next message at once stays in
+step with the Next's clock. `$8005` gives the Next's time, which counts forward only, so the program can keep time by the emulated
+machine rather than by this computer's clock.
+
+### Pi sound
+
+A program on the `--pi-spi` link sends sound with `$8003`: samples as left and right, 16-bit signed, played at the
+rate set with `$8004` (44,100 Hz unless set). Send a little ahead of time and pace yourself with `$8002`. The Next
+program decides whether the Pi's sound is heard, with NextREG $A2 (the Pi's I2S input). The Next's own sound is not
+sent to the Pi.
+
+The Next's NextPi software, running in QEMU with its serial port listening, can also connect:
+
+```
+overspec --uart-pi connect:127.0.0.1:5555 --pi-sound connect:127.0.0.1:5556 --nextpi-sound
+```
+
+`--pi-sound` takes NextPi's sound stream from a second port: each piece of sound is the letters `MZPI`, a WAV header
+and the samples.
+`--nextpi-sound` makes OverSpec send NextPi one setup command each time the serial connection reaches its `SUP>`
+prompt, so that NextPi writes its sound to that port; nothing on NextPi's card is changed. OverSpec does not start
+QEMU or supply NextPi.
+
+### Measured Pi Zero timing
+
+Without `--pi-speed`, a program standing in for the Pi runs at your computer's speed, so a Next program that relies
+on it runs more smoothly in OverSpec than on a real Next. `--pi-speed real` applies figures measured on the Pi Zero
+inside a real Next:
+
+| Parameter | `real` | Meaning |
+|---|---|---|
+| HZ | 10,000,000 | The fastest SPI clock. A faster `$8001` request is capped, and the reply gives the clock in force. On the Pi Zero, writes worked up to 10 MHz but reads failed above 4 MHz; OverSpec does not corrupt reads, so request the clocks you would use on hardware. |
+| TIMES | 35 | The multiplier applied to each `$8002` time |
+| EACH | 104 | Microseconds each transfer costs before its first byte |
+| PERIODS | 13 | SPI clock periods per byte; the Pi's SPI driver leaves a gap after each byte |
+
+At 3 MHz a byte takes 13 periods, about 4.3 microseconds, so the link moves about 230,000 bytes a second
+(3,000,000 ÷ 13). A 512-byte transfer costs about 104 + 512 × 4.33 = 2,320 microseconds; the Pi Zero measured
+2,378. Because of the fixed cost per transfer, a few large transfers are much cheaper than many small ones.
+
+The multiplier applies only to the times your program reports with `$8002`. Report its own computing time for each
+request, measured on your computer, and leave out time spent on transfers, which OverSpec already charges. Report
+sleeps with `$8006`; they are not multiplied. The value 35 came from one program: its work for each frame took 6.7
+ms on the Pi Zero and 0.19 to 0.24 ms on a 2024 laptop that was also busy with other work, a ratio of 28 to 35. The
+right multiplier depends on your program and your computer. Time your program on both and give the ratio yourself:
+
+- `--pi-speed 3500000,6` sets HZ and TIMES, with 8 periods a byte and no cost per transfer.
+- `--pi-speed 3500000,6,150,12` also sets EACH and PERIODS.
+
+A complete invocation:
+
+```
+overspec game.nex --pi-spi tcp:11400 --pi-speed real
+```
 
 ## MCP server
 
-Started with `--mcp`, OverSpec is an MCP server that an AI agent can drive, over its standard input and output. For
-Claude Code:
+With `--mcp`, OverSpec is an MCP server that an AI agent drives over standard input and output. For Claude Code:
 
 ```
 claude mcp add overspec -- /path/to/overspec --mcp
 ```
 
-The agent can load games, capture screenshots, press keys and run frames, and read and change memory, registers,
-NextREGs, sprites, palettes and the Copper, and press the Next's NMI and Drive buttons (`nmi`). Its `load` can hold
-the game at its first instruction (`stopped`) or run it to a breakpoint set before anything has run (`break_at`).
-It has the same debugger as F12: source maps, breakpoints on `file.asm:120`, conditions such as
-`b[score] > 10 && a != 0`, the call stack, and the source around the program counter, and it can watch ports,
-NextREGs and sound chip registers as the F12 window does. The F12 window and the agent see each other's breakpoints
-and watches.
+The agent can load games, take screenshots, press keys and run frames; read and change memory, registers, NextREGs,
+sprites, palettes and the Copper; and press the Next's NMI and Drive buttons (`nmi`). Its `load` can hold the game at
+its first instruction (`stopped`) or run it to a breakpoint set before anything runs (`break_at`).
 
-Its `sound` tool is for a Next's sound: what the three chips, the DACs and the beeper hold, with each channel's tone
-as a note; the last writes to the sound, each with the instruction and source line that made it; and files of it,
-as `--sound-export` writes them.
+It uses the same debugger as the F12 window: source maps, breakpoints on lines such as `file.asm:120`, conditional
+breakpoints such as `b[score] > 10 && a != 0`, the call stack, the source around the program counter, and I/O
+watches on ports, NextREGs and sound chip registers. The F12 window and the agent see each other's breakpoints and
+watches.
 
-## Tests without a screen
+The `sound` tool reports a Next's sound state: what the three sound chips, the DACs and the beeper hold, with each
+channel's tone as a note; the latest sound writes, each with the instruction and source line that made it; and
+files of the sound, as `--sound-export` writes them.
+
+## Numbers and expressions
+
+The F12 window, the MCP server and ZRCP each read numbers and conditions in their own way. ZRCP follows ZEsarUX, so
+that DeZog and existing scripts work unchanged.
+
+| Where | Numbers |
+|---|---|
+| F12 watch targets | `nr` and `port`: hexadecimal with no prefix (`nr 15` is $15). `ay`: decimal |
+| F12 watch conditions and MCP | `255`, `$FF`, `#FF`, `0xFF`, `%1111`, `0b1111`; a label stands for its address |
+| ZRCP commands | `255`, `0FFH`, `0xFF`, `$FF`, `#FF`, `1111%` |
+| ZRCP breakpoint conditions | `255`, `0FFH`, `0xFF` |
+
+Conditions in the F12 window's watches and in MCP breakpoints use C syntax:
+
+- **Operators:** `==`, `!=`, `<`, `<=`, `>`, `>=`, `&&`, `||`, `!`, `+`, `-`, `*`, `/`, `%`, `&`, `|`, `^`, `~`,
+  `<<` and `>>`, with C's precedence; parentheses group.
+- **Registers:** `a f b c d e h l i r ixh ixl iyh iyl af bc de hl ix iy sp pc`, and `a'` to `hl'` for the second
+  set, in any case.
+- **Memory:** `b[address]` is a byte, `w[address]` a little-endian word, and `nr[n]` a NextREG as the CPU would read
+  it.
+
+ZRCP conditions use ZEsarUX's syntax, with `=`, `<>`, `AND`, `OR` and `XOR`: see
+[Breakpoint conditions](#breakpoint-conditions). The usual mistake is copying one into the other: `&&` and `==` are
+not ZRCP, and `AND` and `=` are not MCP.
+
+## ZRCP reference
+
+With `--zrcp 10000`, OverSpec accepts ZEsarUX remote command protocol (ZRCP) connections on that port: lines of text
+in, answers out. 10000 is ZEsarUX's own port. OverSpec accepts connections from this computer only, one at a time.
+
+### Loading a build from a script
+
+A build script can tell a running OverSpec to load what it has just built:
 
 ```
-overspec --headless --data-dir FOLDER --scenario test.json
+printf 'smartload "/home/you/game/game.nex"\nquit\n' | nc localhost 10000
 ```
 
-runs a list of steps with no display or sound, as fast as it can, and prints a line of JSON for each step saying
-whether its answer was the one expected. The exit status is 0 when every step passes, 1 when an answer differs, 2
-when a step fails, the run takes too long or ends before its steps are done, and 3 when the scenario cannot be read
-or a step is not well formed. `--data-dir` must be given on the command line. The format is in the README that
-comes with OverSpec.
+`smartload FILE` replaces the running game with FILE, started from the beginning. OverSpec changes games only
+between frames, so the current frame finishes first. Then:
 
-A scenario can keep the picture and the whole machine at its first failure, and `overspec GAME --state FILE.sav`
-then opens the game there, paused, with the debugger on F12.
+- If the client has not entered cpu-step mode, as in this script, the new program runs.
+- If the client has entered cpu-step mode (`enter-cpu-step`, as DeZog does), the machine stops at the program's
+  first instruction and waits for `cpu-step` or `run`.
+- If the load fails, the command answers with an error and the previous game carries on as it was.
 
-`--control tcp:PORT` lets a test harness save and load the machine as it runs, by lines of text: `save NAME`,
-`load NAME`, `pause` and `resume`, each answered `ok` or `error` and why, between two frames. The saves are kept in
-the data folder's `states/`.
+`quit` closes the connection, and the program keeps running. `snapshot-load` works the same for a snapshot or an
+OverSpec save, and `hard-reset-cpu` and `reset-cpu` restart the current game from its file in the same way.
 
-## Picture, sound and timing
+### Commands
 
-The **Developer view** (Picture & sound, Developer view) marks where the Copper and the DMA wrote, where interrupts
-came and where each sprite is, leaves layers and sound sources out, and shows the palettes, the sprite patterns, the
-tile shapes, every NextREG and the sound in place of the picture. The user guide has
-[the details](USER-GUIDE.md#the-developer-view); `--show`, `--hide`, `--mute`, `--page` and `--native` set it from
-the command line.
+| Command | Action |
+|---|---|
+| `smartload FILE`, `snapshot-load FILE` | Load and start a program, or a snapshot or OverSpec save of the game running |
+| `snapshot-save FILE` | Save the machine: `.sav` (OverSpec's own, Spectrum or Next) or `.z80` (Spectrum) |
+| `enter-cpu-step`, `exit-cpu-step` | Stop the machine for stepping, or let it run |
+| `cpu-step`, `cpu-step-over`, `run [N]` | Step, step over, or run until something stops it (or for N instructions) |
+| `get-registers`, `set-register DE=3344H` | Read the registers, or set one |
+| `read-memory ADDR LEN`, `write-memory ADDR BYTES...`, `hexdump ADDR LEN` | Memory |
+| `disassemble [ADDR] [LINES]` | Disassembly, from PC when no address is given |
+| `set-breakpoint N CONDITION`, `enable-breakpoint N`, `disable-breakpoint N` | Breakpoints 1 to 100 |
+| `set-membreakpoint ADDR TYPE [COUNT]` | Stop after memory is read (1), written (2) or either (3); 0 removes it |
+| `cpu-history ...`, `cpu-code-coverage ...` | The instructions executed, and where code ran |
+| `tbblue-get-register N`, `tbblue-set-register N V` | A NextREG |
+| `tbblue-get-sprite`, `-pattern`, `-palette`, `-clipwindow`; `tbblue-set-sprite`, `-pattern`, `-palette` | A Next's sprites, patterns, palettes and clip windows |
+| `load-binary FILE ADDR LEN`, `save-binary FILE ADDR LEN` | Load a file into memory, or save memory to a file |
+| `save-screen FILE` | Save the screen as `.scr` or `.png` |
+| `hard-reset-cpu`, `reset-cpu`, `generate-nmi` | Restart the game from its file (both resets); press a Next's NMI button |
+| `exit-emulator`, `quit` | Exit OverSpec; close the connection |
 
-For Next programs:
+`help` lists every command, and `help COMMAND` describes one. Errors begin `Error.`, or use ZEsarUX's own wording
+(`ERROR loading file`, `ERROR: index out of range`, `Error changing register`); DeZog recognises all of them.
 
-- `--profile FILE` writes the time spent at each instruction address, and `--history FILE` the last 4,096
-  instructions with their registers, as OverSpec ends.
-- `--sound-export PREFIX` writes the sound as files from start to end: each sound chip's register writes as
-  `PREFIX-ay1.psg`, `-ay2.psg` and `-ay3.psg`, and each source alone as a WAV, `PREFIX-beeper.wav`, `-dacs.wav`,
-  `-ay1.wav`, `-ay2.wav` and `-ay3.wav`, with `PREFIX-mix.wav` the whole. The sources' files add up to the whole:
-  one you have muted in the Developer view is silent in its own file as it is in the whole. Sound coming in from a
-  Pi is in the whole only.
-- `--sound-log FILE` writes the last 8,192 writes to the sound as OverSpec ends, each with its frame, the byte as it
-  was written, the instruction that made it (with its label or source line when a source map or symbols are beside
-  the program), and whether the processor, the Copper or the DMA made it; a write a debugger or an agent made says
-  it came from outside the machine.
-- `--nex-info FILE` prints what a `.nex` file's header holds.
-- `--next-core 3.02.05` runs the core before 3.03.03, and `--next-board 5` the third Kickstarter's 4 MB board.
+On a Next, T-states are counted at 3.5 MHz whatever CPU speed the program has set, so a T-state count divided by
+`get-cpu-frequency` (3,500,000) gives elapsed time.
 
-For Spectrum programs, `--record-rzx FILE` records an RZX replay of the game named on the command line, from its
-start until OverSpec ends, for example to reproduce a bug. With `--headless` and a scenario, the scenario's keys and
-frames are what is recorded.
+Commands that change the machine (registers, memory, ports, loading, resetting) and commands that step are refused
+while another client holds the debugger (see [One debugger at a time](#one-debugger-at-a-time)), during online play,
+and while a replay is being recorded. Commands that only read work whenever a game is running.
 
-## Serial ports and the Raspberry Pi
+### Breakpoint conditions
 
-The Next's two serial ports can be connected to a port on this computer (`tcp:PORT`), to a program that is
-listening (`connect:HOST:PORT`), or to a pseudo-terminal (`pty`, not on Windows): `--uart-esp`, `--uart-pi`,
-`--uart-joy-left`, `--uart-joy-right`.
+A ZRCP breakpoint is a condition, evaluated before each instruction; the machine stops where it is true.
 
-The Raspberry Pi's debug link lets a program of yours stand in for the Pi: `--pi-spi tcp:PORT`, `--pi-spi-hz` (2
-MHz unless given), the Pi's sound with `--pi-sound`, and `--nextpi-sound` to have NextPi send its sound that way. A
-program on this computer is far quicker than a real Pi, so what it drives runs smoother here than on a Next.
-`--pi-speed real` gives it the pace of a Pi Zero in a Kickstarter 3, as measured on one: the link no faster than 10
-MHz and 224 KB a second at 3 MHz, a tenth of a millisecond for each transfer, and the Pi's own working time taken 35
-times over. `--pi-speed HZ,TIMES` sets the clock and the factor yourself, and `HZ,TIMES,EACH,PERIODS` also the
-microseconds a transfer costs and the clock periods a byte costs. Without it nothing is slowed. The README that
-comes with OverSpec has the link's commands.
+| Condition | Stops |
+|---|---|
+| `PC=8005H` | At $8005 |
+| `PC=8005H AND SEG3=20` | At $8005 with page 20 in the Next's slot 3 |
+| `SP>=FF00H` | Once the stack is back up to $FF00, for example at the end of a call being stepped over |
+| `PC=PEEKW(SP-2) AND SP>=FF00H` | On the way out of a routine |
+| `A=10 AND FZ=1` | Where A is 10 and the zero flag is set |
+| `PEEK(5C3AH)&0FH=3` | Where the low four bits of a byte are 3 |
+
+Variables: the registers (A to L, AF to HL, IX, IY and their halves, SP, PC, I, R, and the second set with `'`), the
+flags (FS, FZ, FH, FP, FV, FN, FC), IFF1 and IFF2, OPCODE1 to OPCODE4, SEG0 to SEG7 (the Next's slots; a ROM is
+numbered from 8000H), RAM and ROM (on a 128K), TSTATES and TSTATESP. Functions: PEEK, PEEKW, FPEEK, NOT, ABS, BYTE and
+WORD. Values are 64-bit and wrap.
+
+As in ZEsarUX, `&`, `|` and `^` bind tighter than comparisons, so `HL&FFH=0` means `(HL&FFH)=0`. From loosest to
+tightest: `OR` and `XOR`; `AND`; comparisons; `|` and `^`; `&`; `+` and `-`; `*` and `/`.
+
+A condition that is `PC=` a number, alone or followed by `AND` and other terms, costs nothing until the program
+counter reaches that address. Any other condition is evaluated before every instruction, which slows emulation.
+
+`set-breakpointpasscount N COUNT` makes breakpoint N stop the COUNTth time it is hit, and every COUNTth time after.
+`set-breakpointaction N prints TEXT` (or `printe EXPRESSION`, or `printregs`) prints instead of stopping: the text
+goes to OverSpec's standard output and to the client as a `log>` line, which DeZog displays.
+
+### Files ZRCP writes
+
+Any program on this computer can connect to the port, as with ZEsarUX. To limit what a connection can do, OverSpec
+writes only files of the type each command produces, chosen by extension, and does not follow a symbolic link at
+the file's name:
+
+- `snapshot-save`: `.sav` and `.z80`
+- `save-screen`: `.scr` and `.png`
+- `save-binary`: `.bin`, `.raw`, `.dat`, `.obj`, `.mem`, `.scr`, `.chr` and `.spr`
+
+It never writes scripts or settings files. Enable the port only when you need it, on a computer you do not share.
 
 ## Options for programmers
 
-`--mcp`, `--headless` and `--scenario` work only on the command line. The rest work there or in `overspec.ini` beside
-OverSpec, as the user guide's [Options and the command line](USER-GUIDE.md#options-and-the-command-line) says. A file
-beside a game cannot ask for any of them that opens a port or writes files.
+`--mcp`, `--headless` and `--scenario` work only on the command line. The rest also work in `overspec.ini` beside
+OverSpec, as the user guide's [Options and the command line](USER-GUIDE.md#options-and-the-command-line) explains.
+An options file beside a game cannot set any option that opens a port or writes files.
 
-| Option | Does |
+| Option | Effect |
 |---|---|
-| `--debugger PORT` | DeZog's own protocol, port 1024 to 65535 |
-| `--zrcp PORT` | ZEsarUX's remote command protocol (ZRCP), port 1024 to 65535 |
-| `--stopped` | The program named waits at its first instruction for the debugger |
-| `--break-at ADDRESS` | A breakpoint set before the program named has run: a number, `$8000` or a label |
-| `--mcp` | Be an MCP server |
-| `--headless`, `--scenario FILE` | Run without a screen; run a scenario |
-| `--state FILE.sav` | Open the game named as that save left it, paused |
-| `--control tcp:PORT` | A test harness's save, load, pause and resume lines |
-| `--exit-opcode` | DD 00 ends OverSpec, with A as its exit status |
-| `--profile FILE`, `--history FILE` | A Next program's time at each address, and its last instructions |
-| `--sound-export PREFIX`, `--sound-log FILE` | A Next program's sound as files, and its last writes to the sound |
-| `--nex-info FILE` | What a `.nex` file's header holds |
-| `--record-rzx FILE` | Record an RZX replay of the Spectrum game named |
+| `--debugger PORT` | Accept DeZog on PORT (1024 to 65535) with DeZog's own protocol |
+| `--zrcp PORT` | Accept ZRCP clients on PORT (1024 to 65535) |
+| `--stopped` | Stop the named program at its first instruction in the debugger; with `--debugger`, until DeZog connects |
+| `--break-at ADDRESS` | Set a breakpoint before the named program runs: a number, `$8000` or a label |
+| `--mcp` | Run as an MCP server on standard input and output |
+| `--headless`, `--scenario FILE` | Run with no display; run a scenario |
+| `--data-dir FOLDER` | Use FOLDER for settings and saves; required with `--headless` |
+| `--state FILE.sav` | Open the named game as that save left it, paused |
+| `--control tcp:PORT` | Accept a test harness's `save`, `load`, `pause` and `resume` commands |
+| `--exit-opcode` | Exit at DD 00, with A as the exit status |
+| `--profile FILE`, `--history FILE` | Write a Next program's time at each address, or its last 4,096 instructions |
+| `--sound-export PREFIX`, `--sound-log FILE` | Write a Next program's sound as files, or its last sound writes |
+| `--nex-info FILE` | Print a `.nex` file's header |
+| `--record-rzx FILE` | Record an RZX replay of the named Spectrum game |
 | `--next-core VERSION`, `--next-board ISSUE` | The Next's core (`3.03.03` or `3.02.05`) and board (`2` or `5`) |
 | `--show`, `--hide`, `--mute`, `--page`, `--native` | The Developer view |
-| `--uart-esp`, `--uart-pi`, `--uart-joy-left`, `--uart-joy-right` | The Next's serial ports |
-| `--pi-spi`, `--pi-spi-hz`, `--pi-sound`, `--nextpi-sound`, `--pi-speed` | The Raspberry Pi's link, its sound and its pace |
-| `--ui-script FILE`, `--ui-capture MS FILE` | Drive the interface from a script, or capture it after so many milliseconds and quit |
+| `--uart-esp`, `--uart-pi`, `--uart-joy-left`, `--uart-joy-right` | Connect the Next's UARTs |
+| `--pi-spi`, `--pi-spi-hz`, `--pi-sound`, `--nextpi-sound`, `--pi-speed` | The Raspberry Pi's link, its sound and its timing |
+| `--ui-script FILE`, `--ui-capture MS FILE` | Drive the interface from a script, or capture it after MS milliseconds and exit |
