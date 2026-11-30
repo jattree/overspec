@@ -74,10 +74,10 @@ Page 1 of 1. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Amiga Demo (19xx)(-)(pl)[128K] | z80 | 128K | Good | Exact | Picture matches the reference emulator |
 | Amiga World (19xx)(Oscar - Spilberg) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Amigball (19xx)(-) | tap | 48K | Good | Exact | Picture matches the reference emulator |
-| Anamnesis (1999)(Real Masters) | trd | Pentagon 128K | Check | Exact | Picture agrees 73% with the reference emulator |
+| Anamnesis (1999)(Real Masters) | trd | Pentagon 128K | Check | Exact | Picture agrees 64% with the reference emulator |
 | Anamnesis (1999)(Real Masters)[a2] | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Anamnesis (1999)(Real Masters)[a3] | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
-| Anamnesis (1999)(Real Masters)[a] | trd | Pentagon 128K | Check | Exact | Picture agrees 73% with the reference emulator |
+| Anamnesis (1999)(Real Masters)[a] | trd | Pentagon 128K | Check | Exact | Picture agrees 64% with the reference emulator |
 | Anekdotes 2,75 (1994)(Golden Disk)(ru) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Anekdotes 3 Kilodemo (1994)(Golden Disk)(ru) | trd | Pentagon 128K | Check | Exact | Picture agrees 61% with the reference emulator |
 | Animaniacs (1998)(Anestis Koutsoudis)[128K] | z80 | 128K | Good | Exact | Picture matches the reference emulator |
@@ -193,7 +193,7 @@ Page 1 of 1. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Centre Graphics, The (19xx)(Jacek Michalak)(pl)[h Alexey Ermakov] | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Cerebral (1995)(The United Minds) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Chaos (19xx)(Illusion Group)[128K] | tap | 128K | Good | Exact | Picture matches the reference emulator |
-| Chaos Constructions '2000 Invitation Dentro (1999)(Eternity Industry) | trd | Pentagon 128K | Good | Exact | Matches the reference emulator over a three minute run |
+| Chaos Constructions '2000 Invitation Dentro (1999)(Eternity Industry) | trd | Pentagon 128K | Check | Exact | Picture agrees 87% with the reference emulator |
 | Chaos Constructions '2000 Invitation Dentro - Melange (2000)(CyberJack - Diver) | trd | Pentagon 128K | Good | Exact | Matches the reference emulator over a three minute run |
 | Chaos Megademo (1996)(Andy)(ru) | scl | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Chaosscr (1985)(Pera Putnik) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
@@ -216,7 +216,7 @@ Page 1 of 1. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Clock (1995)(Vaxalon) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Clot 4k (1998)(Image Crew) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Cockshow Demo (19xx)(Theo Devil) | tap | 48K | Good | Exact | Picture matches the reference emulator |
-| Code X (2001)(Coders Academy) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
+| Code X (2001)(Coders Academy) | trd | Pentagon 128K | Good | Exact | Matches the reference emulator over a three minute run |
 | Coin Toss (1995)(Vaxalon) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Collected Works Part 1, The (1989)(The Lords)[128K] | z80 | 128K | Good | Exact | Picture matches the reference emulator |
 | Collected Works Part 2, The (1989)(The Lords) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
@@ -386,7 +386,7 @@ Page 1 of 1. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Games List (19xx)(-) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Garfield Demo (19xx)(Hanyaboy's) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Garlic Respiration (1998)(UFO Group) | tap | 48K | Good | Exact | Picture matches the reference emulator |
-| Gemoroy GMD (1996)(General Group)(ru) | trd | Pentagon 128K | Check | Exact | Picture agrees 65% with the reference emulator |
+| Gemoroy GMD (1996)(General Group)(ru) | trd | Pentagon 128K | Check | Exact | Picture agrees 66% with the reference emulator |
 | Geography Demo (1993)(ESI) | tzx | 48K | Good | Exact | Matches the reference emulator over a three minute run |
 | Geography Demo (1993)(ESI) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Ghaza's Super Soldier Part 1 (1990)(Theo Devil) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
@@ -453,7 +453,7 @@ Page 1 of 1. What the words mean is on the [main page](../COMPATIBILITY.md).
 | ID-Demo 1 (1993)(Icabod)[128K] | tap | 128K | Good | Exact | Picture matches the reference emulator |
 | ID-Demo 2 (1993)(Icabod)[128K] | tap | 128K | Good | Exact | Picture matches the reference emulator |
 | Idle Space 1 (1993)(Fire Angel Software) | scl | Pentagon 128K | Check | Exact | Picture agrees 84% with the reference emulator |
-| Idle Space 1 (1993)(Fire Angel Software) | trd | Pentagon 128K | Check | Exact | Picture agrees 83% with the reference emulator |
+| Idle Space 1 (1993)(Fire Angel Software) | trd | Pentagon 128K | Check | Exact | Picture agrees 84% with the reference emulator |
 | Idle Space 2 (1993)(Fire Angel Software) | scl | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Idle Space 2 (1993)(Fire Angel Software) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | If Then Loop (1985)(Vaxalon) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
@@ -478,7 +478,7 @@ Page 1 of 1. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Interlace Demo (1992)(Busy Software)[128K] | tap | 128K | Good | Exact | Picture matches the reference emulator |
 | Interlace Demo (1992)(Busy Software)[128K] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
 | Invaders (1998)(Anestis Koutsoudis)[128K] | z80 | 128K | Good | Exact | Picture matches the reference emulator |
-| Iris (1997)(Flash)(ru) | scl | Pentagon 128K | Check | Exact | Picture agrees 85% with the reference emulator |
+| Iris (1997)(Flash)(ru) | scl | Pentagon 128K | Check | Exact | Picture agrees 86% with the reference emulator |
 | Iron Maiden (1989)(Scandinavian Software Crackers)[128K] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
 | Iron Maiden (1989)(Scandinavian Software Crackers)[128K] | z80 | 128K | Good | Exact | Picture matches the reference emulator |
 | Israeli Team Demo 1, The (1989)(The Israeli Team)[128K] | z80 | 128K | Good | Exact | Picture matches the reference emulator |
@@ -899,7 +899,7 @@ Page 1 of 1. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Sgt. Pepper 11 (1990)(Sgt. Pepper) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Sgt. Pepper 11 (1990)(Sgt. Pepper)[128K] | z80 | 128K | Good | Exact | Picture matches the reference emulator |
 | Shock (1992)(ESI)[128K] | z80 | 128K | Good | Exact | Picture matches the reference emulator |
-| Shock (1992)(ESI)[h Vadim Eremeev] | trd | Pentagon 128K | Check | Exact | The reference emulator gets further in the same time |
+| Shock (1992)(ESI)[h Vadim Eremeev] | trd | Pentagon 128K | Differs | Exact | Picture agrees only 12% with the reference emulator |
 | Shock Megademo (1992)(ESI)[128K] | tap | 128K | Check | Exact | Picture agrees 86% with the reference emulator |
 | Shock Megademo (1992)(ESI)[128K] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
 | Short Demo I (19xx)(Mad Max) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
@@ -914,7 +914,7 @@ Page 1 of 1. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Sir Clive's Nightmare (1990)(Killer Klowns)[128K] | z80 | 128K | Good | Exact | Picture matches the reference emulator |
 | Skeleton Dance (1996)(WoMo-Team)[128K] | z80 | 128K | Good | Exact | Picture matches the reference emulator |
 | Sky 128 (1988)(Hacker Chris)[128K] | z80 | 128K | Good | Exact | Picture matches the reference emulator |
-| Sky 128 (1988)(Hacker Chris)[h Gurin] | trd | Pentagon 128K | Good | Exact | Matches the reference emulator over a three minute run |
+| Sky 128 (1988)(Hacker Chris)[h Gurin] | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Sky 128 II (1988)(Hacker Chris)[128K] | z80 | 128K | Good | Exact | Picture matches the reference emulator |
 | Sky 128 II (1988)(Hacker Chris)[h Gurin] | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Sky 128 III (1988)(Hacker Chris)[128K] | z80 | 128K | Good | Exact | Picture matches the reference emulator |
@@ -1026,7 +1026,7 @@ Page 1 of 1. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Timoty Follin 2 (19xx)(Mat - Ziutek)(pl)[h Alex Ermakov] | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | To Je Jedno (1996)(The Unbelievables)[128K] | tap | 128K | Good | Exact | Picture matches the reference emulator |
 | Toilet Paper 1 (1993)(Pete Novak - Alex Kiselev)(ru) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
-| Tonakaz Muzakez (2000)(Hackers Design Software) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
+| Tonakaz Muzakez (2000)(Hackers Design Software) | trd | Pentagon 128K | Good | Exact | Matches the reference emulator over a three minute run |
 | Total Eclipse's Talisman Demo (1991)(Total Eclipse)[128K] | tap | 128K | Good | Exact | Picture matches the reference emulator |
 | Total Recall Animation (1991)(Outlet Disk Magazine) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Touch Me (19xx)(The Lords)[128K] | tzx | 128K | Good | Exact | Picture matches the reference emulator |

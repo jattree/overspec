@@ -123,7 +123,7 @@ Page 6 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Defender of the Crown (1989)(The Cat) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Defender of the Crown (1989)(The Cat) | tzx | 48K | Ahead | Exact | Gets further than the reference emulator in the same time |
 | Defender of the Crown (1989)(The Cat) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| Defender of the Crown (1989)(The Cat)(ru)[h Fancy] | scl | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
+| Defender of the Crown (1989)(The Cat)(ru)[h Fancy] | scl | Pentagon 128K | Good | Exact | Matches the reference emulator over a three minute run |
 | Defender of the Crown (1989)(The Cat)[128K] | z80 | 128K | Good | Exact | Picture matches the reference emulator |
 | Defender of the Crown (1989)(The Cat)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Defenders of the Earth (1990)(Enigma Variations) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
@@ -208,7 +208,7 @@ Page 6 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Demon from the Darkside III - The Devil's Hand (1988)(Compass Software) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Demon from the Darkside III - The Devil's Hand (1988)(Compass Software)[a] | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Demon from the Darkside III - The Devil's Hand (1988)(Compass Software)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
-| Demon from the Darkside III - The Devil's Hand (1988)(Compass Software)[master tape] | tzx | 48K | Check | Exact | Picture agrees 69% with the reference emulator |
+| Demon from the Darkside III - The Devil's Hand (1988)(Compass Software)[master tape] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Demon from the Darkside III - The Devils Hand (1988)(Compass Software) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Demon from the Darkside III - The Devils Hand (1988)(Compass Software)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Demon from the Darkside IV - Shadows of the Past (1988)(Compass Software) | tap | 48K | Good | Exact | Picture matches the reference emulator |
@@ -467,11 +467,11 @@ Page 6 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Dice (1994)(E.S.A. Productions)(cs) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Dice (2002)(Naffsoft) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Dice Throw (1995)(Vaxalon) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| Dick Tracy (1990)(Proein Soft Line)[re-release] | tzx | 48K | Ahead | Exact | Gets further than the reference emulator in the same time |
+| Dick Tracy (1990)(Proein Soft Line)[re-release] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Dick Tracy (1990)(Titus) | tap | 48K | Ahead | Exact | Runs on while the reference emulator stays on one picture |
-| Dick Tracy (1990)(Titus) | tzx | 48K | Ahead | Exact | Gets further than the reference emulator in the same time |
+| Dick Tracy (1990)(Titus) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Dick Tracy (1990)(Titus)[a] | tap | 48K | Good | Exact | Picture matches the reference emulator |
-| Dick Tracy (1990)(Titus)[a] | tzx | 48K | Ahead | Exact | Gets further than the reference emulator in the same time |
+| Dick Tracy (1990)(Titus)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Dick Tracy (1990)(Titus)[h] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Dick Turpin (1985)(B.J. Curtis)(Side A) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Dick Turpin (1985)(B.J. Curtis)(Side B) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
@@ -531,7 +531,7 @@ Page 6 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Dining (19xx)(-) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Dining (19xx)(-) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Dinkey Digger (1983)(Postern) | tap | 48K | Good | Exact | Picture matches the reference emulator |
-| Dinky Digger (1983)(Postern) | tzx | 48K | Ahead | Exact | Gets further than the reference emulator in the same time |
+| Dinky Digger (1983)(Postern) | tzx | 48K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
 | Dinky Digger (1983)(Postern) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Dinky Digger (1983)(Postern)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Diox (19xx)(EP Software)(es) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
@@ -681,7 +681,7 @@ Page 6 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Do-Do & the Sno-Bees (1983)(Prism Leisure)[re-release] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Dobyvani Hradu (1986)(Antic)(cs) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Doc the Destroyer (1987)(Melbourne House) | tap | 48K | Ahead | Exact | Runs on while the reference emulator stays on one picture |
-| Doc the Destroyer (1987)(Melbourne House) | tzx | 48K | Check | Exact | Picture agrees 78% with the reference emulator |
+| Doc the Destroyer (1987)(Melbourne House) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Doc the Destroyer (1987)(Melbourne House) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Doc the Destroyer (1987)(Melbourne House)[a2] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Doc the Destroyer (1987)(Melbourne House)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
@@ -827,7 +827,7 @@ Page 6 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Doom (demo) (1996)(Digital Reality)[128K] | z80 | 128K | Good | Exact | Picture matches the reference emulator |
 | Doom Mania (1996)(Syndicate) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Doom Mania (1996)(Syndicate)[h Adam] | tap | 48K | Good | Exact | Picture matches the reference emulator |
-| Doom Pre-Releaze v1.5b (demo) (1997)(Digital Reality) | trd | Pentagon 128K | Good | Exact | Matches the reference emulator over a three minute run |
+| Doom Pre-Releaze v1.5b (demo) (1997)(Digital Reality) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Doombase (1986)(Sparklers) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Doombase (1986)(Sparklers) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Doombase (1986)(Sparklers) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
@@ -1082,7 +1082,7 @@ Page 6 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Dragon Quest (1994)(Zenobi Software) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Dragon Quest (1994)(Zenobi Software) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Dragon Slayer (1984)(Double Play Adventures) | tap | 48K | Good | Exact | Picture matches the reference emulator |
-| Dragon Slayer (1984)(Double Play Adventures) | tzx | 48K | Check | Exact | Picture agrees 86% with the reference emulator |
+| Dragon Slayer (1984)(Double Play Adventures) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Dragon Slayer (1984)(Double Play Adventures) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Dragon Slayer (1992)(Dream World Adventures)(Side A) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Dragon Slayer (1992)(Dream World Adventures)(Side B) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
@@ -1181,10 +1181,10 @@ Page 6 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Draughts (1984)(Oasis Software) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Draughts (1984)(Oasis Software) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Draughts Genius (1987)(Rack-It) | sp | 48K | Good | Exact | Picture matches the reference emulator |
-| Draughts Genius (1987)(Rack-It) | tap | 48K | Differs | Exact | Picture agrees only 20% with the reference emulator |
-| Draughts Genius (1987)(Rack-It) | tzx | 48K | Differs | Exact | Picture agrees only 20% with the reference emulator |
+| Draughts Genius (1987)(Rack-It) | tap | 48K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
+| Draughts Genius (1987)(Rack-It) | tzx | 48K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
 | Draughts Genius (1987)(Rack-It) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| Draughts Genius (1987)(Rack-It)[a2] | tzx | 48K | Differs | Exact | Picture agrees only 20% with the reference emulator |
+| Draughts Genius (1987)(Rack-It)[a2] | tzx | 48K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
 | Draughts Genius (1987)(Rack-It)[a2] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Draughts Genius (1987)(Rack-It)[a3] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Draughts Genius (1987)(Rack-It)[a4] | z80 | 48K | Good | Exact | Picture matches the reference emulator |

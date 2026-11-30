@@ -53,7 +53,7 @@ Page 11 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Knight Force (1990)(Titus) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Knight Force (1990)(Titus) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Knight Force (1990)(Titus)[a] | tap | 48K | Good | Exact | Picture matches the reference emulator |
-| Knight Force (1990)(Titus)[h AMD][t] | scl | Pentagon 128K | Check | Exact | Picture agrees 78% with the reference emulator |
+| Knight Force (1990)(Titus)[h AMD][t] | scl | Pentagon 128K | Ahead | Exact | Gets further than the reference emulator in the same time |
 | Knight Force (1990)(Titus)[h] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Knight Force (1990)(Titus)[incomplete] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Knight Ghost (1987)(Dro Soft)(es) | tap | 48K | Good | Exact | Picture matches the reference emulator |
@@ -130,7 +130,7 @@ Page 11 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Knockout (1983)(Mikro-Gen)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Knockout (1985)(Alligata Software)(Part 1 of 2) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Knockout (1985)(Alligata Software)(Part 2 of 2) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| Knockout (1985)(Alligata Software)(Side A) | tzx | 48K | Ahead | Exact | Runs on while the reference emulator stays on one picture |
+| Knockout (1985)(Alligata Software)(Side A) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Knockout (1985)(Alligata Software)(Side B) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Knockout (1985)(Americana Software)(Side A)[re-release] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Knockout (1985)(Americana Software)(Side B)[re-release] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
@@ -270,7 +270,7 @@ Page 11 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Korth Trilogy, The 2 - Besieged - Part 3 - Simulator (1983)(Penguin Books)[16K] | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Korth Trilogy, The 2 - Besieged - Part 3 - Simulator (1983)(Penguin Books)[16K] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Korth Trilogy, The 3 - Into the Empire (1983)(Penguin Books)(Side A)[16K] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
-| Korth Trilogy, The 3 - Into the Empire (1983)(Penguin Books)(Side B)[16K] | tzx | 48K | Ahead | Exact | Gets further than the reference emulator in the same time |
+| Korth Trilogy, The 3 - Into the Empire (1983)(Penguin Books)(Side B)[16K] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Korth Trilogy, The 3 - Into the Empire - Part 1 - Fog (1983)(Penguin Books)[16K] | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Korth Trilogy, The 3 - Into the Empire - Part 1 - Fog (1983)(Penguin Books)[16K] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Korth Trilogy, The 3 - Into the Empire - Part 2 - Oldren (1983)(Penguin Books)[16K] | tap | 48K | Good | Exact | Picture matches the reference emulator |
@@ -479,8 +479,8 @@ Page 11 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Lancelot (1988)(Mandarin Software)(Side B) | dsk | +3 | Good | Exact | Picture matches the reference emulator |
 | Lancelot (1988)(Mandarin Software)[128K] | tzx | 128K | Ahead | Exact | Runs on while the reference emulator stays on one picture |
 | Lancelot (1988)(Mandarin Software)[h] | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
-| Lancer Lord (1983)(Rabbit Software)[16K] | tap | 48K | Ahead | Exact | Gets further than the reference emulator in the same time |
-| Lancer Lord (1983)(Rabbit Software)[16K] | tzx | 48K | Ahead | Exact | Gets further than the reference emulator in the same time |
+| Lancer Lord (1983)(Rabbit Software)[16K] | tap | 48K | Good | Exact | Picture matches the reference emulator |
+| Lancer Lord (1983)(Rabbit Software)[16K] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Lancer Lord (1983)(Rabbit Software)[16K] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Lancer Lord (1983)(Rabbit Software)[a][16K] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Land of Sagan (1983)(Mikro-Gen) | tap | 48K | Good | Exact | Picture matches the reference emulator |
@@ -591,8 +591,8 @@ Page 11 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Last Hero of the Light Force (demo) (1996)(Delirium Hackers Group)(ru) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Last Hero of the Light Force - Book (1998)(Excess Team)(ru)(Disk 1 of 2) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Last Hero of the Light Force - Book (1998)(Excess Team)(ru)(Disk 2 of 2) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
-| Last Hero of the Light Force - Part 1 - Orc's Lair (1998)(Excess Team)(ru)(Disk 1 of 2) | trd | Pentagon 128K | Check | Exact | Picture agrees 62% with the reference emulator |
-| Last Hero of the Light Force - Part 1 - Orc's Lair (1998)(Excess Team)(ru)(Disk 1 of 2)[a] | trd | Pentagon 128K | Good | Exact | Matches the reference emulator over a three minute run |
+| Last Hero of the Light Force - Part 1 - Orc's Lair (1998)(Excess Team)(ru)(Disk 1 of 2) | trd | Pentagon 128K | Ahead | Exact | Gets further than the reference emulator in the same time |
+| Last Hero of the Light Force - Part 1 - Orc's Lair (1998)(Excess Team)(ru)(Disk 1 of 2)[a] | trd | Pentagon 128K | Check | Exact | Picture agrees 65% with the reference emulator |
 | Last Hero of the Light Force - Part 1 - Orc's Lair (1998)(Excess Team)(ru)(Disk 2 of 2) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Last Hero of the Light Force - Part 1 - Orc's Lair (demo) (1997)(Excess Team)(ru) | trd | Pentagon 128K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
 | Last Hero of the Light Force - Part 1 - Orc's Lair (demo) (1997)(Excess Team)(ru)[a] | trd | Pentagon 128K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
@@ -757,7 +757,7 @@ Page 11 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Lemmings (1991)(Psygnosis)(Side B) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Lemmings - File Editor (19xx)(-) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Len's Chuntey Challenge (2001)(Maxwell, Alan)[b][csscgc2001] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
-| Len's Chuntey Challenge (2001)(Maxwell, Alan)[csscgc2001] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
+| Len's Chuntey Challenge (2001)(Maxwell, Alan)[csscgc2001] | tzx | 48K | Ahead | Exact | Runs on while the reference emulator stays on one picture |
 | Lenda da Gavea, A (1987)(Stop Informatica)(pt) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Leopard (19xx)(-)(es) | z80 | 48K | Good | Exact | Matches the reference emulator over a three minute run |
 | Leopard Lord (1983)(Kayde Software) | tap | 48K | Good | Exact | Picture matches the reference emulator |
@@ -793,7 +793,7 @@ Page 11 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Leviathan - Moonscape (1987)(English Software)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Levitation (1985)(Michael Beresford) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Liberator (1983)(Lyversoft) | tap | 48K | Good | Exact | Picture matches the reference emulator |
-| Liberator (1983)(Lyversoft) | tzx | 48K | Ahead | Exact | Gets further than the reference emulator in the same time |
+| Liberator (1983)(Lyversoft) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Liberator (1983)(Lyversoft) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Liberator (1983)(Lyversoft)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Liberator (1989)(Proein Soft Line) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
@@ -806,13 +806,13 @@ Page 11 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Life of a Lone Electron, The (1993)(Zenobi Software) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Life of Harry, The (1985)(Cascade Games) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Life of Harry, The (1985)(Cascade Games) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| Life-Term (1987)(Alternative Software) | tap | 48K | Good | Exact | Matches the reference emulator over a three minute run |
-| Life-Term (1987)(Alternative Software) | tzx | 48K | Good | Exact | Matches the reference emulator over a three minute run |
+| Life-Term (1987)(Alternative Software) | tap | 48K | Good | Exact | Picture matches the reference emulator |
+| Life-Term (1987)(Alternative Software) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Life-Term (1987)(Alternative Software) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| Life-Term (1987)(Alternative Software)[a2] | tzx | 48K | Good | Exact | Matches the reference emulator over a three minute run |
-| Life-Term (1987)(Alternative Software)[a3] | tzx | 48K | Good | Exact | Matches the reference emulator over a three minute run |
-| Life-Term (1987)(Alternative Software)[a] | tap | 48K | Good | Exact | Matches the reference emulator over a three minute run |
-| Life-Term (1987)(Alternative Software)[a] | tzx | 48K | Good | Exact | Matches the reference emulator over a three minute run |
+| Life-Term (1987)(Alternative Software)[a2] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
+| Life-Term (1987)(Alternative Software)[a3] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
+| Life-Term (1987)(Alternative Software)[a] | tap | 48K | Good | Exact | Picture matches the reference emulator |
+| Life-Term (1987)(Alternative Software)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Life-Term (1987)(Alternative Software)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Lifeboat (1986)(River Software) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Lifeboat (1986)(River Software) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
@@ -854,7 +854,7 @@ Page 11 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Light Force (1986)(Faster Than Light)[a] | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Light Force (1986)(Faster Than Light)[a] | tzx | 48K | Check | Exact | Picture agrees 82% with the reference emulator |
 | Light Force (1986)(Faster Than Light)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| Light Force (1986)(Faster Than Light)[cr Pche] | tzx | 48K | Check | Exact | Picture agrees 82% with the reference emulator |
+| Light Force (1986)(Faster Than Light)[cr Pche] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Light Force (1986)(Rack-It)[a][re-release] | tzx | 48K | Check | Exact | Picture agrees 82% with the reference emulator |
 | Light Force (1986)(Rack-It)[re-release] | tzx | 48K | Check | Exact | Picture agrees 82% with the reference emulator |
 | Light the Conk (1991)(Dominic Morris) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
@@ -971,12 +971,12 @@ Page 11 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Locodriver 7 (1988)(Ashley Greenup) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Locodriver 8 (1988)(Ashley Greenup) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Locodriver 9 (1988)(Ashley Greenup) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
-| Locomotion (1985)(Mastertronic) | tzx | 48K | Good | Exact | Matches the reference emulator over a three minute run |
+| Locomotion (1985)(Mastertronic) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Locomotion (1985)(Mastertronic) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| Locomotion (1985)(Mastertronic)[a2] | tzx | 48K | Good | Exact | Matches the reference emulator over a three minute run |
+| Locomotion (1985)(Mastertronic)[a2] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Locomotion (1985)(Mastertronic)[a2] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| Locomotion (1985)(Mastertronic)[a3] | tzx | 48K | Good | Exact | Matches the reference emulator over a three minute run |
-| Locomotion (1985)(Mastertronic)[a] | tzx | 48K | Good | Exact | Matches the reference emulator over a three minute run |
+| Locomotion (1985)(Mastertronic)[a3] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
+| Locomotion (1985)(Mastertronic)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Locomotion (1985)(Mastertronic)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Locospotter (1988)(Ashley Greenup) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Lode Runner (1984)(Software Projects)(Part 1 of 2) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
@@ -999,7 +999,7 @@ Page 11 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Lombrix (1984)(ERE Informatique)(fr) | tap | 48K | Differs | Exact | Picture agrees only 7% with the reference emulator |
 | Lombrix (1984)(ERE Informatique)(fr) | tzx | 48K | Differs | Exact | Picture agrees only 7% with the reference emulator |
 | Lombrix (1984)(ERE Informatique)(fr) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| London Adventure (1985)(Fridaysoft) | tzx | 48K | Ahead | Exact | Gets further than the reference emulator in the same time |
+| London Adventure (1985)(Fridaysoft) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | London Adventure (1985)(Fridaysoft) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Lone Wolf - Flight from the Dark (1984)(Hutchinson Computer Publishing) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Lone Wolf - Flight from the Dark (1984)(Hutchinson Computer Publishing) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
@@ -1070,10 +1070,10 @@ Page 11 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Lord of the Rings - Game One (1986)(Melbourne House)(Side B) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Lord of the Rings - Game One (1986)(Melbourne House)(Side B)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Lord of the Rings - Game One (1986)(Melbourne House)(Tape 1 of 2 Side A) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
-| Lord of the Rings - Game One (1986)(Melbourne House)(Tape 1 of 2 Side B) | tzx | 48K | Check | Exact | The reference emulator gets further in the same time |
+| Lord of the Rings - Game One (1986)(Melbourne House)(Tape 1 of 2 Side B) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Lord of the Rings - Game One (1986)(Melbourne House)(Tape 1 of 2 Side B)[b] | tzx | 48K | Ahead | Exact | Runs on while the reference emulator stays on one picture |
 | Lord of the Rings - Game One (1986)(Melbourne House)(Tape 2 of 2 Side A) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
-| Lord of the Rings - Game One (1986)(Melbourne House)(Tape 2 of 2 Side B) | tzx | 48K | Check | Exact | The reference emulator gets further in the same time |
+| Lord of the Rings - Game One (1986)(Melbourne House)(Tape 2 of 2 Side B) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Lord of the Rings - Game Two - Shadows of Mordor (1987)(Melbourne House) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Lord of the Rings - Game Two - Shadows of Mordor (1987)(Melbourne House) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Lord of the Rings - Game Two - Shadows of Mordor (1987)(Melbourne House) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
@@ -1418,7 +1418,7 @@ Page 11 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Magnetic Moon (1989)(FSF Adventures)(Part 1 of 3)[128K][registered] | z80 | 128K | Good | Exact | Picture matches the reference emulator |
 | Magnetic Moon (1989)(FSF Adventures)(Part 1 of 3)[128K][shareware] | z80 | 128K | Good | Exact | Picture matches the reference emulator |
 | Magnetic Moon (1989)(FSF Adventures)(Part 2 of 3) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| Magnetic Moon (1989)(FSF Adventures)(Part 2 of 3)[128K] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
+| Magnetic Moon (1989)(FSF Adventures)(Part 2 of 3)[128K] | tzx | 128K | Ahead | Exact | Runs on while the reference emulator stays on one picture |
 | Magnetic Moon (1989)(FSF Adventures)(Part 2 of 3)[128K][registered] | z80 | 128K | Good | Exact | Picture matches the reference emulator |
 | Magnetic Moon (1989)(FSF Adventures)(Part 2 of 3)[128K][shareware] | z80 | 128K | Good | Exact | Picture matches the reference emulator |
 | Magnetic Moon (1989)(FSF Adventures)(Part 3 of 3) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
@@ -1459,7 +1459,7 @@ Page 11 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Mah Jongg (1992)(Proxima Software)(cs) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Mah Jongg (1992)(Proxima Software)(cs) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Mahownie's Light (1986)(K-Soft) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
-| Mailstrom (1986)(Erbe Software)[re-release] | tzx | 48K | Differs | Exact | Picture agrees only 28% with the reference emulator |
+| Mailstrom (1986)(Erbe Software)[re-release] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Mailstrom (1986)(Ocean) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Mailstrom (1986)(Ocean) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Mailstrom (1986)(Ocean)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |

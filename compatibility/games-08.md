@@ -124,7 +124,7 @@ Page 8 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Frankenstein (1987)(CRL Group)(Side A) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Frankenstein (1987)(CRL Group)(Side A)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Frankenstein (1987)(CRL Group)(Side B) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
-| Frankenstein 2000 (1985)(Icon Software) | tap | 48K | Differs | Exact | Picture agrees only 10% with the reference emulator |
+| Frankenstein 2000 (1985)(Icon Software) | tap | 48K | Differs | Exact | Picture agrees only 9% with the reference emulator |
 | Frankenstein 2000 (1985)(Icon Software) | tzx | 48K | Good | Exact | Matches the reference emulator over a three minute run |
 | Frankenstein 2000 (1985)(Icon Software) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Frankenstein Jnr (1990)(Codemasters) | tap | 48K | Good | Exact | Picture matches the reference emulator |
@@ -396,7 +396,7 @@ Page 8 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Fuksoft (1987)(Sybilasoft)(sk)[a][128K] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
 | Fuksoft II (1989)(Raxoft)(cs)[128K] | tzx | 128K | Ahead | Exact | Runs on while the reference emulator stays on one picture |
 | Fuksoft II (1989)(Raxoft)(cs)[128K] | z80 | 128K | Good | Exact | Picture matches the reference emulator |
-| Full Shit (demo) (1999)(Cyber Punks Universal)(ru) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
+| Full Shit (demo) (1999)(Cyber Punks Universal)(ru) | trd | Pentagon 128K | Good | Exact | Matches the reference emulator over a three minute run |
 | Full Throttle (1984)(2.99)[re-release] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Full Throttle (1984)(Micromega) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Full Throttle (1984)(Micromega) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
@@ -450,7 +450,7 @@ Page 8 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Future Games (1986)(Mastertronic)(Part 2 of 2)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Future Games (1986)(Mastertronic)(Side A) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Future Games (1986)(Mastertronic)(Side A)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
-| Future Games (1986)(Mastertronic)(Side B) | tzx | 48K | Good | Exact | Matches the reference emulator over a three minute run |
+| Future Games (1986)(Mastertronic)(Side B) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Future Games (1986)(Mastertronic)(Side B)[a] | tzx | 48K | Good | Exact | Matches the reference emulator over a three minute run |
 | Future Knight (1986)(Erbe Software)[48-128K][re-release] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
 | Future Knight (1986)(Erbe Software)[a2][48-128K][re-release] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
@@ -780,7 +780,7 @@ Page 8 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Gazza II (1991)(Empire Software)[128K] | z80 | 128K | Good | Exact | Picture matches the reference emulator |
 | Gazza II (1991)(Empire Software)[48-128K] | tap | 128K | Good | Exact | Picture matches the reference emulator |
 | Gazza II (1991)(Empire Software)[48-128K] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
-| Gazza II (1991)(Empire Software)[h Msoft] | scl | Pentagon 128K | Check | Exact | Picture agrees 86% with the reference emulator |
+| Gazza II (1991)(Empire Software)[h Msoft] | scl | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Gazza's Super Soccer (1990)(Empire Software) | dsk | +3 | Good | Exact | Picture matches the reference emulator |
 | Gazza's Super Soccer (1990)(Empire Software)[48-128K] | tzx | 128K | Differs | Exact | Picture agrees only 2% with the reference emulator |
 | Gazza's Super Soccer (1990)(Proein Soft Line)(es)[48-128K][re-release] | tzx | 128K | Differs | Exact | Picture agrees only 2% with the reference emulator |
@@ -861,7 +861,7 @@ Page 8 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | GFL Championship Football (1987)(Gamestar) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | GFL Championship Football (1987)(Gamestar) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | GFL Championship Football (1987)(Gamestar)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
-| Ghost Embustes 2 v1 (1990)(LOKOsoft)(ES) | tzx | 48K | Ahead | Exact | Gets further than the reference emulator in the same time |
+| Ghost Embustes 2 v1 (1990)(LOKOsoft)(ES) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Ghost Hunt (1983)(PSS) | tap | 48K | Ahead | Exact | Gets further than the reference emulator in the same time |
 | Ghost Hunt (1983)(PSS) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Ghost Hunt (1984)(Kryptronic)[re-release] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
@@ -1396,17 +1396,17 @@ Page 8 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Grande Fuga, La (1985)(Turbo Game)(it)[aka Monty is Innocent] | tap | 48K | Ahead | Exact | Runs on while the reference emulator stays on one picture |
 | Grandpa Joe Plays the Open (1986)(Global Games) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Grange Hill (1987)(Argus Press Software) | tap | 48K | Ahead | Exact | Gets further than the reference emulator in the same time |
-| Grange Hill (1987)(Argus Press Software) | tzx | 48K | Ahead | Exact | Gets further than the reference emulator in the same time |
+| Grange Hill (1987)(Argus Press Software) | tzx | 48K | Check | Exact | Picture agrees 73% with the reference emulator |
 | Grange Hill (1987)(Argus Press Software) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Grange Hill (1987)(Argus Press Software)[128K] | tap | 128K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
-| Grange Hill (1987)(Argus Press Software)[128K] | tzx | 128K | Ahead | Exact | Gets further than the reference emulator in the same time |
+| Grange Hill (1987)(Argus Press Software)[128K] | tzx | 128K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
 | Grange Hill (1987)(Argus Press Software)[128K] | z80 | 128K | Good | Exact | Picture matches the reference emulator |
-| Grange Hill (1987)(Argus Press Software)[a] | tap | 48K | Check | Exact | Picture agrees 76% with the reference emulator |
+| Grange Hill (1987)(Argus Press Software)[a] | tap | 48K | Check | Exact | Picture agrees 73% with the reference emulator |
 | Grange Hill (1987)(Argus Press Software)[a] | tzx | 48K | Ahead | Exact | Gets further than the reference emulator in the same time |
 | Grange Hill (1987)(Argus Press Software)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Grange Hill (1987)(Argus Press Software)[a][128K] | tap | 128K | Check | Exact | The reference emulator gets further in the same time |
 | Grange Hill (1987)(Bug-Byte Software)[128K][re-release] | tzx | 128K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
-| Grange Hill (1987)(Bug-Byte Software)[re-release] | tzx | 48K | Check | Exact | Picture agrees 76% with the reference emulator |
+| Grange Hill (1987)(Bug-Byte Software)[re-release] | tzx | 48K | Check | Exact | Picture agrees 73% with the reference emulator |
 | Grasp (1983)(Camel Micros) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Gravity Wars (1996)(Scorpion) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Great Britain Limited (1982)(Hessel Software) | tzx | 48K | Good | Exact | Picture matches the reference emulator |

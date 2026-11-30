@@ -538,7 +538,7 @@ Page 3 of 3. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Sys 64 (1983)(Artic Computing) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Sys 64 (1983)(Artic Computing)[16K] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Sys 64 (1983)(Artic Computing)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
-| Sys 64 Demonstration (1983)(Artic Computing) | tzx | 48K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
+| Sys 64 Demonstration (1983)(Artic Computing) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Sys 64 Demonstration (1983)(Artic Computing) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | System-Data (1984)(Dirk Buchwald)(de) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | System-Data (1984)(Dirk Buchwald)(de) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
@@ -1107,26 +1107,26 @@ Page 3 of 3. What the words mean is on the [main page](../COMPATIBILITY.md).
 | ZX Spectrum+ User Guide Companion Cassette (1984)(Sinclair Research) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | ZX Spectrum+ User Guide Companion Cassette (1984)(Sinclair Research)(de)(Part 1 of 2) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | ZX Spectrum+ User Guide Companion Cassette (1984)(Sinclair Research)(de)(Side A) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
-| ZX Spectrum+ User Guide Companion Cassette (1984)(Sinclair Research)(de)(Side B) | tzx | 48K | Check | Exact | Picture agrees 72% with the reference emulator |
+| ZX Spectrum+ User Guide Companion Cassette (1984)(Sinclair Research)(de)(Side B) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | ZX Spectrum+ User Guide Companion Cassette (1984)(Sinclair Research)(es) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | ZX Spectrum+ User Guide Companion Cassette (1984)(Sinclair Research)(es) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | ZX Spectrum+ User Guide Companion Cassette (1984)(Sinclair Research)(fr) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | ZX Spectrum+ User Guide Companion Cassette (1984)(Sinclair Research)(fr) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | ZX Spectrum+ User Guide Companion Cassette (1984)(Sinclair Research)(Part 1 of 2) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | ZX Spectrum+ User Guide Companion Cassette (1984)(Sinclair Research)(Part 2 of 2) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| ZX Spectrum+ User Guide Companion Cassette (1984)(Sinclair Research)(Side A) | tzx | 48K | Check | Exact | The reference emulator gets further in the same time |
+| ZX Spectrum+ User Guide Companion Cassette (1984)(Sinclair Research)(Side A) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | ZX Spectrum+ User Guide Companion Cassette (1984)(Sinclair Research)(Side A)[a2] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | ZX Spectrum+ User Guide Companion Cassette (1984)(Sinclair Research)(Side A)[a3] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | ZX Spectrum+ User Guide Companion Cassette (1984)(Sinclair Research)(Side A)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
-| ZX Spectrum+ User Guide Companion Cassette (1984)(Sinclair Research)(Side B) | tzx | 48K | Ahead | Exact | Gets further than the reference emulator in the same time |
-| ZX Spectrum+ User Guide Companion Cassette (1984)(Sinclair Research)(Side B)[a2] | tzx | 48K | Ahead | Exact | Gets further than the reference emulator in the same time |
-| ZX Spectrum+ User Guide Companion Cassette (1984)(Sinclair Research)(Side B)[a3] | tzx | 48K | Check | Exact | Picture agrees 72% with the reference emulator |
+| ZX Spectrum+ User Guide Companion Cassette (1984)(Sinclair Research)(Side B) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
+| ZX Spectrum+ User Guide Companion Cassette (1984)(Sinclair Research)(Side B)[a2] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
+| ZX Spectrum+ User Guide Companion Cassette (1984)(Sinclair Research)(Side B)[a3] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | ZX Spectrum+ User Guide Companion Cassette (1984)(Sinclair Research)(Side B)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | ZX Toolkit (1983)(MW Gamesworld) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | ZX Turbo Assembler v3.0 (19xx)(-)(ru) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | ZX-7 (1990)(Ultrasoft)(sk) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
-| ZX-Navigator v1.2 (2001)(Explosive Team)(ru) | trd | Pentagon 128K | Check | Exact | Picture agrees 88% with the reference emulator |
-| ZX-Navigator v1.3 (2001)(Explosive Team)(ru) | trd | Pentagon 128K | Check | Exact | Picture agrees 88% with the reference emulator |
+| ZX-Navigator v1.2 (2001)(Explosive Team)(ru) | trd | Pentagon 128K | Check | Exact | Picture agrees 86% with the reference emulator |
+| ZX-Navigator v1.3 (2001)(Explosive Team)(ru) | trd | Pentagon 128K | Check | Exact | Picture agrees 85% with the reference emulator |
 | ZX-Windows v1.4 (1999)(Myth)(ru) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | ZX-Windows v1.6 (2001)(Myth)(ru)(Disk 1 of 2) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | ZX-Windows v1.6 (2001)(Myth)(ru)(Disk 2 of 2) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |

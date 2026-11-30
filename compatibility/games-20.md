@@ -267,7 +267,7 @@ Page 20 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Witchcraft (2006)(Caubet, Josep Coletas)(ES)[aka Witchcraft La Cripta de Khot] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Witchcraft Edicion Oro (2007)(Caubet, Josep Coletas)(ES) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Witchfiend (1986)(Strobe)[128K] | tap | 128K | Good | Exact | Picture matches the reference emulator |
-| Witchfiend (1986)(Strobe)[128K] | tzx | 128K | Good | Exact | Matches the reference emulator over a three minute run |
+| Witchfiend (1986)(Strobe)[128K] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
 | Witchfiend (1986)(Strobe)[128K] | z80 | 128K | Good | Exact | Picture matches the reference emulator |
 | Witchfiend (1986)(Strobe)[a2][128K] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
 | Witchfiend (1986)(Strobe)[a3][128K] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
@@ -412,7 +412,7 @@ Page 20 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | World Cup (1990)(D&H Games) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | World Cup (1990)(D&H Games) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | World Cup (1990)(D&H Games) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| World Cup (1991)(Cult Games) | tzx | 48K | Check | Exact | Picture agrees 69% with the reference emulator |
+| World Cup (1991)(Cult Games) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | World Cup Carnival (1986)(U.S. Gold) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | World Cup Carnival (1986)(U.S. Gold)[128K][aka World Cup Football] | z80 | 128K | Good | Exact | Picture matches the reference emulator |
 | World Cup Carnival (1986)(U.S. Gold)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
@@ -480,14 +480,14 @@ Page 20 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | World Series Baseball (1989)(Erbe Software)[re-release] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | World Series Basketball (1985)(Erbe Software)[re-release] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | World Series Basketball (1985)(Erbe Software)[small case][re-release] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
-| World Series Basketball (1985)(Imagine Software) | tzx | 48K | Check | Exact | Picture agrees 56% with the reference emulator |
+| World Series Basketball (1985)(Imagine Software) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | World Series Basketball (1985)(Imagine Software) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | World Series Basketball (1985)(Imagine Software)[a2] | tzx | 48K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
 | World Series Basketball (1985)(Imagine Software)[a2] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | World Series Basketball (1985)(Imagine Software)[a3] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | World Series Basketball (1985)(Imagine Software)[a] | tzx | 48K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
 | World Series Basketball (1985)(Imagine Software)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| World Series Basketball (1985)(Imagine Software)[cr Digital Cracking Service] | tap | 48K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
+| World Series Basketball (1985)(Imagine Software)[cr Digital Cracking Service] | tap | 48K | Good | Exact | Matches the reference emulator over a three minute run |
 | World Series Cricket (1984)(Bosoft)(Side A) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | World Series Cricket (1984)(Bosoft)(Side B) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | World Soccer (1990)(Zeppelin Games) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
@@ -947,7 +947,7 @@ Page 20 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Zipper Flipper (1984)(Sinclair Research) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Zipper Flipper (1984)(Sinclair Research) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Zipper Flipper (1984)(Sinclair Research)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
-| Zly Sen Frantiska Kovdelky (1990)(Proxima Software)(cs)[h AMD] | scl | Pentagon 128K | Check | Exact | Picture agrees 66% with the reference emulator |
+| Zly Sen Frantiska Kovdelky (1990)(Proxima Software)(cs)[h AMD] | scl | Pentagon 128K | Check | Exact | Picture agrees 64% with the reference emulator |
 | Zodiac Strip (1984)(Suzy Soft)(sr) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Zodiac Strip (1985)(Suzy Soft)(sr) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Zodiac Strip (1985)(Suzy Soft)(sr) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
@@ -1088,7 +1088,7 @@ Page 20 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | ZxZvm - Ballyhoo (1986)(Infocom) | dsk | +3 | Good | Exact | Picture matches the reference emulator |
 | ZxZvm - Baltimore 24 - An Exercise in Interactive Fiction (1997)(Howard A. Sherman) | dsk | +3 | Good | Exact | Picture matches the reference emulator |
 | ZxZvm - Bedlam - An Interactive Preview (1997)(Michael Zey) | dsk | +3 | Good | Exact | Picture matches the reference emulator |
-| ZxZvm - Bloodline - An Interactive Coming-of-Age (1998)(Liza Daly) | dsk | +3 | Good | Exact | Picture matches the reference emulator |
+| ZxZvm - Bloodline - An Interactive Coming-of-Age (1998)(Liza Daly) | dsk | +3 | Good | Exact | Matches the reference emulator over a three minute run |
 | ZxZvm - Blow Job Drifter - An Interactive You Know What (1998)(Big Al) | dsk | +3 | Good | Exact | Picture matches the reference emulator |
 | ZxZvm - Border Zone - A Game of Intrigue (1987)(Infocom) | dsk | +3 | Ahead | Exact | Runs on while the reference emulator stays on one picture |
 | ZxZvm - BSE - An Interactive Epidemic (1996)(Chris Smith) | dsk | +3 | Good | Exact | Picture matches the reference emulator |
@@ -1121,7 +1121,7 @@ Page 20 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | ZxZvm - Hitchhiker's Guide to the Galaxy - A Science Fiction Story (1984)(Infocom) | dsk | +3 | Good | Exact | Picture matches the reference emulator |
 | ZxZvm - Hitchhiker's Guide to the Galaxy - Solid Gold Edition - A Science Fiction Story (1987)(Infocom) | dsk | +3 | Good | Exact | Picture matches the reference emulator |
 | ZxZvm - Hollywood Hijinx - A Zany Treasure Hunt (1986)(Infocom) | dsk | +3 | Good | Exact | Picture matches the reference emulator |
-| ZxZvm - Human Resources Stories - In Search of Employment (1998)(Harry M. Hardjono) | dsk | +3 | Good | Exact | Picture matches the reference emulator |
+| ZxZvm - Human Resources Stories - In Search of Employment (1998)(Harry M. Hardjono) | dsk | +3 | Good | Exact | Matches the reference emulator over a three minute run |
 | ZxZvm - I-0 - Jailbait on Interstate Zero v1.21 (1997)(Adam Cadre) | dsk | +3 | Ahead | Exact | Runs on while the reference emulator stays on one picture |
 | ZxZvm - In the End (1996)(Joe Mason) | dsk | +3 | Good | Exact | Picture matches the reference emulator |
 | ZxZvm - In the SpotLight - An Unexpected Intelligence Test (1998)(John Byrd) | dsk | +3 | Good | Exact | Picture matches the reference emulator |

@@ -299,7 +299,7 @@ Page 17 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Space Saving Mission (1985)(Ultravideo Soft)(cs) | tzx | 48K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
 | Space Saving Mission (1985)(Ultravideo Soft)(cs) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Space Search (1983)(Cascade Games)[16K] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| Space Shuttle - A Journey into Space (1984)(Activision) | tap | 48K | Good | Exact | Matches the reference emulator over a three minute run |
+| Space Shuttle - A Journey into Space (1984)(Activision) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Space Shuttle - A Journey into Space (1984)(Activision) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Space Shuttle - A Journey into Space (1984)(Activision)[a2] | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Space Shuttle - A Journey into Space (1984)(Activision)[a] | tap | 48K | Good | Exact | Picture matches the reference emulator |
@@ -356,7 +356,7 @@ Page 17 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Spawn of Evil (1983)(DK'Tronics)(Side A)[16K] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Spawn of Evil (1983)(DK'Tronics)(Side B)[16K] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Spawn of Evil (1983)(DK'Tronics)(Side B)[a2][16K] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
-| Spawn of Evil (1983)(DK'Tronics)(Side B)[a][16K] | tzx | 48K | Good | Exact | Matches the reference emulator over a three minute run |
+| Spawn of Evil (1983)(DK'Tronics)(Side B)[a][16K] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Spawn of Evil (1983)(DK'Tronics)[16K] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Spawn of Evil (1983)(DK'Tronics)[a][16K] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Spawn of Evil - Intro (1983)(DK'Tronics)[16K] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
@@ -638,7 +638,7 @@ Page 17 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Splat (1988)(System 4)[re-release] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Splat! (1983)(Alternative Software)[re-release] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Splat! (1983)(Incentive Software) | tap | 48K | Good | Exact | Picture matches the reference emulator |
-| Splat! (1983)(Incentive Software) | tzx | 48K | Differs | Exact | Picture agrees only 2% with the reference emulator |
+| Splat! (1983)(Incentive Software) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Splat! (1983)(Incentive Software) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Splat! (1983)(Incentive Software)[a2] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Splat! (1983)(Incentive Software)[a3] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
@@ -729,14 +729,14 @@ Page 17 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Spy vs Spy (1985)(Beyond Software) | tap | 48K | Ahead | Exact | Gets further than the reference emulator in the same time |
 | Spy vs Spy (1985)(Beyond Software) | tzx | 48K | Good | Exact | Matches the reference emulator over a three minute run |
 | Spy vs Spy (1985)(Beyond Software) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| Spy vs Spy (1985)(Beyond Software)[a2] | tap | 48K | Check | Exact | The reference emulator gets further in the same time |
-| Spy vs Spy (1985)(Beyond Software)[a2] | tzx | 48K | Check | Exact | The reference emulator gets further in the same time |
+| Spy vs Spy (1985)(Beyond Software)[a2] | tap | 48K | Good | Exact | Picture matches the reference emulator |
+| Spy vs Spy (1985)(Beyond Software)[a2] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Spy vs Spy (1985)(Beyond Software)[a2] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| Spy vs Spy (1985)(Beyond Software)[a3] | tzx | 48K | Check | Exact | The reference emulator gets further in the same time |
-| Spy vs Spy (1985)(Beyond Software)[a] | tap | 48K | Check | Exact | The reference emulator gets further in the same time |
+| Spy vs Spy (1985)(Beyond Software)[a3] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
+| Spy vs Spy (1985)(Beyond Software)[a] | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Spy vs Spy (1985)(Beyond Software)[a] | tzx | 48K | Ahead | Exact | Gets further than the reference emulator in the same time |
 | Spy vs Spy (1985)(Beyond Software)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| Spy vs Spy (1985)(Hi-Tec Software)[re-release] | tzx | 48K | Check | Exact | The reference emulator gets further in the same time |
+| Spy vs Spy (1985)(Hi-Tec Software)[re-release] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Spy vs Spy (1985)(Zafiro Software Division)[re-release] | tzx | 48K | Good | Exact | Matches the reference emulator over a three minute run |
 | Spy vs Spy II - The Island Caper (1987)(Databyte) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Spy vs Spy II - The Island Caper (1987)(Databyte) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
@@ -809,11 +809,11 @@ Page 17 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Staff of Zaranol, The (1984)(CCS) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Staff of Zaranol, The (1984)(CCS) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Staff of Zaranol, The (1984)(CCS)[different font] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| Stagecoach (1984)(Compulogical)[re-release] | tzx | 48K | Good | Exact | Matches the reference emulator over a three minute run |
-| Stagecoach (1984)(Creative Sparks) | tap | 48K | Good | Exact | Matches the reference emulator over a three minute run |
-| Stagecoach (1984)(Creative Sparks) | tzx | 48K | Good | Exact | Matches the reference emulator over a three minute run |
+| Stagecoach (1984)(Compulogical)[re-release] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
+| Stagecoach (1984)(Creative Sparks) | tap | 48K | Good | Exact | Picture matches the reference emulator |
+| Stagecoach (1984)(Creative Sparks) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Stagecoach (1984)(Creative Sparks) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| Stagecoach (1984)(Creative Sparks)[a] | tzx | 48K | Good | Exact | Matches the reference emulator over a three minute run |
+| Stagecoach (1984)(Creative Sparks)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Stainless Steel (1986)(Erbe Software)[a][re-release] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Stainless Steel (1986)(Erbe Software)[re-release] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Stainless Steel (1986)(Mikro-Gen) | tap | 48K | Good | Exact | Picture matches the reference emulator |
@@ -968,7 +968,7 @@ Page 17 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Star Wars (1987)(Domark)[Haxpoc-Lock loader] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Star Wars (1987)(The Hit Squad)[re-release] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Star Wars (1992)(Erbe Software)[re-release] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
-| Star Wars Droids (1988)(Dro Soft)[re-release] | tzx | 48K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
+| Star Wars Droids (1988)(Dro Soft)[re-release] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Star Wars Droids (1988)(Mastertronic Added Dimension) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Star Wars Droids (1988)(Mastertronic Added Dimension) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Star Wars Droids (1988)(Mastertronic Added Dimension) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
@@ -1021,7 +1021,7 @@ Page 17 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Stardust (1987)(Topo Soft)(es) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Stardust (1987)(Topo Soft)(es)[a2] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Stardust (1987)(Topo Soft)(es)[a3] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
-| Stardust (1987)(Topo Soft)(es)[a] | tzx | 48K | Ahead | Exact | Gets further than the reference emulator in the same time |
+| Stardust (1987)(Topo Soft)(es)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Stardust (1987)(Topo Soft)(es)[t] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Starfinder (1983)(NMS) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Starfinder (1983)(NMS) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
@@ -1153,7 +1153,7 @@ Page 17 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Stifflip & Co. - Part 2 - Epilogue (1987)(Palace Software)[a2] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Stifflip & Co. - Part 2 - Epilogue (1987)(Palace Software)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Stifflip & Co. - Part 2 - Epilogue (1987)(Palace Software)[a][48-128K] | tap | 128K | Good | Exact | Picture matches the reference emulator |
-| Stifflip & Co. - Part 2 - Epilogue (1987)(Palace Software)[h AMD] | scl | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
+| Stifflip & Co. - Part 2 - Epilogue (1987)(Palace Software)[h AMD] | scl | Pentagon 128K | Good | Exact | Matches the reference emulator over a three minute run |
 | Stifflip & Co. - Part 2 - Epilogue (1987)(Palace Software)[m][48-128K] | tzx | 128K | Differs | Exact | Picture agrees only 23% with the reference emulator |
 | Stifflip And Co. (1987)(Erbe Software)(Side A) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Stifflip And Co. (1987)(Erbe Software)(Side B) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
@@ -1443,11 +1443,11 @@ Page 17 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Subacuatic (2009)(Ubhres Productions)(ES)[128K][en and es language] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
 | Subacuatic Reloaded (2009)(Ubhres Productions)(ES)[128K][en and es language] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
 | Subbuteo - The Computer Game (1990)(Electronic Zoo) | dsk | +3 | Good | Exact | Picture matches the reference emulator |
-| Subbuteo - The Computer Game (1990)(Electronic Zoo) | tap | 48K | Ahead | Exact | Gets further than the reference emulator in the same time |
-| Subbuteo - The Computer Game (1990)(Electronic Zoo) | tzx | 48K | Ahead | Exact | Gets further than the reference emulator in the same time |
+| Subbuteo - The Computer Game (1990)(Electronic Zoo) | tap | 48K | Good | Exact | Picture matches the reference emulator |
+| Subbuteo - The Computer Game (1990)(Electronic Zoo) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Subbuteo - The Computer Game (1990)(Electronic Zoo) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Subbuteo - The Computer Game (1990)(Electronic Zoo)[128K] | z80 | 128K | Good | Exact | Picture matches the reference emulator |
-| Subbuteo - The Computer Game (1990)(Electronic Zoo)[a] | tzx | 48K | Ahead | Exact | Gets further than the reference emulator in the same time |
+| Subbuteo - The Computer Game (1990)(Electronic Zoo)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Subbuteo - The Computer Game (1990)(Electronic Zoo)[h AMD] | scl | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Submarine (1983)(Romik Software)[16K] | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Submarine (1983)(Romik Software)[16K] | tzx | 48K | Good | Exact | Picture matches the reference emulator |

@@ -133,7 +133,7 @@ Page 5 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Color Lines (1996)(Computer Work Company)(ru) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Color Lines (1996)(Computer Works Company)(ru) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Color Lines (19xx)(-) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
-| Color Lines 2 (1996)(Entire Group)(ru) | trd | Pentagon 128K | Check | Exact | Picture agrees 77% with the reference emulator |
+| Color Lines 2 (1996)(Entire Group)(ru) | trd | Pentagon 128K | Check | Exact | Picture agrees 68% with the reference emulator |
 | Color Lines 2 (1997)(Yurochka)(ru) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Color Tower (demo) (1997)(Dimiksoft - SSA)(ru) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Coloris (1990)(WoMo Team) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
@@ -152,7 +152,7 @@ Page 5 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Colosseum (1988)(Kixx)[aka Coliseum] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Colossus 4 Bridge (1986)(CDS Microsystems) | dsk | +3 | Good | Exact | Picture matches the reference emulator |
 | Colossus 4 Bridge (1986)(CDS Microsystems) | tap | 48K | Good | Exact | Matches the reference emulator over a three minute run |
-| Colossus 4 Bridge (1986)(CDS Microsystems) | tzx | 48K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
+| Colossus 4 Bridge (1986)(CDS Microsystems) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Colossus 4 Bridge (1986)(CDS Microsystems) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Colossus 4 Bridge (1986)(CDS Microsystems)[a2] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Colossus 4 Bridge (1986)(CDS Microsystems)[a] | tzx | 48K | Good | Exact | Matches the reference emulator over a three minute run |
@@ -425,7 +425,7 @@ Page 5 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Copper (19xx)(Vectis) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Copper (19xx)(Vectis) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Copta (1984)(Omega Software) | tap | 48K | Good | Exact | Picture matches the reference emulator |
-| Copta (1984)(Omega Software) | tzx | 48K | Ahead | Exact | Gets further than the reference emulator in the same time |
+| Copta (1984)(Omega Software) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Copta (1984)(Omega Software) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Copta (1984)(Omega Software)[a2] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Copta (1984)(Omega Software)[a3] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
@@ -437,9 +437,9 @@ Page 5 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | CORE - Cybernetic Organism Recovery Expedition (1986)(A & F Software)[a2] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | CORE - Cybernetic Organism Recovery Expedition (1986)(A & F Software)[a3] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | CORE - Cybernetic Organism Recovery Expedition (1986)(A & F Software)[a] | tap | 48K | Good | Exact | Picture matches the reference emulator |
-| CORE - Cybernetic Organism Recovery Expedition (1986)(A & F Software)[a] | tzx | 48K | Check | Exact | The reference emulator gets further in the same time |
+| CORE - Cybernetic Organism Recovery Expedition (1986)(A & F Software)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | CORE - Cybernetic Organism Recovery Expedition (1986)(A & F Software)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| CORE - Cybernetic Organism Recovery Expedition (1986)(Argus Press Software)[re-release] | tzx | 48K | Check | Exact | The reference emulator gets further in the same time |
+| CORE - Cybernetic Organism Recovery Expedition (1986)(Argus Press Software)[re-release] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Corn Cropper (1983)(CCS) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Corn Cropper (1983)(CCS) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Corn Cropper (1983)(CCS) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
@@ -512,8 +512,8 @@ Page 5 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Cosmic Guerrilla (1983)(Crystal Computing)[16K] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Cosmic Guerrilla (1983)(Crystal Computing)[a2][16K] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Cosmic Guerrilla (1983)(Crystal Computing)[a][16K] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| Cosmic Pirate (1989)(Byte Back) | tap | 48K | Check | Exact | Picture agrees 53% with the reference emulator |
-| Cosmic Pirate (1989)(Byte Back) | tzx | 48K | Check | Exact | Picture agrees 53% with the reference emulator |
+| Cosmic Pirate (1989)(Byte Back) | tap | 48K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
+| Cosmic Pirate (1989)(Byte Back) | tzx | 48K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
 | Cosmic Pirate (1989)(Byte Back) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Cosmic Pirate (1989)(Byte Back)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Cosmic Raiders (1983)(Mikro-Gen)[16K] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
@@ -776,7 +776,7 @@ Page 5 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Critical Mass (1985)(Durell Software) | sp | 48K | Good | Exact | Picture matches the reference emulator |
 | Critical Mass (1985)(Durell Software) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Critical Mass (1985)(Durell Software) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| Critical Mass (1985)(Durell Software)(Side A) | tzx | 48K | Differs | Exact | Picture agrees only 1% with the reference emulator |
+| Critical Mass (1985)(Durell Software)(Side A) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Critical Mass (1985)(Durell Software)(Side B) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Critical Mass (1985)(Durell Software)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Critical Mass (1985)(Durell Software)[cr JanSoft - YUClub] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
@@ -874,11 +874,11 @@ Page 5 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Crystal Orb, The (1984)(CRL Group)[a] | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Crystal Orb, The (1984)(CRL Group)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Crystal Quest (1985)(Pocket Money Software) | tap | 48K | Good | Exact | Picture matches the reference emulator |
-| Crystal Quest (1985)(Pocket Money Software) | tzx | 48K | Check | Exact | Picture agrees 81% with the reference emulator |
+| Crystal Quest (1985)(Pocket Money Software) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Crystal Quest (1985)(Pocket Money Software) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Crystal Quest (1985)(Pocket Money Software)[a2] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Crystal Quest (1985)(Pocket Money Software)[a] | tap | 48K | Good | Exact | Picture matches the reference emulator |
-| Crystal Quest (1985)(Pocket Money Software)[a] | tzx | 48K | Ahead | Exact | Runs on while the reference emulator stays on one picture |
+| Crystal Quest (1985)(Pocket Money Software)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Crystal Quest (1985)(Pocket Money Software)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Crystal Quest (1988)(Chris Chadwick) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Crystals (1984)(Yodasoft) | tap | 48K | Good | Exact | Picture matches the reference emulator |
@@ -1254,7 +1254,7 @@ Page 5 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Dan Dare III - The Escape (1990)(Virgin Games)[a2] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Dan Dare III - The Escape (1990)(Virgin Games)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Dan Dare III - The Escape (1990)(Virgin Games)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| Dan Dare III - The Escape (1990)(Virgin Games)[h AMD] | scl | Pentagon 128K | Check | Exact | Picture agrees 65% with the reference emulator |
+| Dan Dare III - The Escape (1990)(Virgin Games)[h AMD] | scl | Pentagon 128K | Check | Exact | Picture agrees 68% with the reference emulator |
 | Dandy (1986)(Electric Dreams Software) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Dandy (1986)(Electric Dreams Software) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Dandy (1986)(Electric Dreams Software)[128K] | z80 | 128K | Good | Exact | Picture matches the reference emulator |
@@ -1364,7 +1364,7 @@ Page 5 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Dark Square (demo) (1998)(Last Masters Group) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Dark Staff (1991)(F. Oliver) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Dark Star (1985)(Design Design Software) | sp | 48K | Good | Exact | Picture matches the reference emulator |
-| Dark Star (1985)(Design Design Software) | tap | 48K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
+| Dark Star (1985)(Design Design Software) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Dark Star (1985)(Design Design Software) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Dark Star (1985)(Design Design Software) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Dark Star (1985)(Design Design Software)[a2] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
@@ -1449,7 +1449,7 @@ Page 5 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Deadly Evil (1990)(Players Premier Software)[48-128K] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
 | Deadly Evil (1990)(Players Premier Software)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Deadly Mission (1987)(John Henry Enterprises) | tap | 48K | Good | Exact | Picture matches the reference emulator |
-| Deadly Mission (1987)(John Henry Enterprises) | tzx | 48K | Ahead | Exact | Gets further than the reference emulator in the same time |
+| Deadly Mission (1987)(John Henry Enterprises) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Deadly Mission (1987)(John Henry Enterprises)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Deadly Silence (1991)(Elven Adventurers) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Deadly Skeletons (1990)(Prophics Software)(cs) | tap | 48K | Good | Exact | Picture matches the reference emulator |

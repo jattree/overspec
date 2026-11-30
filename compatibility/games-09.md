@@ -583,7 +583,7 @@ Page 9 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Heathrow International Air Traffic Control - London Heathrow (1985)(Hewson Consultants) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Heathrow International Air Traffic Control - Schiphol Amsterdam (1985)(Hewson Consultants) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Heavy Metal (1990)(U.S. Gold)(Side A)[48-128K] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
-| Heavy Metal (1990)(U.S. Gold)(Side B)[48-128K] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
+| Heavy Metal (1990)(U.S. Gold)(Side B)[48-128K] | tzx | 128K | Ahead | Exact | Runs on while the reference emulator stays on one picture |
 | Heavy Metal (1990)(U.S. Gold)[128K] | slt | 128K | Good | Exact | Picture matches the reference emulator |
 | Heavy Metal Mover (1996)(UCM Group) | trd | Pentagon 128K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
 | Heavy on the Magick (1986)(Gargoyle Games) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
@@ -712,11 +712,11 @@ Page 9 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Hermitage, The (1991)(FSF Adventures)[128K][re-release] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
 | Hermitage, The v2 (1989)(Pegasus Developments)[128K] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
 | Hero (1984)(Activision) | sp | 48K | Good | Exact | Picture matches the reference emulator |
-| Hero (1984)(Activision) | tap | 48K | Check | Exact | The reference emulator gets further in the same time |
-| Hero (1984)(Activision) | tzx | 48K | Good | Exact | Matches the reference emulator over a three minute run |
+| Hero (1984)(Activision) | tap | 48K | Good | Exact | Picture matches the reference emulator |
+| Hero (1984)(Activision) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Hero (1984)(Activision) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Hero (1984)(Activision)[a] | tap | 48K | Good | Exact | Picture matches the reference emulator |
-| Hero (1984)(Activision)[a] | tzx | 48K | Check | Exact | The reference emulator gets further in the same time |
+| Hero (1984)(Activision)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Hero (1984)(Activision)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Hero Quest (1991)(Dro Soft)(es)[128K][re-release] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
 | Hero Quest (1991)(Gremlin Graphics Software) | dsk | +3 | Good | Exact | Picture matches the reference emulator |
@@ -1075,7 +1075,7 @@ Page 9 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Hotshot (1988)(Addictive Games)[128K] | z80 | 128K | Good | Exact | Picture matches the reference emulator |
 | Hotshot (1988)(Addictive Games)[48-128K] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
 | Hotshot (1988)(Addictive Games)[a][48-128K] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
-| Hotshots - Fighting Warrior (1986)(The Force) | tzx | 48K | Check | Exact | The reference emulator gets further in the same time |
+| Hotshots - Fighting Warrior (1986)(The Force) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Hotshots - Gyron - Necropolis (1986)(The Force) | tzx | 48K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
 | Hotshots - Mindshadow (1986)(The Force) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Hounds of Hell (1991)(Peter Clark)(Side A)[128K] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
@@ -1338,7 +1338,7 @@ Page 9 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Hyper Sports (1985)(Imagine Software)[SpeedLock 1] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Hyper Sports (1985)(Imagine Software)[SpeedLock 3] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Hyper Sports (1985)(The Hit Squad)[re-release] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
-| Hyper Sports (demo) (1985)(Imagine Software) | tzx | 48K | Ahead | Exact | Gets further than the reference emulator in the same time |
+| Hyper Sports (demo) (1985)(Imagine Software) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Hyperaction (1984)(Silversoft) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Hyperaction (1984)(Silversoft) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Hyperaction (1984)(Silversoft) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
@@ -1399,7 +1399,7 @@ Page 9 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | I of the Mask (1985)(Electric Dreams Software) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | I of the Mask (1985)(Electric Dreams Software)[a2] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | I of the Mask (1985)(Electric Dreams Software)[a3] | tzx | 48K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
-| I of the Mask (1985)(Electric Dreams Software)[a] | tzx | 48K | Check | Exact | The reference emulator gets further in the same time |
+| I of the Mask (1985)(Electric Dreams Software)[a] | tzx | 48K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
 | I Will Survive! (1984)(Aztec Software) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | I'm in Shock (1984)(Artic Computing) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | I'm in Shock (1984)(Artic Computing) | tzx | 48K | Good | Exact | Picture matches the reference emulator |

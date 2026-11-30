@@ -609,7 +609,7 @@ Page 16 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Sextris (1995)(Silicon Brains Group) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Sextris Plus, The (19xx)(B. Michael)(ru) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Seymour at the Movies (1991)(Codemasters) | tap | 48K | Good | Exact | Picture matches the reference emulator |
-| Seymour at the Movies (1991)(Codemasters) | tzx | 48K | Check | Exact | The reference emulator gets further in the same time |
+| Seymour at the Movies (1991)(Codemasters) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Seymour at the Movies (1991)(Codemasters) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Seymour at the Movies (1991)(Codemasters)[128K] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
 | Seymour at the Movies (1991)(Codemasters)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
@@ -708,7 +708,7 @@ Page 16 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Shanghai Karate (1988)(Players Software)(Side A) | tzx | 48K | Good | Exact | Matches the reference emulator over a three minute run |
 | Shanghai Karate (1988)(Players Software)(Side B) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Shanghai Karate (1988)(Players Software)[128K] | tap | 128K | Good | Exact | Picture matches the reference emulator |
-| Shanghai Karate (1988)(Players Software)[128K] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
+| Shanghai Karate (1988)(Players Software)[128K] | tzx | 128K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
 | Shanghai Karate (1988)(Players Software)[128K] | z80 | 128K | Good | Exact | Picture matches the reference emulator |
 | Shanghai Karate (1988)(Players Software)[a][128K] | tap | 128K | Good | Exact | Picture matches the reference emulator |
 | Shanghai Karate (1988)(Players Software)[h AMD] | scl | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
@@ -886,7 +886,7 @@ Page 16 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Shove Off (1990)(Jonathan Cauldwell) | tap | 48K | Good | Exact | Matches the reference emulator over a three minute run |
 | Shove Off (1990)(Jonathan Cauldwell) | tzx | 48K | Good | Exact | Matches the reference emulator over a three minute run |
 | Show Jumping (1986)(Alligata Software) | tap | 48K | Good | Exact | Picture matches the reference emulator |
-| Show Jumping (1986)(Alligata Software) | tzx | 48K | Ahead | Exact | Runs on while the reference emulator stays on one picture |
+| Show Jumping (1986)(Alligata Software) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Show Jumping (1986)(Alligata Software) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Show Jumping (1986)(Alligata Software)[a2] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Show Jumping (1986)(Alligata Software)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
@@ -906,7 +906,7 @@ Page 16 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Shuttle (1983)(Blaby Computer Games)(Side A) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Shuttle (1983)(Blaby Computer Games)(Side B) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Shuttle (1983)(Blaby Computer Games)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| Shuttle (1984)(Activision) | tzx | 48K | Good | Exact | Matches the reference emulator over a three minute run |
+| Shuttle (1984)(Activision) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Shuttle (1984)(Activision)[a] | tzx | 48K | Ahead | Exact | Runs on while the reference emulator stays on one picture |
 | Shuttle Shock (1984)(Software Super Savers) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Shuttle Shock (1984)(Software Super Savers) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
@@ -933,7 +933,7 @@ Page 16 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Sidewalk (1987)(Infogrames) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Sidewalk (1987)(Infogrames) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Sidewalk (1987)(Infogrames)[a] | tap | 48K | Good | Exact | Picture matches the reference emulator |
-| Sidewalk (1987)(Infogrames)[a] | tzx | 48K | Ahead | Exact | Runs on while the reference emulator stays on one picture |
+| Sidewalk (1987)(Infogrames)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Sidewalk (1987)(Infogrames)[h] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Sidewinder II (1989)(Mastertronic Plus) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Sidewinder II (1989)(Mastertronic Plus) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
@@ -1018,7 +1018,7 @@ Page 16 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Silkworm (1989)(Virgin Games)[128K] | z80 | 128K | Good | Exact | Picture matches the reference emulator |
 | Silkworm (1989)(Virgin Games)[a2] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Silkworm (1989)(Virgin Games)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| Silkworm (1989)(Virgin Games)[h Phantasy][t] | scl | Pentagon 128K | Check | Exact | Picture agrees 89% with the reference emulator |
+| Silkworm (1989)(Virgin Games)[h Phantasy][t] | scl | Pentagon 128K | Check | Exact | Picture agrees 87% with the reference emulator |
 | Silly Adventure Number One (19xx)(D.R. Stone) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Sillycon War, The (1985)(Maz H. Spork) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Sillycon War, The (1985)(Maz H. Spork)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
@@ -1122,9 +1122,9 @@ Page 16 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Skate Crazy (1988)(Gremlin Graphics Software)(Part 1 of 2)[128K] | z80 | 128K | Good | Exact | Picture matches the reference emulator |
 | Skate Crazy (1988)(Gremlin Graphics Software)(Part 2 of 2) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Skate Crazy (1988)(Gremlin Graphics Software)(Side A)[48-128K] | tzx | 128K | Differs | Exact | Picture agrees only 12% with the reference emulator |
-| Skate Crazy (1988)(Gremlin Graphics Software)(Side A)[a2][48-128K] | tzx | 128K | Differs | Exact | Picture agrees only 11% with the reference emulator |
-| Skate Crazy (1988)(Gremlin Graphics Software)(Side A)[a3][48-128K] | tzx | 128K | Differs | Exact | Picture agrees only 11% with the reference emulator |
-| Skate Crazy (1988)(Gremlin Graphics Software)(Side A)[a4][48-128K] | tzx | 128K | Differs | Exact | Picture agrees only 11% with the reference emulator |
+| Skate Crazy (1988)(Gremlin Graphics Software)(Side A)[a2][48-128K] | tzx | 128K | Differs | Exact | Picture agrees only 12% with the reference emulator |
+| Skate Crazy (1988)(Gremlin Graphics Software)(Side A)[a3][48-128K] | tzx | 128K | Differs | Exact | Picture agrees only 12% with the reference emulator |
+| Skate Crazy (1988)(Gremlin Graphics Software)(Side A)[a4][48-128K] | tzx | 128K | Differs | Exact | Picture agrees only 12% with the reference emulator |
 | Skate Crazy (1988)(Gremlin Graphics Software)(Side A)[a][48-128K] | tzx | 128K | Differs | Exact | Picture agrees only 12% with the reference emulator |
 | Skate Crazy (1988)(Gremlin Graphics Software)(Side B)[48-128K] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
 | Skate Crazy (1988)(Gremlin Graphics Software)(Side B)[a2][48-128K] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
@@ -1194,7 +1194,7 @@ Page 16 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Skool Daze (1985)(Iqisoft)(hr)[re-release] | tzx | 48K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
 | Skool Daze (1985)(Microsphere) | sp | 48K | Good | Exact | Picture matches the reference emulator |
 | Skool Daze (1985)(Microsphere) | tap | 48K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
-| Skool Daze (1985)(Microsphere) | tzx | 48K | Ahead | Exact | Gets further than the reference emulator in the same time |
+| Skool Daze (1985)(Microsphere) | tzx | 48K | Good | Exact | Matches the reference emulator over a three minute run |
 | Skool Daze (1985)(Microsphere) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Skool Daze (1985)(Microsphere)[a2] | tap | 48K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
 | Skool Daze (1985)(Microsphere)[a2] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
@@ -1216,7 +1216,7 @@ Page 16 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Skull & Crossbones (1991)(Dro Soft)(Side B)[re-release] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Skull & Crossbones (1992)(Domark)(Side A)[48-128K] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
 | Skull & Crossbones (1992)(Domark)(Side B)[48-128K] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
-| Skull (1984)(Games Machine) | tap | 48K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
+| Skull (1984)(Games Machine) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Skull (1984)(Games Machine) | tzx | 48K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
 | Skull v2 (1984)(Games Machine) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Skull v2 (1984)(Games Machine)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
@@ -1319,7 +1319,7 @@ Page 16 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Sly Spy - Secret Agent (1990)(The Hit Squad)[128K][re-release] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
 | Sly Spy - Secret Agent (1990)(The Hit Squad)[re-release] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Smagly 1 (1995)(Spectre Guys)(ru)[h FFC Computers - Softstar] | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
-| Smagly 2 (1996)(Crystal Dream)(ru) | trd | Pentagon 128K | Check | Exact | Picture agrees 83% with the reference emulator |
+| Smagly 2 (1996)(Crystal Dream)(ru) | trd | Pentagon 128K | Check | Exact | Picture agrees 84% with the reference emulator |
 | Smagly 2 (1996)(Crystal Dream)(ru)[128K] | z80 | 128K | Good | Exact | Picture matches the reference emulator |
 | Smagly 2 (demo) (1996)(Crystal Dream)(ru)[h Mafia] | trd | Pentagon 128K | Check | Exact | Picture agrees 88% with the reference emulator |
 | Smagly 3 (demo) (1997)(Crystal Dream)(ru) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
@@ -1455,7 +1455,7 @@ Page 16 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Soccer Challenge (1990)(Alternative Software)[48-128K] | tap | 128K | Good | Exact | Picture matches the reference emulator |
 | Soccer Challenge (1990)(Alternative Software)[48-128K] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
 | Soccer Challenge (1990)(Alternative Software)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| Soccer Challenge (1990)(Alternative Software)[h AMD] | scl | Pentagon 128K | Check | Exact | Picture agrees 72% with the reference emulator |
+| Soccer Challenge (1990)(Alternative Software)[h AMD] | scl | Pentagon 128K | Check | Exact | Picture agrees 70% with the reference emulator |
 | Soccer Director (1989)(GTI Software) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Soccer Director (1990)(GTI Software) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Soccer Director (1990)(GTi Software) | tzx | 48K | Good | Exact | Picture matches the reference emulator |

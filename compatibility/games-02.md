@@ -188,9 +188,9 @@ Page 2 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | All in a Day's Work (1996)(Zenobi Software) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | All in a Day's Work (1996)(Zenobi Software)(Side A) | dsk | +3 | Good | Exact | Picture matches the reference emulator |
 | All in a Day's Work (1996)(Zenobi Software)(Side B) | dsk | +3 | Good | Exact | Picture matches the reference emulator |
-| All or Nothing (1984)(Abbex Electronics) | tzx | 48K | Ahead | Exact | Runs on while the reference emulator stays on one picture |
+| All or Nothing (1984)(Abbex Electronics) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | All or Nothing (1984)(Abbex Electronics)[a][speech] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| All or Nothing (1984)(Abbex Electronics)[speech] | tzx | 48K | Ahead | Exact | Runs on while the reference emulator stays on one picture |
+| All or Nothing (1984)(Abbex Electronics)[speech] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | All or Nothing (1984)(Abbex Electronics)[speech] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Alley Driver (1983)(Cascade Games)[16K] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Allo Call (19xx)(-) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
@@ -477,7 +477,7 @@ Page 2 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Anthea Turner's National Lottery Simulator (1996)(CSSCGC) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Antiaereo (19xx)(Jorge, Lucas) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Antteroo the Mutant (1985)(Central Solutions) | tap | 48K | Good | Exact | Picture matches the reference emulator |
-| Antteroo the Mutant (1985)(Central Solutions) | tzx | 48K | Ahead | Exact | Runs on while the reference emulator stays on one picture |
+| Antteroo the Mutant (1985)(Central Solutions) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Antteroo the Mutant (1985)(Central Solutions) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Anttilis Mission II, The - Deep Probe (1992)(Compass Software) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Anttilis Mission II, The - Deep Probe (1992)(Compass Software) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
@@ -485,7 +485,7 @@ Page 2 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Anttilis Mission II, The - Deep Probe (1992)(Compass Software)[a2] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Anttilis Mission II, The - Deep Probe (1992)(Compass Software)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Anttilis Mission II, The - Deep Probe (1992)(Compass Software)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| Anttilis Mission II, The - Deep Probe (1992)(Compass Software)[master tape] | tzx | 48K | Ahead | Exact | Runs on while the reference emulator stays on one picture |
+| Anttilis Mission II, The - Deep Probe (1992)(Compass Software)[master tape] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Anttilis Mission, The (1992)(Compass Software) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Anttilis Mission, The (1992)(Compass Software) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Anttilis Mission, The (1992)(Compass Software) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
@@ -650,8 +650,8 @@ Page 2 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Archers, The (1987)(Mosaic Publishing)(Part 3 of 4) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Archers, The (1987)(Mosaic Publishing)(Side A) | tzx | 48K | Check | Exact | Picture agrees 55% with the reference emulator |
 | Archers, The (1987)(Mosaic Publishing)(Side B) | tzx | 48K | Check | Exact | Picture agrees 64% with the reference emulator |
-| Archon (1983)(The Ramjam Corporation) | tap | 48K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
-| Archon (1983)(The Ramjam Corporation) | tzx | 48K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
+| Archon (1983)(The Ramjam Corporation) | tap | 48K | Good | Exact | Picture matches the reference emulator |
+| Archon (1983)(The Ramjam Corporation) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Archon (1983)(The Ramjam Corporation) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Archon (1983)(The Ramjam Corporation)[a2] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Archon (1983)(The Ramjam Corporation)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
@@ -1324,7 +1324,7 @@ Page 2 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Aventuras na Selva (19xx)(Metalsoft)(pt) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Averno (1989)(Proein Soft Line)(es) | tap | 48K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
 | Averno (1989)(Proein Soft Line)(es) | tzx | 48K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
-| Awaken (demo) (1999)(Rage Tech. - Arny) | trd | Pentagon 128K | Check | Exact | Picture agrees 56% with the reference emulator |
+| Awaken (demo) (1999)(Rage Tech. - Arny) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Awari (1983)(ERE Informatique)(fr)[16K] | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Awari (1984)(Orbis Publishing)[16K] | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Awari (1984)(Orbis Publishing)[16K] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
@@ -1337,7 +1337,7 @@ Page 2 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Axe (1987)(Top Ten Software) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Axe (1987)(Top Ten Software) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Axe (1987)(Top Ten Software)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
-| Axe - Intro (1987)(Top Ten Software) | tzx | 48K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
+| Axe - Intro (1987)(Top Ten Software) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Axe of Kolt, The (1990)(FSF Adventures)(Part 1 of 4) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Axe of Kolt, The (1990)(FSF Adventures)(Part 1 of 4) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Axe of Kolt, The (1990)(FSF Adventures)(Part 1 of 4) | z80 | 48K | Good | Exact | Picture matches the reference emulator |

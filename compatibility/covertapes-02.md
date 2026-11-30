@@ -204,8 +204,8 @@ Page 2 of 2. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Ritorno dei Cavoli Assassini, Il (1984)(Special Program)(it)[a2][aka Revenge of the Killer Tomatoes] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Ritorno dei Cavoli Assassini, Il (1984)(Special Program)(it)[a][aka Revenge of the Killer Tomatoes] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Ritorno dei Cavoli Assassini, Il (1984)(Special Program)(it)[aka Revenge of the Killer Tomatoes] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| Road Race (1987)(Ocean - Your Sinclair) | tap | 48K | Differs | Exact | Picture agrees only 36% with the reference emulator |
-| Road Race (1987)(Ocean - Your Sinclair) | tzx | 48K | Differs | Exact | Picture agrees only 36% with the reference emulator |
+| Road Race (1987)(Ocean - Your Sinclair) | tap | 48K | Good | Exact | Picture matches the reference emulator |
+| Road Race (1987)(Ocean - Your Sinclair) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Road Race (1987)(Ocean - Your Sinclair) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Road Race (1987)(Ocean - Your Sinclair)[a2] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Road Race (1987)(Ocean - Your Sinclair)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
@@ -858,7 +858,7 @@ Page 2 of 2. What the words mean is on the [main page](../COMPATIBILITY.md).
 | WWF Wrestle Mania (demo) (1991)(Ocean - Sinclair User)[128K] | z80 | 128K | Good | Exact | Picture matches the reference emulator |
 | Xenon (demo) (1988)(Melbourne House - Sinclair User)[48-128K] | tap | 128K | Good | Exact | Picture matches the reference emulator |
 | Your Sinclair - Issue 01 - Smash Tape 01 (1986)(Your Sinclair) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
-| Your Sinclair - Issue 17 - Smash Tape 02 (1987)(Your Sinclair) | tzx | 48K | Differs | Exact | Picture agrees only 36% with the reference emulator |
+| Your Sinclair - Issue 17 - Smash Tape 02 (1987)(Your Sinclair) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Your Sinclair - Issue 22 - Smash Tape 03 (1987)(Your Sinclair) | tzx | 48K | Good | Exact | Matches the reference emulator over a three minute run |
 | Your Sinclair - Issue 24 - Smash Tape 04 (1987)(Your Sinclair) | tzx | 48K | Good | Exact | Matches the reference emulator over a three minute run |
 | Your Sinclair - Issue 25 - Smash Tape 05 (1988)(Your Sinclair) | tzx | 48K | Good | Exact | Picture matches the reference emulator |

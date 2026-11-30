@@ -24,7 +24,7 @@ Page 13 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Murder (1983)(Rabbit Software) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Murder (1983)(Rabbit Software) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Murder (1983)(Rabbit Software) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| Murder (1986)(Central Solutions) | tzx | 48K | Ahead | Exact | Runs on while the reference emulator stays on one picture |
+| Murder (1986)(Central Solutions) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Murder - He Said (1993)(Zenobi Software) | dsk | +3 | Good | Exact | Picture matches the reference emulator |
 | Murder - He Said (1993)(Zenobi Software)[128K] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
 | Murder - He Said (1993)(Zenobi Software)[128K] | z80 | 128K | Good | Exact | Picture matches the reference emulator |
@@ -309,7 +309,7 @@ Page 13 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Napoleon at War (1986)(CCS)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | NARC (1990)(Erbe Software)(Side A)[128K][re-release] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
 | NARC (1990)(Erbe Software)(Side B)[128K][re-release] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
-| NARC (1990)(Ocean) | dsk | +3 | Check | Exact | Picture agrees 72% with the reference emulator |
+| NARC (1990)(Ocean) | dsk | +3 | Check | Exact | Picture agrees 71% with the reference emulator |
 | NARC (1990)(Ocean)(Side A) | dsk | +3 | Ahead | Exact | Gets further than the reference emulator in the same time |
 | NARC (1990)(Ocean)(Side A)[128K] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
 | NARC (1990)(Ocean)(Side A)[a][128K] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
@@ -450,7 +450,7 @@ Page 13 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Netherworld (1988)(Hewson Consultants)[48-128K] | tzx | 128K | Good | Exact | Matches the reference emulator over a three minute run |
 | Netherworld (1988)(Hewson Consultants)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Netherworld (1988)(Hewson Consultants)[t Busy Soft][48-128K] | tap | 128K | Good | Exact | Picture matches the reference emulator |
-| Netwalk (1999)(Faceoff Association) | trd | Pentagon 128K | Good | Exact | Matches the reference emulator over a three minute run |
+| Netwalk (1999)(Faceoff Association) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Network Anaylser (1983)(Number One Systems) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Network Waterloo (19xx)(Dee-Kay Systems) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Neuron Warriors (1992)(A-Soft)[128K] | z80 | 128K | Good | Exact | Picture matches the reference emulator |
@@ -841,7 +841,7 @@ Page 13 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Nudgeeit (1985)(Automata UK) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Nueve de Cada Diez Lapidas Estan Cambiadas (1993)(Sindicato del Software)(es)(Part 1 of 3) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Nueve de Cada Diez Lapidas Estan Cambiadas (1993)(Sindicato del Software)(es)(Part 2 of 3) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| Nueve de Cada Diez Lapidas Estan Cambiadas (1993)(Sindicato del Software)(es)(Part 3 of 3) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
+| Nueve de Cada Diez Lapidas Estan Cambiadas (1993)(Sindicato del Software)(es)(Part 3 of 3) | z80 | 48K | Fails |  | The file is cut short and cannot be read |
 | Nukescan (1983)(Minatron Computing) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Nukescan (1983)(Minatron computing)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Numb Cars Special Edition (2001)(Triumph Game Labs)[128K] | tap | 128K | Good | Exact | Picture matches the reference emulator |
@@ -1218,7 +1218,7 @@ Page 13 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Orc Island (1984)(Double Play Adventures)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Orc Island (1984)(Double Play Adventures)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Orc Slayer (1984)(Gamma Software) | tap | 48K | Good | Exact | Picture matches the reference emulator |
-| Orc Slayer (1984)(Gamma Software) | tzx | 48K | Check | Exact | Picture agrees 81% with the reference emulator |
+| Orc Slayer (1984)(Gamma Software) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Orc Slayer (1984)(Gamma Software)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Organ (19xx)(-) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Oriental Games (1990)(Firebird Software)[128K] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
@@ -1455,7 +1455,7 @@ Page 13 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Panic (1983)(PSS)[a2] | tzx | 48K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
 | Panic (1983)(PSS)[a] | tzx | 48K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
 | Panic (1983)(PSS)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| Panic Dizzy (1991)(Codemasters) | tzx | 48K | Good | Exact | Matches the reference emulator over a three minute run |
+| Panic Dizzy (1991)(Codemasters) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Panic Dizzy (1991)(Codemasters) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Panic Dizzy (1991)(Codemasters)[128K] | z80 | 128K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
 | Panic Dizzy (1991)(Codemasters)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
@@ -1471,7 +1471,7 @@ Page 13 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Panzadrome (1985)(Ariolasoft UK)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Panzer Attack (1984)(MC Lothlorien) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Panzer Attack (1984)(MC Lothlorien) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| Panzer Attack (1984)(MC Lothlorien)[a2] | tzx | 48K | Check | Exact | Picture agrees 89% with the reference emulator |
+| Panzer Attack (1984)(MC Lothlorien)[a2] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Panzer Attack (1984)(MC Lothlorien)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Panzer Attack (1984)(MC Lothlorien)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Panzer Schlacht (19xx)(Steffen Schader)(de) | tap | 48K | Good | Exact | Picture matches the reference emulator |

@@ -309,8 +309,8 @@ Page 2 of 3. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Interactive BASIC Programming (1985)(Eigen Software)(Tape 3 of 3 Side B) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Interface III Printer Interface Tape (1985)(Evesham Micro Centre)(Side A) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Interface III Printer Interface Tape (1985)(Evesham Micro Centre)(Side B) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
-| Interface III v1.1 (1985)(Evesham Micro Centre) | tzx | 48K | Ahead | Exact | Runs on while the reference emulator stays on one picture |
-| Interface III v1.1 (1985)(Evesham Micro Centre)[a] | tzx | 48K | Ahead | Exact | Runs on while the reference emulator stays on one picture |
+| Interface III v1.1 (1985)(Evesham Micro Centre) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
+| Interface III v1.1 (1985)(Evesham Micro Centre)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Intermediate English 1 (1982)(Rose Software)(Side A)[16K] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Intermediate English 1 (1982)(Rose Software)(Side B)[16K] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Intermediate English 2 (1982)(Rose Software)(Side A)[16K] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
@@ -408,7 +408,7 @@ Page 2 of 3. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Kids Toy Shop (19xx)(-) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Klaver (19xx)(-)(de) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Klaver (19xx)(-)(de)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| Klio 1 (1987)(Krajowe Wydawnictwo Czasopism)(pl) | tzx | 48K | Ahead | Exact | Runs on while the reference emulator stays on one picture |
+| Klio 1 (1987)(Krajowe Wydawnictwo Czasopism)(pl) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Know Your Own Personality (1983)(Mirrorsoft)(Side A) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Know Your Own Personality (1983)(Mirrorsoft)(Side B) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Knowledge Quiz - 9-99 Yrs (1984)(Micro-De-Bug Consultancy)[16K] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
@@ -525,7 +525,7 @@ Page 2 of 3. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Lerm Tape Copier 5M (19xx)(Lerm Software)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Lerm Tape Copier 6 (1984)(Lerm Software) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Lerm Tape Copier 6 (1984)(Lerm Software)[a2] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| Lerm Tape Copier 6 (1984)(Lerm Software)[a] | tzx | 48K | Ahead | Exact | Runs on while the reference emulator stays on one picture |
+| Lerm Tape Copier 6 (1984)(Lerm Software)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Lerm Tape Copier 6 (1984)(Lerm Software)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Lerm Tape Copier 6M (1984)(Lerm Software) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Lerm Tape Copier 6M (1984)(Lerm Software)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
@@ -550,7 +550,7 @@ Page 2 of 3. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Lifeguard - Unlimited Lives Finder (1987)(Romantic Robot UK)[needs Multiface] | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Lifeguard - Unlimited Lives Finder (1987)(Romantic Robot UK)[needs Multiface] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Light Magic (1985)(New Generation Software) | tap | 48K | Good | Exact | Picture matches the reference emulator |
-| Light Magic (1985)(New Generation Software) | tzx | 48K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
+| Light Magic (1985)(New Generation Software) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Light Magic (1985)(New Generation Software) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Light Magic (1985)(New Generation Software)(Side A) | tzx | 48K | Check | Exact | Picture agrees 60% with the reference emulator |
 | Light Magic (1985)(New Generation Software)(Side B) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
@@ -1122,10 +1122,10 @@ Page 2 of 3. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Organ Master (1986)(Currys)[a][128K] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
 | Ortografia (1985)(Coral Software)(pl) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Ortografia (1985)(Coral Software)(pl) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
-| Ortografia (1987)(Krajowe Wydawnictwo Czasopism)(pl) | tzx | 48K | Check | Exact | Picture agrees 58% with the reference emulator |
+| Ortografia (1987)(Krajowe Wydawnictwo Czasopism)(pl) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Ortografia (1987)(Krajowe Wydawnictwo Czasopism)(pl) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| Ortografia v2 (1985)(Coral Software)(pl) | tap | 48K | Ahead | Exact | Gets further than the reference emulator in the same time |
-| Ortografia v2 (1985)(Coral Software)(pl) | tzx | 48K | Ahead | Exact | Gets further than the reference emulator in the same time |
+| Ortografia v2 (1985)(Coral Software)(pl) | tap | 48K | Good | Exact | Picture matches the reference emulator |
+| Ortografia v2 (1985)(Coral Software)(pl) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Ortografia v3 (1985)(Coral Software)(pl) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Ortografia v3 (1985)(Coral Software)(pl) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Oscar 10 (19xx)(YU3TRC)(bs) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
@@ -1399,7 +1399,7 @@ Page 2 of 3. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Quicksort B (1985)(Olgierd Przesmycki)(pl) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Quicksort B (1985)(Olgierd Przesmycki)(pl) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Quill Adventure System, The (1983)(Gilsoft International) | tap | 48K | Good | Exact | Picture matches the reference emulator |
-| Quill Adventure System, The (1983)(Gilsoft International) | tzx | 48K | Ahead | Exact | Gets further than the reference emulator in the same time |
+| Quill Adventure System, The (1983)(Gilsoft International) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Quill Adventure System, The (demo) (1983)(Gilsoft International) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Quill Adventure System, The - Expander (1986)(Gilsoft International) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Quill Adventure System, The - Expander (1986)(Gilsoft International) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
@@ -1419,16 +1419,16 @@ Page 2 of 3. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Quill Adventure System, The vA03 (1983)(Gilsoft International) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Quill Adventure System, The vA03 (1983)(Gilsoft International) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Quill Adventure System, The vA03 (1983)(Gilsoft International) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| Quill Adventure System, The vA03 (1983)(Gilsoft International)[a] | tap | 48K | Ahead | Exact | Gets further than the reference emulator in the same time |
+| Quill Adventure System, The vA03 (1983)(Gilsoft International)[a] | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Quill Adventure System, The vA06 (1983)(Gilsoft International) | tap | 48K | Good | Exact | Picture matches the reference emulator |
-| Quill Adventure System, The vA06 (1983)(Gilsoft International) | tzx | 48K | Ahead | Exact | Runs on while the reference emulator stays on one picture |
+| Quill Adventure System, The vA06 (1983)(Gilsoft International) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Quill Adventure System, The vA06 (1983)(Gilsoft International)[a2] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
-| Quill Adventure System, The vA06 (1983)(Gilsoft International)[a] | tzx | 48K | Ahead | Exact | Runs on while the reference emulator stays on one picture |
-| Quill Adventure System, The vA08 (1983)(Gilsoft International) | tzx | 48K | Ahead | Exact | Runs on while the reference emulator stays on one picture |
-| Quill Adventure System, The vC02 (1983)(Gilsoft International) | tzx | 48K | Ahead | Exact | Gets further than the reference emulator in the same time |
+| Quill Adventure System, The vA06 (1983)(Gilsoft International)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
+| Quill Adventure System, The vA08 (1983)(Gilsoft International) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
+| Quill Adventure System, The vC02 (1983)(Gilsoft International) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Quill Adventure System, The vC02 (1983)(Gilsoft International) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Quill Adventure System, The vC02 (1983)(Gilsoft International)[a2] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| Quill Adventure System, The vC02 (1983)(Gilsoft International)[a] | tap | 48K | Ahead | Exact | Gets further than the reference emulator in the same time |
+| Quill Adventure System, The vC02 (1983)(Gilsoft International)[a] | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Quill Adventure System, The vC02 (1983)(Gilsoft International)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Quill Adventure System, The vC02 (1983)(Gilsoft International)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Quill Adventure System, The vC05 (1983)(Gilsoft International)[Master Tape] | tzx | 48K | Good | Exact | Picture matches the reference emulator |

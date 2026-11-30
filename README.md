@@ -5,6 +5,7 @@
 <p align="center">
   <a href="https://github.com/jattree/overspec/releases/latest"><b>Download</b></a>
   &nbsp;·&nbsp; <a href="USER-GUIDE.md">User guide</a>
+  &nbsp;·&nbsp; <a href="DEV-GUIDE.md">Developer guide</a>
   &nbsp;·&nbsp; <a href="CHANGELOG.md">What changed</a>
   &nbsp;·&nbsp; <a href="COMPATIBILITY.md">What has been tested</a>
   &nbsp;·&nbsp; <a href="https://github.com/jattree/overspec/issues">Tell us something</a>
@@ -33,28 +34,28 @@ Get it from the [Releases page](https://github.com/jattree/overspec/releases/lat
 | Mac, Apple Silicon (macOS 13 or later) | `overspec-…-macos-arm64.dmg` | Open it and drag OverSpec to Applications. |
 | Mac, Intel (macOS 13 or later) | `overspec-…-macos-x86_64.dmg` | Open it and drag OverSpec to Applications. |
 
-**The newest version is 0.7.20261122.** The Spectrum Next runs much closer to the real machine, so effects made part
-way down the screen appear where they should and programs that time themselves against the screen behave as they do
-on a Next. It gains its Raspberry Pi, WiFi and clock, Timex hi-res pictures show correctly, and the Next runs 7 to 23%
-faster. Saved positions for Next games from earlier versions cannot be restored by this one; Spectrum and Spec256
-saves are not affected. The [changelog](CHANGELOG.md) has every version.
+**The newest version is 0.8.20261129.** The Spectrum Next becomes the machine real Nexts run today, core 3.03.03
+with its blitter, and can be the Kickstarter 3's 4 MB board. Its timing was measured on a real Next, and the link to
+its Raspberry Pi can run at the pace of the Pi Zero inside one. Spectrum games can be recorded as RZX replays, and a
+replay opens and plays like a game. OverSpec can look up the games it cannot name, if you let it. Saved positions from
+0.7.20261122 carry over. The [changelog](CHANGELOG.md) has every version.
 
 - **Windows:** the setup program is not code signed yet, so SmartScreen will warn you. Choose "More info", then
   "Run anyway".
-- **Mac:** the app is not notarised yet, so macOS will refuse to open it the first time. Right-click OverSpec in
-  Applications and choose Open, or allow it under System Settings > Privacy & Security.
+- **Mac:** the app is signed and notarised by Apple, so it opens like any other.
 - **Already have it?** From 0.6.20261118 on Windows, and 0.6.20261116 on Linux and Mac, OverSpec offers new versions
   by itself. On Windows, 0.6.20261117 and older could not make a secure connection once installed, so they never
   found an update and reports you chose to send were not delivered: please install the newest version by hand.
 
 ### Mac users: we need your feedback most
 
-We cannot test the Mac build as widely as the others. It has passed its automated checks on one Apple Silicon Mac,
-and the Intel build has only been run under Rosetta, never on a real Intel Mac. So far nobody has heard preview
-sound, used a game controller, seen the folder dialog and the Report a problem dialog, updated from an earlier build,
-or played online against another computer on a Mac. If you try it, please tell us how it went, even if everything
-worked: which Mac, which macOS, whether the window opened, whether games play, whether you hear sound, and which
-controller you used. An [issue](https://github.com/jattree/overspec/issues) is the best place.
+The Mac build now passes the same checks as the Linux one, and every game that comes with OverSpec gives the same
+machine and picture on every frame on a Mac as on Linux and Windows. Games have been played on it with a controller,
+and their sound is right. That is on one Apple Silicon Mac; the Intel build has only been run under Rosetta, never on
+a real Intel Mac, and online play against another computer has not been tried on a Mac by us. If you try it, please
+tell us how it went, even if everything worked: which Mac, which macOS, whether games play, whether you hear sound,
+and which controller you used.
+An [issue](https://github.com/jattree/overspec/issues) is the best place.
 
 ## What it does
 
@@ -63,18 +64,25 @@ animated gameplay backdrops and the ability to record your own previews. Classic
 one entry: choose your version when you press Play.
 
 **Made for the sofa.** A full-screen interface that works entirely from a game controller, with the keyboard and mouse
-as alternatives. It has been tested so far with simulated controllers only: tell us how yours behaves.
+as alternatives. Tell us how your controller behaves: so far it has been tried with few.
 
 **Play your way.** Controller setup, in-game cheats and options, saved positions, rewind, and carrying on where you
 left off. Cassette-art surrounds, three skins, original pixels, Smooth, Scale2x and Scale4x. Two people can play one
 game together online.
 
-**Every machine.** The 16K to +3 Spectrums, the Pentagon, the Timex TC2048 and TS2068, and the Spectrum Next with its
-Raspberry Pi (the real NextPi, run by QEMU from your own copy), its WiFi and its clock. The display hardware too:
+**Every machine.** The 16K to +3 Spectrums, the Pentagon, the Timex TC2048 and TS2068, and the Spectrum Next as real
+Nexts run today, with its blitter, its Raspberry Pi (the real NextPi, run by QEMU from your own copy), its WiFi and its
+clock. The display hardware too:
 ULAplus, Timex screen modes, Radastan, Gigascreen, multicolour and SPECTRA.
 
 **Every edition.** Spec256, EmuZWin, ZX-Poly and NexClash `.nxc` editions alongside the originals and native Spectrum
 Next games, with an updater for `.nxc` patches and their notes.
+
+**Replays.** Record a game as an RZX replay that other Spectrum emulators play, and open anyone's replay like a game:
+it plays through, and you can take over from any moment.
+
+**Power underneath.** For people writing Spectrum and Next programs, OverSpec is a development platform too, starting
+with a debugger behind F12 that shows your source. The [developer guide](DEV-GUIDE.md) has the rest.
 
 The [user guide](USER-GUIDE.md) covers all of it and where to find each part. It also comes with OverSpec as
 `USER-GUIDE.html`.
@@ -132,9 +140,13 @@ Those sites say which titles their authors and publishers allow to be downloaded
 
 [COMPATIBILITY.md](COMPATIBILITY.md) has the result for every file OverSpec has been run against: all 42,427 tapes,
 disks and snapshots in the 2012 TOSEC Spectrum set, each compared with a reference emulator, plus the colour editions,
-patches and Next games. 95.7% match the reference. A run with nobody at the controls does not show that a game plays
+patches and Next games. 96.1% match the reference. A run with nobody at the controls does not show that a game plays
 to the end, so the few a person has played are listed separately. If a game you care about is marked as a problem,
 tell us in an issue.
+
+The Spectrum Next has been measured on a real one as well: the DMA, the CTC, memory contention and changes of timing
+part way through a frame keep the time a real Next keeps, and the Raspberry Pi link can run at the pace of the Pi Zero
+inside it, measured there.
 
 ### Known limits
 
@@ -142,14 +154,14 @@ tell us in an issue.
 - Starting Next games through NextZXOS is not available on Windows; they start directly.
 - The Kempston mouse follows the pointer over the game but does not capture it.
 - The Linux build is for x86_64 only.
-- The Mac build has had far less testing than the others, and is not notarised.
-- The controller interface has not yet been tried with a real controller by us; it was tested with simulated ones.
+- The Intel Mac build has been run only under Rosetta.
+- The controller interface has been tried with few real controllers so far.
 - Gigascreen and other programs on TR-DOS disks need a TR-DOS ROM file of your own.
 
 ### Coming next
 
 - Sound for the video previews of enhanced editions; today only previews made from recordings have sound.
-- A signed Windows setup program and a notarised Mac app.
+- A signed Windows setup program.
 
 If you know of a game or demo that should work and does not, tell us in an issue.
 

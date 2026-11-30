@@ -236,7 +236,7 @@ Page 10 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Insector Hecti in The Interchange (1991)(Hi-Tec Software)[t +3][a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Insert Coins (2005)(OCTOCOM)(ES)[Bytemaniacos 2005 BASIC Contest] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Insert Coins 2 (2009)(OCTOCOM)(ES)(Side A)[128K] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
-| Insert Coins 2 (2009)(OCTOCOM)(ES)(Side B)[128K] | tzx | 128K | Differs | Exact | Picture agrees only 27% with the reference emulator |
+| Insert Coins 2 (2009)(OCTOCOM)(ES)(Side B)[128K] | tzx | 128K | Differs | Exact | Picture agrees only 28% with the reference emulator |
 | Inside Outing (1988)(The Edge Software) | sp | 48K | Good | Exact | Picture matches the reference emulator |
 | Inside Outing (1988)(The Edge Software) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Inside Outing (1988)(The Edge Software) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
@@ -254,8 +254,8 @@ Page 10 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Inspector Flukeit (1986)(Top Ten Software)[a3] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Inspector Flukeit (1986)(Top Ten Software)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Inspector Gadget and the Circus of Fear (1987)(Erbe Software)[re-release] | tap | 48K | Good | Exact | Picture matches the reference emulator |
-| Inspector Gadget and the Circus of Fear (1987)(Erbe Software)[re-release] | tzx | 48K | Check | Exact | Picture agrees 72% with the reference emulator |
-| Inspector Gadget and the Circus of Fear (1987)(Melbourne House) | tzx | 48K | Check | Exact | Picture agrees 72% with the reference emulator |
+| Inspector Gadget and the Circus of Fear (1987)(Erbe Software)[re-release] | tzx | 48K | Ahead | Exact | Gets further than the reference emulator in the same time |
+| Inspector Gadget and the Circus of Fear (1987)(Melbourne House) | tzx | 48K | Ahead | Exact | Gets further than the reference emulator in the same time |
 | Inspector Gadget and the Circus of Fear (1987)(Melbourne House) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Inspector Gadget and the Circus of Fear (1987)(Melbourne House)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Insurgency (1984)(CCS) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
@@ -339,10 +339,10 @@ Page 10 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | International Rugby (1985)(Artic Computing) | tap | 48K | Good | Exact | Matches the reference emulator over a three minute run |
 | International Rugby (1985)(Artic Computing)[a] | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | International Rugby (1987)(Blue Ribbon Software)[a][re-release] | tap | 48K | Good | Exact | Picture matches the reference emulator |
-| International Rugby (1987)(Blue Ribbon Software)[a][re-release] | tzx | 48K | Good | Exact | Matches the reference emulator over a three minute run |
+| International Rugby (1987)(Blue Ribbon Software)[a][re-release] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | International Rugby (1987)(Blue Ribbon Software)[a][re-release] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| International Rugby (1987)(Blue Ribbon Software)[re-release] | tap | 48K | Check | Exact | The reference emulator gets further in the same time |
-| International Rugby (1987)(Blue Ribbon Software)[re-release] | tzx | 48K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
+| International Rugby (1987)(Blue Ribbon Software)[re-release] | tap | 48K | Good | Exact | Picture matches the reference emulator |
+| International Rugby (1987)(Blue Ribbon Software)[re-release] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | International Rugby (1987)(Blue Ribbon Software)[re-release] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | International Rugby Simulator (1988)(Codemasters) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | International Rugby Simulator (1988)(Codemasters) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
@@ -360,8 +360,8 @@ Page 10 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Into Africa (1987)(Rack-It)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Into Africa (1987)(Rack-It)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Into the Eagle's Nest (1987)(Pandora) | dsk | +3 | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
-| Into the Eagle's Nest (1987)(Pandora) | tap | 48K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
-| Into the Eagle's Nest (1987)(Pandora) | tzx | 48K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
+| Into the Eagle's Nest (1987)(Pandora) | tap | 48K | Good | Exact | Picture matches the reference emulator |
+| Into the Eagle's Nest (1987)(Pandora) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Into the Eagle's Nest (1987)(Pandora) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Into the Eagle's Nest (1987)(Pandora)[128K] | tzx | 128K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
 | Into the Eagle's Nest (1987)(Pandora)[128K] | z80 | 128K | Good | Exact | Picture matches the reference emulator |
@@ -528,7 +528,7 @@ Page 10 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Italian Supercar (1990)(Codemasters) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Italian Supercar (1990)(Codemasters) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Italian Supercar (1990)(Codemasters)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| Italy 1990 (1990)(U.S. Gold) | tap | 48K | Good | Exact | Picture matches the reference emulator |
+| Italy 1990 (1990)(U.S. Gold) | tap | 48K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
 | Italy 1990 (1990)(U.S. Gold)(Side A)[128K] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
 | Italy 1990 (1990)(U.S. Gold)(Side B)[128K] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
 | Italy 1990 (1990)(U.S. Gold)[128K] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
@@ -1303,11 +1303,11 @@ Page 10 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Keeper II, The - The Rings of Merlin (1986)(Gordon Fong) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Keeper II, The - The Rings of Merlin (1986)(Gordon Fong) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Keeper, The (1986)(Gordon Fong) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
-| Kemshu (1986)(Cult Games) | tap | 48K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
+| Kemshu (1986)(Cult Games) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Kemshu (1986)(Cult Games) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| Kemshu (1989)(Cult Games) | tzx | 48K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
+| Kemshu (1989)(Cult Games) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Kemshu (1989)(Cult Games) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| Kemshu (1989)(Cult Games)[a] | tzx | 48K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
+| Kemshu (1989)(Cult Games)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Kendo (1986)(Atomica)[aka Sai Combat] | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Kendo Warrior (1989)(Byte Back) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Kendo Warrior (1989)(Byte Back) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
@@ -1340,7 +1340,7 @@ Page 10 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Kentucky Racing (1991)(Alternative Software)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Kentucky Racing (1991)(Alternative Software)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Keops (1989)(Oscar Soft)(es) | tap | 48K | Good | Exact | Picture matches the reference emulator |
-| Keops, El Misterio (1989)(Oscar Soft)(ES)(Side A) | tzx | 48K | Differs | Exact | Picture agrees only 14% with the reference emulator |
+| Keops, El Misterio (1989)(Oscar Soft)(ES)(Side A) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Keops, El Misterio (1989)(Oscar Soft)(ES)(Side B) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Ket Trilogy I - Mountains of Ket (1983)(Incentive Software) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Ket Trilogy I - Mountains of Ket (1983)(Incentive Software) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
@@ -1407,7 +1407,7 @@ Page 10 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Kickboxing (1987)(Firebird Software) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Kickboxing (1987)(Firebird Software)[a2] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Kickboxing (1987)(Firebird Software)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
-| Kiddie Cubes (1982)(Younger Software) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
+| Kiddie Cubes (1982)(Younger Software) | tzx | 48K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
 | Kidnap (1985)(Sparklers) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Kidnap (1985)(Sparklers) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Kidnap (1985)(Sparklers) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
@@ -1494,7 +1494,7 @@ Page 10 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Kingdom (19xx)(-) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Kingdom (19xx)(-) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Kingdom of Grain (1992)(THD)(ru) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
-| Kingdom of Krell, The (1987)(Anco Software)[128K] | tzx | 128K | Good | Exact | Matches the reference emulator over a three minute run |
+| Kingdom of Krell, The (1987)(Anco Software)[128K] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
 | Kingdom of Krell, The (1987)(Anco Software)[128K] | z80 | 128K | Good | Exact | Picture matches the reference emulator |
 | Kirel (1986)(Addictive Games) | sp | 48K | Good | Exact | Picture matches the reference emulator |
 | Kirel (1986)(Addictive Games) | tap | 48K | Good | Exact | Picture matches the reference emulator |

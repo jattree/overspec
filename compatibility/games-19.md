@@ -9,7 +9,7 @@ Page 19 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Top Cat in Beverly Hills Cats (1991)(Hi-Tec Software)[a] | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Top Cat in Beverly Hills Cats (1991)(Hi-Tec Software)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Top Cat in Beverly Hills Cats (1991)(Hi-Tec Software)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| Top Gear - Crazy Cars 3 v0.001 (demo) (1999)(U99) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
+| Top Gear - Crazy Cars 3 v0.001 (demo) (1999)(U99) | trd | Pentagon 128K | Check | Exact | Picture agrees 61% with the reference emulator |
 | Top Gun (1986)(Ocean) | sp | 48K | Good | Exact | Picture matches the reference emulator |
 | Top Gun (1986)(Ocean) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Top Gun (1986)(Ocean) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
@@ -358,7 +358,7 @@ Page 19 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Tribble Trubble (1984)(Software Projects) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Tribble Trubble (1984)(Software Projects) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Tribble Trubble (1984)(Software Projects) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| Tribble Trubble (1984)(Software Projects)[a2] | tzx | 48K | Check | Exact | The reference emulator gets further in the same time |
+| Tribble Trubble (1984)(Software Projects)[a2] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Tribble Trubble (1984)(Software Projects)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Tribble Trubble (1984)(Software Projects)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Tribe, The (1984)(Fontana Publishing) | tap | 48K | Good | Exact | Picture matches the reference emulator |
@@ -458,7 +458,7 @@ Page 19 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Troon (1983)(Hornby Software) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Trouble at Bridgeton (19xx)(The Adventure Workshop) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Trouble Brewin' (1984)(Silversoft) | tap | 48K | Good | Exact | Matches the reference emulator over a three minute run |
-| Trouble Brewin' (1984)(Silversoft) | tzx | 48K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
+| Trouble Brewin' (1984)(Silversoft) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Trouble Brewin' (1984)(Silversoft) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Trouble Brewin' (1984)(Silversoft)[a] | tzx | 48K | Good | Exact | Matches the reference emulator over a three minute run |
 | Trouble with Trolls (1996)(Zenobi Software) | dsk | +3 | Good | Exact | Picture matches the reference emulator |
@@ -466,7 +466,7 @@ Page 19 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Trouble with Trolls (1996)(Zenobi Software) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Trubes (1996)(Panc Software)(ru) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Trubes (1996)(Panc Software)(ru)[128K] | z80 | 128K | Good | Exact | Picture matches the reference emulator |
-| Trubis (1995)(Sunny Team)(ru) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
+| Trubis (1995)(Sunny Team)(ru) | trd | Pentagon 128K | Differs | Exact | Picture agrees only 4% with the reference emulator |
 | Trudnaya Doroga (1989)(Blacksoft)(sl) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Trudnaya Doroga (1989)(Blacksoft)(sl) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Trudnaya Doroga (1989)(Blacksoft)(sl) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
@@ -501,7 +501,7 @@ Page 19 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Tube, The (1987)(Quicksilva)[48-128K] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
 | Tube, The (1987)(Quicksilva)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Tube, The (1987)(Quicksilva)[a][128K] | z80 | 128K | Good | Exact | Picture matches the reference emulator |
-| Tube, The (1988)(Zafiro Software Division)[re-release] | tzx | 48K | Differs | Exact | Picture agrees only 40% with the reference emulator |
+| Tube, The (1988)(Zafiro Software Division)[re-release] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Tuerme von Hanoi (1983)(Omega-Soft)(de) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Tujad (1986)(Ariolasoft UK) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Tujad (1986)(Ariolasoft UK) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
@@ -626,7 +626,7 @@ Page 19 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Turrican II - The Final Fight (1991)(Rainbow Arts)[128K] | slt | 128K | Differs | Exact | Stays on one picture while the reference emulator runs on |
 | Turrican II - The Final Fight (1991)(Rainbow Arts)[128K][end] | z80 | 128K | Good | Exact | Picture matches the reference emulator |
 | Turrican II - The Final Fight (1991)(Rainbow Arts)[48-128K] | tap | 128K | Good | Exact | Picture matches the reference emulator |
-| Turrican II - The Final Fight (1991)(Rainbow Arts)[48-128K] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
+| Turrican II - The Final Fight (1991)(Rainbow Arts)[48-128K] | tzx | 128K | Ahead | Exact | Runs on while the reference emulator stays on one picture |
 | Turrican II - The Final Fight (1991)(Rainbow Arts)[h][48-128K] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
 | Turtle 2 (1982)(AVC Software) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Turtle Timewarp (1984)(Softstone) | tzx | 48K | Ahead | Exact | Gets further than the reference emulator in the same time |
@@ -698,7 +698,7 @@ Page 19 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Two Gun Turtle (1984)(MC Lothlorien)[a3] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Two Gun Turtle (1984)(MC Lothlorien)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Two Gun Turtle (1984)(MC Lothlorien)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| Two Gun Turtle (1984)(MC Lothlorien)[h Flash] | scl | Pentagon 128K | Check | Exact | Picture agrees 70% with the reference emulator |
+| Two Gun Turtle (1984)(MC Lothlorien)[h Flash] | scl | Pentagon 128K | Check | Exact | Picture agrees 81% with the reference emulator |
 | Two Triangles (1995)(Vaxalon) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Tycoon - The Crossword Business Game (1985)(Duckworth Educational Computing - Newtech Publishing) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Type-Rope (1986)(Mastertronic) | tap | 48K | Good | Exact | Picture matches the reference emulator |
@@ -796,7 +796,7 @@ Page 19 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Umbral, El (1989)(Jaime Cristobal Urbicain)(es) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Un Mundo Feliz (2006)(Ancient Bits)(ES)[Bytemaniacos 2006 BASIC Contest] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | UN Squadron (1990)(U.S Gold)[128K] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
-| Un, Dos, Tres - Responda Otra Vez (1984)(Belltons Informatica - Paraninfo Soft)(es)(Side A)[16K] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
+| Un, Dos, Tres - Responda Otra Vez (1984)(Belltons Informatica - Paraninfo Soft)(es)(Side A)[16K] | tzx | 48K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
 | Un, Dos, Tres - Responda Otra Vez (1984)(Belltons Informatica - Paraninfo Soft)(es)(Side B)[16K] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Un, Dos, Tres - Responda Otra Vez (1984)(Belltons Informatica - Paraninfo Soft)(es)[16K] | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Uncle Jack (1984)(J.J. Soft) | tap | 48K | Good | Exact | Picture matches the reference emulator |
@@ -946,7 +946,7 @@ Page 19 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Value Pack 48k - Alchemist (1984)(Beau-Jolly) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Value Pack 48k - BC Bill (1984)(Beau-Jolly) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Value Pack 48k - Cosmic Cruiser (1984)(Beau-Jolly) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
-| Value Pack 48k - Pedro (1984)(Beau-Jolly) | tzx | 48K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
+| Value Pack 48k - Pedro (1984)(Beau-Jolly) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Value Pack 48k - Zip Zap (1984)(Beau-Jolly) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Value Pack 48k - Zzoom (1984)(Beau-Jolly) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Vampire (1986)(Codemasters)[a2][re-release of Phantomas 2] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
@@ -984,7 +984,7 @@ Page 19 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Vectron (1985)(Firebird Software) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Vectron (1985)(Firebird Software) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Vectron (1985)(Firebird Software) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| Vectron (1985)(Firebird Software)[a] | tzx | 48K | Ahead | Exact | Runs on while the reference emulator stays on one picture |
+| Vectron (1985)(Firebird Software)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Vectron (1985)(Firebird Software)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Vega Solaris (1987)(Quasar - Eclipse)(ES)(beta) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Vega Solaris (1989)(Quasar - Eclipse)(ES) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
@@ -1178,7 +1178,7 @@ Page 19 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Vindicators (1991)(The Hit Squad)(Side B)[re-release] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Vinny Puh (1996)(VB)(ru)[128K] | z80 | 128K | Good | Exact | Picture matches the reference emulator |
 | Vinny Puh (1996)(VB)(ru)[h Seamans][t] | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
-| Vinny Puh (demo) (1996)(VB)(ru) | trd | Pentagon 128K | Good | Exact | Matches the reference emulator over a three minute run |
+| Vinny Puh (demo) (1996)(VB)(ru) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Violator of Voodoo, The (1991)(Zenobi Software) | dsk | +3 | Good | Exact | Picture matches the reference emulator |
 | Violator of Voodoo, The (1991)(Zenobi Software) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Violator of Voodoo, The (1991)(Zenobi Software) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
@@ -1296,9 +1296,9 @@ Page 19 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Voyage into the Unknown (1984)(Mastertronic)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Voyager (1987)(Quinstertronic) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Voyager (1987)(Quinstertronic) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| Vroce Pocitnice (1985)(Suzy Soft)(sl)[aka Vruce Letovanje] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
+| Vroce Pocitnice (1985)(Suzy Soft)(sl)[aka Vruce Letovanje] | tzx | 48K | Ahead | Exact | Gets further than the reference emulator in the same time |
 | Vruce Letovanje (1985)(Suzy Soft)(sr) | tap | 48K | Good | Exact | Picture matches the reference emulator |
-| Vruce Letovanje (1985)(Suzy Soft)(sr) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
+| Vruce Letovanje (1985)(Suzy Soft)(sr) | tzx | 48K | Ahead | Exact | Gets further than the reference emulator in the same time |
 | Vruce Letovanje (1985)(Suzy Soft)(sr) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Vruce Letovanje (1985)(Suzy Soft)(sr)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Vs (1997)(Bes)(ru) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
@@ -1362,8 +1362,8 @@ Page 19 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Wanted! Monty Mole (1984)(Gremlin Graphics Software) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Wanted! Monty Mole (1984)(Gremlin Graphics Software) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Wanted! Monty Mole (1984)(Gremlin Graphics Software)[a2] | tap | 48K | Good | Exact | Picture matches the reference emulator |
-| Wanted! Monty Mole (1984)(Gremlin Graphics Software)[a2] | tzx | 48K | Good | Exact | Matches the reference emulator over a three minute run |
-| Wanted! Monty Mole (1984)(Gremlin Graphics Software)[a] | tap | 48K | Good | Exact | Matches the reference emulator over a three minute run |
+| Wanted! Monty Mole (1984)(Gremlin Graphics Software)[a2] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
+| Wanted! Monty Mole (1984)(Gremlin Graphics Software)[a] | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Wanted! Monty Mole (1984)(Gremlin Graphics Software)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Wanted! Monty Mole (1984)(Gremlin Graphics Software)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Wanted! Monty Mole (1984)(Gremlin Graphics Software)[h] | tzx | 48K | Good | Exact | Picture matches the reference emulator |

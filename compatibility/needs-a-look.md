@@ -1,6 +1,6 @@
 # Marked Differs or Fails
 
-227 files. What the words mean is on the [main page](../COMPATIBILITY.md).
+211 files. What the words mean is on the [main page](../COMPATIBILITY.md).
 
 | Title | Category | Format | Machine | Result | Detail |
 |---|---|---|---|---|---|
@@ -8,8 +8,7 @@
 | 128 Music + Carols (1986)(R.D. Foord Software)(Side A)[a][128K] | Demos | tzx | 128K | Differs | Stays on one picture while the reference emulator runs on |
 | 3D Snooker (1990)(Players Premier Software)[h Mastsoft] | Games | scl | Pentagon 128K | Differs | Stays on one picture while the reference emulator runs on |
 | Action Force II (1988)(Virgin Mastertronic)[48-128K] | Games | tzx | 128K | Differs | Picture agrees only 2% with the reference emulator |
-| Adventurer 08 (1998)(Cyberpunks Unity)(ru) | Magazines | trd | Pentagon 128K | Differs | Picture agrees only 38% with the reference emulator |
-| Adventurer 08 (1998)(Cyberpunks Unity)(ru)[a] | Magazines | trd | Pentagon 128K | Differs | Picture agrees only 38% with the reference emulator |
+| Adventurer 08 (1998)(Cyberpunks Unity)(ru) | Magazines | trd | Pentagon 128K | Differs | Picture agrees only 48% with the reference emulator |
 | Air Space Demo 128k (1998)(Ivan Roshin)[128K] | Demos | tap | 128K | Differs | Picture agrees only 45% with the reference emulator |
 | Artura (1989)(Gremlin Graphics Software) | Games | tzx | 48K | Differs | Picture agrees only 2% with the reference emulator |
 | Aventura Interminable (1985)(J.M. Mayoral)(es)[128K] | Games | z80 | 128K | Differs | Picture agrees only 4% with the reference emulator |
@@ -18,7 +17,6 @@
 | Batman (1986)(Ocean)[a][48-128K][SpeedLock 1] | Games | tzx | 128K | Differs | Picture agrees only 0% with the reference emulator |
 | Beach-Head II - The Dictator Strikes Back! (1986)(U.S. Gold)[cr Alexandros] | Games | tzx | 48K | Differs | Stays on the cracker's screen in this build: its sync pulse is right on its loader's limit |
 | Beyond the Ice Palace (1988)(Encore)[re-release] | Games | tzx | 48K | Differs | Picture agrees only 22% with the reference emulator |
-| Black Crow 06 (2000)(Freestyle)(ru) | Magazines | trd | Pentagon 128K | Differs | Picture agrees only 33% with the reference emulator |
 | Blava (1992)(Rumatisoft - Busy Software - Sinclair User)[128K] | Demos | tzx | 128K | Differs | Picture agrees only 23% with the reference emulator |
 | Blood Brothers (1988)(Gremlin Graphics Software)(Part 1 of 3) | Games | z80 | 48K | Differs | Picture agrees only 47% with the reference emulator |
 | Blood Brothers (1988)(Gremlin Graphics Software)[a2][48-128K] | Games | tzx | 128K | Differs | Picture agrees only 2% with the reference emulator |
@@ -28,17 +26,16 @@
 | BraveStarr (1987)(Go!)[a2] | Games | tzx | 48K | Differs | Picture agrees only 2% with the reference emulator |
 | Brian Bloodaxe (1985)(The Edge Software)[a] | Games | tzx | 48K | Differs | Picture agrees only 6% with the reference emulator |
 | Camelot Warriors (1986)(Dinamic Software)(es)[b] | Games | tzx | 48K | Differs | Picture agrees only 46% with the reference emulator |
+| Caverns of Kontonia (1986)(Atlantis Software)[b] | Games | z80 | 48K | Fails | The file is cut short and cannot be read |
 | Chevy Chase (1991)(Hi-Tec Software)(Side A)[48-128K] | Games | tzx | 128K | Differs | Picture agrees only 3% with the reference emulator |
 | Chopper Duel (1997)(Star Group of Prestige) | Games | trd | Pentagon 128K | Differs | Picture agrees only 29% with the reference emulator |
 | Chopper Duel (1997)(Star Group of Prestige)[128K] | Games | tap | 128K | Differs | Picture agrees only 34% with the reference emulator |
-| Classroom Chaos (1986)(Central Solutions)[a] | Games | tzx | 48K | Differs | Picture agrees only 12% with the reference emulator |
 | Conflict Command - Psycho Soldier + Green Beret (1988)(Ocean)[48-128K] | Compilations | tzx | 128K | Differs | Picture agrees only 3% with the reference emulator |
 | Contact Sam Cruise (1986)(Microsphere)[a2] | Games | tzx | 48K | Differs | Picture agrees only 45% with the reference emulator |
 | Continental Circus (1989)(Tronix)[128K][re-release] | Games | tzx | 128K | Differs | Picture agrees only 0% with the reference emulator |
 | Continental Circus (1989)(Virgin Mastertronic)[128K] | Games | tzx | 128K | Differs | Picture agrees only 0% with the reference emulator |
 | Costa Capers (1985)(Firebird Software) | Games | tzx | 48K | Differs | Picture agrees only 5% with the reference emulator |
 | Crazy Love Demo (1998)(Power Group)[128K] | Demos | tap | 128K | Differs | Picture agrees only 25% with the reference emulator |
-| Critical Mass (1985)(Durell Software)(Side A) | Games | tzx | 48K | Differs | Picture agrees only 1% with the reference emulator |
 | Daley Thompson's Supertest - Day 1 (1985)(Ocean) | Games | z80 | 48K | Differs | Picture agrees only 7% with the reference emulator |
 | Death Wish 3 (1986)(Gremlin Graphics Software)[cr][48-128K] | Games | tzx | 128K | Differs | Picture agrees only 1% with the reference emulator |
 | Deathchase (1983)(Micromega)[a] | Games | z80 | 48K | Differs | Picture agrees only 18% with the reference emulator |
@@ -51,9 +48,6 @@
 | Dr. Jekyll and Mr. Hyde - Part 1 - Dichotomies (1988)(Essential Myth)[128K] | Games | z80 | 128K | Differs | Picture agrees only 6% with the reference emulator |
 | Dr. Jekyll and Mr. Hyde - Part 2 - Duplicity (1988)(Essential Myth)[128K] | Games | z80 | 128K | Differs | Picture agrees only 5% with the reference emulator |
 | Dr. Jekyll and Mr. Hyde - Part 3 - Denouement (1988)(Essential Myth)[128K] | Games | z80 | 128K | Differs | Picture agrees only 6% with the reference emulator |
-| Draughts Genius (1987)(Rack-It) | Games | tap | 48K | Differs | Picture agrees only 20% with the reference emulator |
-| Draughts Genius (1987)(Rack-It) | Games | tzx | 48K | Differs | Picture agrees only 20% with the reference emulator |
-| Draughts Genius (1987)(Rack-It)[a2] | Games | tzx | 48K | Differs | Picture agrees only 20% with the reference emulator |
 | DTP Pack (1991)(PCG Software)(+2a)(Tape 1 of 2 Side A) | Compilations | tzx | 48K | Differs | Picture agrees only 0% with the reference emulator |
 | Dynamite Dux (1989)(Activision)(Side A)[48-128K] | Games | tzx | 128K | Differs | Picture agrees only 4% with the reference emulator |
 | Dynamite Dux (1989)(Activision)[48-128K] | Games | tzx | 128K | Differs | Picture agrees only 2% with the reference emulator |
@@ -69,14 +63,14 @@
 | Faultless Magazine 08 (1997)(Mafia)(ru) | Magazines | trd | Pentagon 128K | Differs | Picture agrees only 3% with the reference emulator |
 | Faultless Magazine 08 (1997)(Mafia)(ru)[a2] | Magazines | trd | Pentagon 128K | Differs | Picture agrees only 3% with the reference emulator |
 | Faultless Magazine 08 (1997)(Mafia)(ru)[a] | Magazines | trd | Pentagon 128K | Differs | Picture agrees only 3% with the reference emulator |
+| Fiendish Freddy's Big Top of Fun (1991)(Mindscape International)(Disk 1 of 2 Side B) | Games | dsk | +3 | Differs | Picture agrees only 0% with the reference emulator |
 | Fighting Warrior (1985)(Melbourne House) | Games | tap | 48K | Differs | Picture agrees only 18% with the reference emulator |
-| Figus (1998)(Image Crew) | Games | trd | Pentagon 128K | Differs | Picture agrees only 44% with the reference emulator |
 | Final Matrix, The (1987)(Erbe Software)[a][re-release] | Games | tzx | 48K | Differs | Stays on one picture while the reference emulator runs on |
 | Final Matrix, The (1987)(Gremlin Graphics Software) | Games | csw | 48K | Differs | Picture agrees only 27% with the reference emulator |
 | Final Matrix, The (1987)(Gremlin Graphics Software)[a2] | Games | tzx | 48K | Differs | Picture agrees only 26% with the reference emulator |
 | Flash New Games Collection 24 (19xx)(Flash) | Compilations | trd | Pentagon 128K | Differs | Picture agrees only 48% with the reference emulator |
 | Football Manager 2 - Expansion Kit (1989)(Addictive Games) | Games | tzx | 48K | Differs | Picture agrees only 3% with the reference emulator |
-| Frankenstein 2000 (1985)(Icon Software) | Games | tap | 48K | Differs | Picture agrees only 10% with the reference emulator |
+| Frankenstein 2000 (1985)(Icon Software) | Games | tap | 48K | Differs | Picture agrees only 9% with the reference emulator |
 | Frogger (1983)(Rabbit Software)[a2][16K] | Games | tap | 48K | Differs | Stays on one picture while the reference emulator runs on |
 | Galactic Games (1988)(Activision)(Side A)[a] | Games | tzx | 48K | Differs | Picture agrees only 16% with the reference emulator |
 | Galactic Games (1988)(Activision)[128K] | Games | tzx | 128K | Differs | Picture agrees only 1% with the reference emulator |
@@ -93,12 +87,11 @@
 | Hercules - Slayer of the Damned (1988)(Gremlin Graphics Software)[cr Bill Gilbert][b][128K] | Games | tzx | 128K | Differs | Picture agrees only 11% with the reference emulator |
 | Hopping Mad (1988)(Elite Systems) | Games | dsk | +3 | Differs | Picture agrees only 3% with the reference emulator |
 | Ice Breaker (1990)(Topo Soft)(ES)(Side B)[+Demo Mad Mix 2] | Games | tzx | 48K | Differs | Picture agrees only 18% with the reference emulator |
-| Insert Coins 2 (2009)(OCTOCOM)(ES)(Side B)[128K] | Games | tzx | 128K | Differs | Picture agrees only 27% with the reference emulator |
+| Insert Coins 2 (2009)(OCTOCOM)(ES)(Side B)[128K] | Games | tzx | 128K | Differs | Picture agrees only 28% with the reference emulator |
 | IzhNews 07 (2000)(Brutal Creators)(ru) | Magazines | scl | Pentagon 128K | Differs | Picture agrees only 45% with the reference emulator |
 | Javier Herrera Games Collection 06 (19xx)(Javier Herrera)(Side B) | Compilations | dsk | +3 | Differs | Picture agrees only 5% with the reference emulator |
 | Jet Set Willy II - The Final Frontier (1985)(Software Projects)[128K] | Games | tap | 128K | Differs | Picture agrees only 16% with the reference emulator |
 | Jet Set Willy II - The Final Frontier (1985)(Software Projects)[f James McKay][128K] | Games | tzx | 128K | Differs | Picture agrees only 16% with the reference emulator |
-| Keops, El Misterio (1989)(Oscar Soft)(ES)(Side A) | Games | tzx | 48K | Differs | Picture agrees only 14% with the reference emulator |
 | Lazer Tag (1987)(Go!)[a2] | Games | tzx | 48K | Differs | Picture agrees only 2% with the reference emulator |
 | Libreria de Software Spectrum - Issue 09 (1985)(Grupo de Trabajo Software)(es)(Side B) | Magazines | tzx | 48K | Differs | Picture agrees only 1% with the reference emulator |
 | Lifeline (1984)(MC Lothlorien)[a] | Games | tzx | 48K | Differs | Picture agrees only 0% with the reference emulator |
@@ -108,17 +101,14 @@
 | Magnetic Moon (1992)(FSF Adventures - Sinclair User)(Part 1 of 3) | Covertapes | tzx | 48K | Differs | Picture agrees only 31% with the reference emulator |
 | Magnetic Moon (1992)(FSF Adventures - Sinclair User)(Part 1 of 3)[a] | Covertapes | tzx | 48K | Differs | Picture agrees only 31% with the reference emulator |
 | Magnetic Moon II - Starship Quest (1992)(FSF Adventures - Sinclair User)(Part 1 of 3) | Covertapes | tzx | 48K | Differs | Picture agrees only 15% with the reference emulator |
-| Mailstrom (1986)(Erbe Software)[re-release] | Games | tzx | 48K | Differs | Picture agrees only 28% with the reference emulator |
 | Manic Miner - Screen Editor (1998)(Broadsoft)(+2) | Games | tap | 48K | Differs | Picture agrees only 6% with the reference emulator |
 | Manic Miner - Screen Editor v1.0.1 (2003)(Broadsoft)(+2) | Games | tap | 48K | Differs | Picture agrees only 6% with the reference emulator |
 | Master, The (1986)(Artic Computing)[b] | Games | tzx | 48K | Differs | Picture agrees only 4% with the reference emulator |
-| Max Headroom (1986)(Quicksilva) | Games | tap | 48K | Differs | Picture agrees only 35% with the reference emulator |
 | Mega Fruit (1984)(Thor Computer Software) | Games | tap | 48K | Differs | Picture agrees only 50% with the reference emulator |
 | Mega Fruit (1984)(Thor Computer Software) | Games | tzx | 48K | Differs | Picture agrees only 46% with the reference emulator |
 | Mega Mix - Barbarian II - The Dungeon of Drax (1990)(Ocean) | Games | tzx | 48K | Differs | Picture agrees only 5% with the reference emulator |
 | Mega-Apocalypse (1988)(Martech Games)[48-128K][SpeedLock 5] | Games | tzx | 128K | Differs | Picture agrees only 1% with the reference emulator |
 | Mega-Apocalypse (1988)(Martech Games)[a][48-128K][SpeedLock 5] | Games | tzx | 128K | Differs | Picture agrees only 1% with the reference emulator |
-| Mexico '86 - Finals (1985)(Qual Soft) | Games | tzx | 48K | Differs | Stays on one picture while the reference emulator runs on |
 | Mindshadow (1985)(Activision) | Games | tap | 48K | Differs | Picture agrees only 16% with the reference emulator |
 | Moon 2 (1994)(RinsSoft)(ru) | Demos | trd | Pentagon 128K | Differs | Stays on one picture while the reference emulator runs on |
 | Movie (1986)(Imagine Software)[a5] | Games | tzx | 48K | Differs | Picture agrees only 0% with the reference emulator |
@@ -134,8 +124,8 @@
 | New Special Playgames - Issue 11 (1988)(Sipe)(it) | Magazines | tzx | 48K | Differs | Picture agrees only 20% with the reference emulator |
 | New Special Playgames - Issue 12 (1988)(Sipe)(it) | Magazines | tzx | 48K | Differs | Picture agrees only 20% with the reference emulator |
 | Nihilist (1987)(Electric Dreams Software)[a] | Games | tzx | 48K | Differs | Picture agrees only 32% with the reference emulator |
+| Nueve de Cada Diez Lapidas Estan Cambiadas (1993)(Sindicato del Software)(es)(Part 3 of 3) | Games | z80 | 48K | Fails | The file is cut short and cannot be read |
 | P.H.M. Pegasus (1988)(Electronic Arts) | Games | tzx | 48K | Differs | Does not start in this build: it decrypts itself with what an unattached port returns when loading ends |
-| Pedro na Ostrove Piratov (1992)(Ultrasoft)(sk) | Games | tzx | 48K | Differs | Picture agrees only 47% with the reference emulator |
 | Pedro na Ostrove Piratov (1992)(Ultrasoft)(sk)[a] | Games | tzx | 48K | Differs | Picture agrees only 47% with the reference emulator |
 | Peking (1991)(Your Sinclair) | Covertapes | tzx | 48K | Differs | Picture agrees only 13% with the reference emulator |
 | Pirx 2 (1989)(Jan Kuchar)(cs) | Games | tzx | 48K | Differs | Picture agrees only 45% with the reference emulator |
@@ -143,17 +133,13 @@
 | Pole Position (1984)(Atarisoft) | Games | tzx | 48K | Differs | Picture agrees only 19% with the reference emulator |
 | Pole Position (1984)(Atarisoft)[a3] | Games | tzx | 48K | Differs | Picture agrees only 19% with the reference emulator |
 | Prehistoria, La (1990)(Grupo Creators Union)(es)(Part 2 of 2) | Games | z80 | 48K | Differs | Picture agrees only 6% with the reference emulator |
-| Prince of Persia (1995)(MC Software)(ru)[h Phantasy][128K] | Games | tzx | 128K | Differs | Picture agrees only 1% with the reference emulator |
-| Prince of Persia (1995)(MC Software)(ru)[h Phantasy][a][128K] | Games | tap | 128K | Differs | Picture agrees only 1% with the reference emulator |
+| Prince of Persia (1995)(MC Software)(ru)[h Phantasy][128K] | Games | tzx | 128K | Differs | Picture agrees only 10% with the reference emulator |
+| Prince of Persia (1995)(MC Software)(ru)[h Phantasy][a][128K] | Games | tap | 128K | Differs | Picture agrees only 10% with the reference emulator |
 | Psycho City (1989)(Players Software)[a] | Games | tzx | 48K | Differs | Picture agrees only 48% with the reference emulator |
 | Psycho Soldier (1988)(Imagine Software)[48-128K] | Games | tzx | 128K | Differs | Picture agrees only 3% with the reference emulator |
 | Psytraxx (1984)(The Edge Software) | Games | tzx | 48K | Differs | Picture agrees only 49% with the reference emulator |
 | Ramparts (1988)(Go!) | Games | tzx | 48K | Differs | Picture agrees only 9% with the reference emulator |
-| Real Time 02 (1996)(Jurassic Software)(ru) | Magazines | trd | Pentagon 128K | Differs | Picture agrees only 3% with the reference emulator |
-| Real Time 02 (1996)(Jurassic Software)(ru)[a] | Magazines | trd | Pentagon 128K | Differs | Picture agrees only 3% with the reference emulator |
 | Rhaa Lovely I + II (1990)(The Lords)[128K] | Demos | tzx | 128K | Differs | Picture agrees only 4% with the reference emulator |
-| Road Race (1987)(Ocean - Your Sinclair) | Covertapes | tap | 48K | Differs | Picture agrees only 36% with the reference emulator |
-| Road Race (1987)(Ocean - Your Sinclair) | Covertapes | tzx | 48K | Differs | Picture agrees only 36% with the reference emulator |
 | Road Racer (1983)(Micro Press)[16K] | Games | tap | 48K | Differs | Picture agrees only 2% with the reference emulator |
 | Roller Coaster (1985)(Elite Systems)[a2] | Games | z80 | 48K | Differs | Picture agrees only 4% with the reference emulator |
 | Rychle Sipy (1990)(MAJA Software - CID Software)(cs) | Games | tzx | 48K | Differs | Picture agrees only 42% with the reference emulator |
@@ -163,15 +149,16 @@
 | Sega Master-Mix - Dynamite Dux (1991)(U.S. Gold)[48-128K] | Compilations | tzx | 128K | Differs | Picture agrees only 7% with the reference emulator |
 | Sexeso (1988)(OKF)(cs) | Games | tap | 48K | Differs | Picture agrees only 10% with the reference emulator |
 | Sexeso (1988)(OKF)(cs) | Games | tzx | 48K | Differs | Picture agrees only 10% with the reference emulator |
+| Shock (1992)(ESI)[h Vadim Eremeev] | Demos | trd | Pentagon 128K | Differs | Picture agrees only 12% with the reference emulator |
 | Short Circuit (1987)(Ocean)[a3][128K] | Games | tzx | 128K | Differs | Picture agrees only 3% with the reference emulator |
 | Sinclair User - Issue 117 - Great Eight 06 - Tips Amazing (1991)(Sinclair User) | Covertapes | tzx | 48K | Differs | Picture agrees only 6% with the reference emulator |
 | Sinclair User - Issue 118 - Great Eight 07 - Tips Amazing (1991)(Sinclair User) | Covertapes | tzx | 48K | Differs | Picture agrees only 7% with the reference emulator |
 | Sinclair User - Issue 120 - Great Eight 09 - Tips Amazing (1992)(Sinclair User) | Covertapes | tzx | 48K | Differs | Picture agrees only 9% with the reference emulator |
 | Sinclair User - Issue 128 - Great Eight 17 - Hacks Amazing (1992)(Sinclair User) | Covertapes | tzx | 48K | Differs | Picture agrees only 25% with the reference emulator |
 | Skate Crazy (1988)(Gremlin Graphics Software)(Side A)[48-128K] | Games | tzx | 128K | Differs | Picture agrees only 12% with the reference emulator |
-| Skate Crazy (1988)(Gremlin Graphics Software)(Side A)[a2][48-128K] | Games | tzx | 128K | Differs | Picture agrees only 11% with the reference emulator |
-| Skate Crazy (1988)(Gremlin Graphics Software)(Side A)[a3][48-128K] | Games | tzx | 128K | Differs | Picture agrees only 11% with the reference emulator |
-| Skate Crazy (1988)(Gremlin Graphics Software)(Side A)[a4][48-128K] | Games | tzx | 128K | Differs | Picture agrees only 11% with the reference emulator |
+| Skate Crazy (1988)(Gremlin Graphics Software)(Side A)[a2][48-128K] | Games | tzx | 128K | Differs | Picture agrees only 12% with the reference emulator |
+| Skate Crazy (1988)(Gremlin Graphics Software)(Side A)[a3][48-128K] | Games | tzx | 128K | Differs | Picture agrees only 12% with the reference emulator |
+| Skate Crazy (1988)(Gremlin Graphics Software)(Side A)[a4][48-128K] | Games | tzx | 128K | Differs | Picture agrees only 12% with the reference emulator |
 | Skate Crazy (1988)(Gremlin Graphics Software)(Side A)[a][48-128K] | Games | tzx | 128K | Differs | Picture agrees only 12% with the reference emulator |
 | Slowglass Leader (1986)(Slowglass) | Applications | tzx | 48K | Differs | Stays on one picture while the reference emulator runs on |
 | Sokoban (1991)(WE)[128K] | Games | tap | 128K | Differs | Picture agrees only 14% with the reference emulator |
@@ -188,7 +175,6 @@
 | Specimen III - Demon Slayer (1992)(Psychaedelic Hedgehog Software - Sinclair User) | Covertapes | z80 | 48K | Differs | Picture agrees only 38% with the reference emulator |
 | Specimen III - Demon Slayer (1992)(Psychaedelic Hedgehog Software - Sinclair User)[a] | Covertapes | tzx | 48K | Differs | Picture agrees only 34% with the reference emulator |
 | Spectrum Top Hits 1 - World Destruction (1985)(Ventamatic)(es) | Compilations | tzx | 48K | Differs | Picture agrees only 2% with the reference emulator |
-| Splat! (1983)(Incentive Software) | Games | tzx | 48K | Differs | Picture agrees only 2% with the reference emulator |
 | Squards (1996)(Spark)(ru) | Games | trd | Pentagon 128K | Differs | Picture agrees only 50% with the reference emulator |
 | Stifflip & Co. - Part 2 - Epilogue (1987)(Palace Software)[48-128K] | Games | tap | 128K | Differs | Picture agrees only 23% with the reference emulator |
 | Stifflip & Co. - Part 2 - Epilogue (1987)(Palace Software)[m][48-128K] | Games | tzx | 128K | Differs | Picture agrees only 23% with the reference emulator |
@@ -201,7 +187,7 @@
 | Tomahawk (1985)(Digital Integration)[cr Rolexsoft - Bit Club] | Games | tzx | 48K | Differs | Picture agrees only 7% with the reference emulator |
 | Trans-Express - Supertrans (1984)(Romantic Robot UK)[a] | Applications | tzx | 48K | Differs | Picture agrees only 6% with the reference emulator |
 | Trans-Express - Tape to Tape (1984)(Romantic Robot UK)[m] | Applications | tzx | 48K | Differs | Picture agrees only 16% with the reference emulator |
-| Tube, The (1988)(Zafiro Software Division)[re-release] | Games | tzx | 48K | Differs | Picture agrees only 40% with the reference emulator |
+| Trubis (1995)(Sunny Team)(ru) | Games | trd | Pentagon 128K | Differs | Picture agrees only 4% with the reference emulator |
 | Turrican II - The Final Fight (1991)(Rainbow Arts)[128K] | Games | slt | 128K | Differs | Stays on one picture while the reference emulator runs on |
 | Twilight - Krajina Tienov (1995)(Ultrasoft)(sk)[128K] | Games | tap | 128K | Differs | Stays on one picture while the reference emulator runs on |
 | Twin World (1990)(Ubi Soft)(Side B) | Games | dsk | +3 | Differs | Picture agrees only 0% with the reference emulator |
@@ -219,12 +205,10 @@
 | Xenon (1988)(Melbourne House)[a2][48-128K] | Games | tzx | 128K | Differs | Picture agrees only 1% with the reference emulator |
 | Xenon (1988)(Melbourne House)[a3][48-128K] | Games | tap | 128K | Differs | Picture agrees only 1% with the reference emulator |
 | XiXit (1999)(Real Software) | Games | trd | Pentagon 128K | Differs | Picture agrees only 49% with the reference emulator |
-| Your Sinclair - Issue 17 - Smash Tape 02 (1987)(Your Sinclair) | Covertapes | tzx | 48K | Differs | Picture agrees only 36% with the reference emulator |
 | Your Sinclair - Issue 68 - The Magnificent Seven 05 - Practical Pokes (1991)(Your Sinclair) | Covertapes | tzx | 48K | Differs | Picture agrees only 11% with the reference emulator |
 | Your Sinclair - Issue 69 - The Magnificent Seven 06 (1991)(Your Sinclair)(Side A) | Covertapes | tzx | 48K | Differs | Picture agrees only 16% with the reference emulator |
 | Your Sinclair - Issue 71 - The Magnificent Seven 08 (1991)(Your Sinclair)(Side B) | Covertapes | tzx | 48K | Differs | Picture agrees only 0% with the reference emulator |
 | Your Sinclair - Issue 71 - The Magnificent Seven 08 (1991)(Your Sinclair)(Side B)[a] | Covertapes | tzx | 48K | Differs | Picture agrees only 0% with the reference emulator |
-| ZX-Element 02 (1997)(ZX-Legion)(ru)(Disk 1 of 2)[h] | Magazines | trd | Pentagon 128K | Differs | Picture agrees only 30% with the reference emulator |
 | ZX-Guide 03 (2000)(Alone Coder)(ru) | Magazines | trd | Pentagon 128K | Differs | Picture agrees only 24% with the reference emulator |
 | ZX-Guide 03 (2000)(Alone Coder)(ru)[a] | Magazines | trd | Pentagon 128K | Differs | Picture agrees only 24% with the reference emulator |
 | ZX-Power 02 (1997)(X-Project Association)(ru) | Magazines | trd | Pentagon 128K | Differs | Stays on one picture while the reference emulator runs on |

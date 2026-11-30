@@ -484,7 +484,7 @@ Page 15 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Red L.E.D. (1987)(Starlight Software) | tap | 48K | Good | Exact | Matches the reference emulator over a three minute run |
 | Red L.E.D. (1987)(Starlight Software) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Red L.E.D. (1987)(Starlight Software)[a2] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
-| Red L.E.D. (1987)(Starlight Software)[a3] | tzx | 48K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
+| Red L.E.D. (1987)(Starlight Software)[a3] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Red L.E.D. (1987)(Starlight Software)[a] | tap | 48K | Ahead | Exact | Runs on while the reference emulator stays on one picture |
 | Red L.E.D. (1987)(Starlight Software)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Red L.E.D. (1987)(Starlight Software)[m] | tzx | 48K | Good | Exact | Matches the reference emulator over a three minute run |
@@ -502,10 +502,10 @@ Page 15 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Red Scorpion (1987)(Quicksilva)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Red Sphere, The (1988)(Bautista, Martin Tosas)(ES) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Red Stone 2 (1996)(Finest Group)[h Alexey Smirnov] | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
-| Red Weed (1983)(MC Lothlorien) | tap | 48K | Good | Exact | Matches the reference emulator over a three minute run |
+| Red Weed (1983)(MC Lothlorien) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Red Weed (1983)(MC Lothlorien) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Red Weed (1983)(MC Lothlorien) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| Red Weed (1983)(MC Lothlorien)[a] | tzx | 48K | Good | Exact | Matches the reference emulator over a three minute run |
+| Red Weed (1983)(MC Lothlorien)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Redcoats (1984)(MC Lothlorien) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Redcoats (1984)(MC Lothlorien) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Redcoats (1984)(MC Lothlorien) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
@@ -905,7 +905,7 @@ Page 15 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Road Racer (1983)(Hyperion Software) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Road Racer (1983)(Hyperion Software) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Road Racer (1983)(Hyperion Software)[a2] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
-| Road Racer (1983)(Hyperion Software)[a] | tzx | 48K | Ahead | Exact | Runs on while the reference emulator stays on one picture |
+| Road Racer (1983)(Hyperion Software)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Road Racer (1983)(Micro Press)[16K] | tap | 48K | Differs | Exact | Picture agrees only 2% with the reference emulator |
 | Road Racer (1983)(Thorn Emi Video)[16K] | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Road Racer (1983)(Thorn Emi Video)[16K] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
@@ -974,8 +974,8 @@ Page 15 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Robin of Sherlock (1985)(Silversoft)(Part 3 of 3) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Robin of Sherlock (1985)(Silversoft)(Part 3 of 3) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Robin of Sherlock (1985)(Silversoft)(Part 3 of 3)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| Robin of Sherlock (1985)(Silversoft)(Side A) | tzx | 48K | Ahead | Exact | Runs on while the reference emulator stays on one picture |
-| Robin of Sherlock (1985)(Silversoft)(Side B) | tzx | 48K | Ahead | Exact | Runs on while the reference emulator stays on one picture |
+| Robin of Sherlock (1985)(Silversoft)(Side A) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
+| Robin of Sherlock (1985)(Silversoft)(Side B) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Robin of Sherlock (1986)(CRL Group)(Side A)[re-release] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Robin of Sherlock (1986)(CRL Group)(Side B)[re-release] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Robin of Sherlock (1992)(G.I. Games)(Side A)[re-release] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
@@ -1106,7 +1106,7 @@ Page 15 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Rocco (1985)(Gremlin Graphics Software)[a2][re-release][aka Rocky] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Rocco (1985)(Gremlin Graphics Software)[a3][re-release][aka Rocky] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Rocco (1985)(Gremlin Graphics Software)[a][aka Rocky] | tap | 48K | Good | Exact | Picture matches the reference emulator |
-| Rocco (1985)(Gremlin Graphics Software)[a][re-release][aka Rocky] | tzx | 48K | Ahead | Exact | Runs on while the reference emulator stays on one picture |
+| Rocco (1985)(Gremlin Graphics Software)[a][re-release][aka Rocky] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Rocco (1985)(Gremlin Graphics Software)[aka Rocky] | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Rocco (1985)(Gremlin Graphics Software)[aka Rocky] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Rocco (1985)(Gremlin Graphics Software)[re-release][aka Rocky] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
@@ -1209,7 +1209,7 @@ Page 15 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Roland's Rat Race (1985)(Ocean)[a3][SpeedLock 1] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Roland's Rat Race (1985)(Ocean)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Roland's Rat Race (1985)(Ocean)[a][SpeedLock 1] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
-| Roland's Rat Race (1985)(Ocean)[h AMD] | scl | Pentagon 128K | Check | Exact | Picture agrees 71% with the reference emulator |
+| Roland's Rat Race (1985)(Ocean)[h AMD] | scl | Pentagon 128K | Check | Exact | Picture agrees 63% with the reference emulator |
 | Roland's Rat Race (1985)(Ocean)[SpeedLock 1] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Rolands Rat Race (1985)(Ocean) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Roll'Em (2002)(Naffsoft) | z80 | 48K | Good | Exact | Picture matches the reference emulator |

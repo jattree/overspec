@@ -109,7 +109,7 @@ Page 1 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | 180 (1983)(Mikro-Gen) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | 180 (1983)(Sparklers)[re-release] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | 180 (1986)(Mastertronic Added Dimension) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| 180 (1986)(Mastertronic Added Dimension)(ru)[h Roversoft] | scl | Pentagon 128K | Good | Exact | Matches the reference emulator over a three minute run |
+| 180 (1986)(Mastertronic Added Dimension)(ru)[h Roversoft] | scl | Pentagon 128K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
 | 180 (1986)(Mastertronic Added Dimension)[128K] | z80 | 128K | Good | Exact | Picture matches the reference emulator |
 | 180 (1986)(Mastertronic Added Dimension)[48-128K] | tap | 128K | Good | Exact | Picture matches the reference emulator |
 | 180 (1986)(Mastertronic Added Dimension)[48-128K] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
@@ -555,7 +555,7 @@ Page 1 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | 51 (1983)(Th. Dargel)(de) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | 51 (1983)(Th. Dargell)(de) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | 51 (1983)(Th. Dargell)(de) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| 66 (19xx)(Stankinsoft)(de) | tap | 48K | Ahead | Exact | Gets further than the reference emulator in the same time |
+| 66 (19xx)(Stankinsoft)(de) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | 7 Card Stud (1986)(Martech Games) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | 7 Card Stud (1986)(Martech Games) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | 7 Card Stud (1986)(Martech Games) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
@@ -668,7 +668,7 @@ Page 1 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | A Midsummer Days Dream (1994)(The Adventure Workshop)(Side A)[128K] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
 | A Midsummer Days Dream (1994)(The Adventure Workshop)(Side B)[128K] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
 | A Picture of Innocence (19xx)(Central Solutions) | tap | 48K | Good | Exact | Picture matches the reference emulator |
-| A Picture of Innocence (19xx)(Central Solutions) | tzx | 48K | Ahead | Exact | Gets further than the reference emulator in the same time |
+| A Picture of Innocence (19xx)(Central Solutions) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | A Question of Scruples (1987)(Leisure Genius) | dsk | +3 | Good | Exact | Picture matches the reference emulator |
 | A Question of Scruples (1987)(Leisure Genius)(Side A) | tzx | 48K | Ahead | Exact | Runs on while the reference emulator stays on one picture |
 | A Question of Scruples (1987)(Leisure Genius)(Side B) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
@@ -931,7 +931,7 @@ Page 1 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Action Fighter (1989)(Firebird Software)[h Kicia] | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Action Fighter (1989)(Firebird Software)[h Kicia] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Action Fighter (1989)(Firebird Software)[h Kicia][a] | tap | 48K | Ahead | Exact | Runs on while the reference emulator stays on one picture |
-| Action Fighter (1989)(Firebird Software)[h Mafia] | scl | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
+| Action Fighter (1989)(Firebird Software)[h Mafia] | scl | Pentagon 128K | Good | Exact | Matches the reference emulator over a three minute run |
 | Action Fighter (1989)(Kixx)[48-128K][re-release] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
 | Action Force (1987)(Mastertronic Added Dimension)[re-release] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Action Force (1987)(Virgin Games) | dsk | +3 | Good | Exact | Picture matches the reference emulator |
@@ -979,7 +979,7 @@ Page 1 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Ad Astra (1984)(Gargoyle Games)[a] | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Ad Astra (1984)(Gargoyle Games)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Ad Astra (1984)(Gargoyle Games)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| Ad Astra (1984)(Rebound)[re-release] | tzx | 48K | Ahead | Exact | Runs on while the reference emulator stays on one picture |
+| Ad Astra (1984)(Rebound)[re-release] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Ad Lister (19xx)(-) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Addaladda (1983)(David Cowell)[a][Run 2000 at D Break] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Addaladda (1983)(David Cowell)[Run 2000 at D Break] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
@@ -1011,7 +1011,7 @@ Page 1 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Adidas Championship Tie-Break (1990)(Ocean)[h] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Adivino (1983)(LAR Software)(es)[16K] | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Adivino (1983)(LAR Software)(es)[16K] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
-| Admiral (demo) (19xx)(Ice Group)(ru) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
+| Admiral (demo) (19xx)(Ice Group)(ru) | trd | Pentagon 128K | Good | Exact | Matches the reference emulator over a three minute run |
 | Admiral Graf Spee (1982)(Temptation Software) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Admiral Graf Spee (1982)(Temptation Software) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Admiral Graf Spee (1982)(Temptation Software)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
@@ -1036,7 +1036,7 @@ Page 1 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Advanced Pinball Simulator (1990)(Codemasters)[a2] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Advanced Pinball Simulator (1990)(Codemasters)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Advanced Pinball Simulator (1990)(Codemasters)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| Advanced Pinball Simulator (1990)(Codemasters)[h AMD] | scl | Pentagon 128K | Check | Exact | Picture agrees 70% with the reference emulator |
+| Advanced Pinball Simulator (1990)(Codemasters)[h AMD] | scl | Pentagon 128K | Check | Exact | Picture agrees 69% with the reference emulator |
 | Advanced Pinball Simulator (1990)(Codemasters)[h] | trd | Pentagon 128K | Check | Exact | The reference emulator gets further in the same time |
 | Advanced Pro Wife Simulator (1999)(CSSCGC) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Advanced Road Rage Simulator (1997)(CSSCGC) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
@@ -1306,7 +1306,7 @@ Page 1 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Afterburner (1988)(Activision)(Side B)[48-128K] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
 | Afterburner (1988)(Activision)[48-128K] | tzx | 128K | Good | Exact | Matches the reference emulator over a three minute run |
 | Afterburner (1988)(Activision)[a] | slt | 48K | Good | Exact | Picture matches the reference emulator |
-| Afterburner (1988)(Activision)[h Pavel Nikitin][t] | scl | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
+| Afterburner (1988)(Activision)[h Pavel Nikitin][t] | scl | Pentagon 128K | Good | Exact | Matches the reference emulator over a three minute run |
 | Afterburner (1988)(The Hit Squad)[48-128K][re-release] | tzx | 128K | Good | Exact | Matches the reference emulator over a three minute run |
 | Afterburner (1988)(The Hit Squad)[a][48-128K][re-release] | tzx | 128K | Good | Exact | Matches the reference emulator over a three minute run |
 | Afterburner (1989)(MCM Software)(Side A)[48-128K][re-release] | tzx | 128K | Good | Exact | Picture matches the reference emulator |

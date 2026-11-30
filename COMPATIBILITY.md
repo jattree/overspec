@@ -1,6 +1,6 @@
 # What has been tested
 
-OverSpec 0.6.20261117 was run against every file in the 2012 TOSEC Spectrum set: 42,427 tapes, disks and snapshots. 40,653 of them (95.8%) match the reference emulator, and another 939 run on where the reference stops or falls behind. The run was made on 2026-11-15; these pages are generated from its records.
+OverSpec 0.8.20261129 was run against every file in the 2012 TOSEC Spectrum set: 42,427 tapes, disks and snapshots. 40,784 of them (96.1%) match the reference emulator, and another 871 run on where the reference stops or falls behind. The run was made on 2026-11-29; these pages are generated from its records.
 
 ## What the words mean
 
@@ -22,18 +22,18 @@ This does not show that a game can be played to the end, or that it sounds right
 
 | | Tested | Good | Ahead | Runs | Check | Differs | Fails |
 |---|---|---|---|---|---|---|---|
-| All files | 42427 | 40653 | 939 | 2 | 606 | 225 | 2 |
+| All files | 42427 | 40784 | 871 | 2 | 559 | 207 | 4 |
 
 ### By category
 
 | | Tested | Good | Ahead | Runs | Check | Differs | Fails |
 |---|---|---|---|---|---|---|---|
-| Games | 29808 | 28653 | 642 | 0 | 362 | 149 | 2 |
-| Applications | 4155 | 4073 | 56 | 0 | 23 | 3 | 0 |
-| Covertapes | 2635 | 2442 | 86 | 2 | 82 | 23 | 0 |
-| Magazines | 2536 | 2383 | 70 | 0 | 50 | 33 | 0 |
-| Compilations | 1827 | 1729 | 54 | 0 | 37 | 7 | 0 |
-| Demos | 1107 | 1024 | 22 | 0 | 51 | 10 | 0 |
+| Games | 29808 | 28744 | 595 | 0 | 327 | 138 | 4 |
+| Applications | 4155 | 4092 | 41 | 0 | 19 | 3 | 0 |
+| Covertapes | 2635 | 2454 | 83 | 2 | 76 | 20 | 0 |
+| Magazines | 2536 | 2389 | 69 | 0 | 50 | 28 | 0 |
+| Compilations | 1827 | 1733 | 52 | 0 | 35 | 7 | 0 |
+| Demos | 1107 | 1023 | 22 | 0 | 51 | 11 | 0 |
 | Educational | 350 | 341 | 9 | 0 | 0 | 0 | 0 |
 | Documentation | 9 | 8 | 0 | 0 | 1 | 0 | 0 |
 
@@ -41,12 +41,12 @@ This does not show that a game can be played to the end, or that it sounds right
 
 | | Tested | Good | Ahead | Runs | Check | Differs | Fails |
 |---|---|---|---|---|---|---|---|
-| tzx | 18727 | 17627 | 579 | 2 | 375 | 144 | 0 |
-| z80 | 12358 | 12324 | 2 | 0 | 17 | 13 | 2 |
-| tap | 7160 | 6790 | 250 | 0 | 88 | 32 | 0 |
-| trd | 1518 | 1373 | 32 | 0 | 91 | 22 | 0 |
-| dsk | 1283 | 1201 | 67 | 0 | 8 | 7 | 0 |
-| scl | 1040 | 1002 | 9 | 0 | 25 | 4 | 0 |
+| tzx | 18727 | 17734 | 521 | 2 | 338 | 132 | 0 |
+| z80 | 12358 | 12322 | 2 | 0 | 17 | 13 | 4 |
+| tap | 7160 | 6813 | 237 | 0 | 81 | 29 | 0 |
+| trd | 1518 | 1376 | 35 | 0 | 89 | 18 | 0 |
+| dsk | 1283 | 1201 | 66 | 0 | 8 | 8 | 0 |
+| scl | 1040 | 1002 | 10 | 0 | 24 | 4 | 0 |
 | sp | 257 | 257 | 0 | 0 | 0 | 0 | 0 |
 | slt | 69 | 66 | 0 | 0 | 2 | 1 | 0 |
 | csw | 15 | 13 | 0 | 0 | 0 | 2 | 0 |
@@ -171,7 +171,7 @@ TOSEC does not hold these. They come from an earlier run over a smaller collecti
 | Herbert's Dummy Run (1985)(Mikro-Gen) | nxc | Runs | Exact | Runs. No reference emulator to compare the picture with |
 | Ikari Warriors (1988)(Elite Systems)(48K-128K) | nxc | Runs | Exact | Runs. No reference emulator to compare the picture with |
 | Incredible Shrinking Fireman, The (1986)(Mastertronic) | nxc | Runs | Exact | Runs. No reference emulator to compare the picture with |
-| Jet Pac (1983)(Ultimate Play The Game)(16K)[a2][a2] | nxc | Runs | Exact | Runs. No reference emulator to compare the picture with. OverSpec runs this on 48K; strict 16K hardware is not implemented |
+| Jet Pac (1983)(Ultimate Play The Game)(16K)[a2][a2] | nxc | Runs | Exact | Runs. No reference emulator to compare the picture with |
 | Knight Lore (1984)(Ultimate Play The Game) | nxc | Runs | Exact | Runs. No reference emulator to compare the picture with |
 | Knight Tyme (1986)(Mastertronic Added Dimension)(128K)[Magic Knight 3] | nxc | Runs | Exact | Runs. No reference emulator to compare the picture with |
 | Lode Runner (1984)(Software Projects)(128K) | nxc | Runs | Exact | Runs. No reference emulator to compare the picture with |

@@ -60,7 +60,7 @@ Page 18 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Super Chopper (1984)(Software Super Savers) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Super Chopper (1984)(Software Super Savers) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Super Chopper (1984)(Software Super Savers) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| Super Chopper (1984)(Software Super Savers)[a] | tzx | 48K | Check | Exact | Picture agrees 89% with the reference emulator |
+| Super Chopper (1984)(Software Super Savers)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Super Chopper (1984)(Software Super Savers)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Super Cobra (1983)(Robert Spahl)(de) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Super Com (1986)(Atlantis Software) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
@@ -177,8 +177,8 @@ Page 18 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Super Scramble Simulator (1989)(Gremlin Graphics Software)[48-128K] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
 | Super Scramble Simulator (1989)(Kixx)[48-128K][re-release] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
 | Super Seymour Saves the Planet (1991)(Codemasters) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| Super Seymour Saves the Planet (1991)(Codemasters)[48-128K] | tap | 128K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
-| Super Seymour Saves the Planet (1991)(Codemasters)[48-128K] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
+| Super Seymour Saves the Planet (1991)(Codemasters)[48-128K] | tap | 128K | Check | Exact | The reference emulator gets further in the same time |
+| Super Seymour Saves the Planet (1991)(Codemasters)[48-128K] | tzx | 128K | Check | Exact | The reference emulator gets further in the same time |
 | Super Shuffle (1986)(Sparklers) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Super Snails (1984)(Games Machine)[16K] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Super Soccer (1986)(Imagine Software) | tap | 48K | Good | Exact | Picture matches the reference emulator |
@@ -192,14 +192,14 @@ Page 18 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Super Soccer (1987)(Erbe Software)[re-release] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Super Space Invaders (1991)(Domark) | dsk | +3 | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
 | Super Space Invaders (1991)(Domark)[128K] | tap | 128K | Good | Exact | Picture matches the reference emulator |
-| Super Space Invaders (1991)(Domark)[128K] | tzx | 128K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
+| Super Space Invaders (1991)(Domark)[128K] | tzx | 128K | Good | Exact | Matches the reference emulator over a three minute run |
 | Super Space Invaders (1991)(Domark)[128K] | z80 | 128K | Good | Exact | Picture matches the reference emulator |
 | Super Space Invaders (1991)(Domark)[a2] | dsk | +3 | Good | Exact | Picture matches the reference emulator |
 | Super Space Invaders (1991)(Domark)[a3] | dsk | +3 | Good | Exact | Picture matches the reference emulator |
 | Super Space Invaders (1991)(Domark)[a] | dsk | +3 | Good | Exact | Picture matches the reference emulator |
 | Super Space Invaders (1991)(Domark)[a][128K] | tzx | 128K | Good | Exact | Matches the reference emulator over a three minute run |
 | Super Space Invaders (1991)(Domark)[cr][t][128K] | tap | 128K | Good | Exact | Picture matches the reference emulator |
-| Super Space Invaders (1991)(Dro Soft)[128K][re-release] | tzx | 128K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
+| Super Space Invaders (1991)(Dro Soft)[128K][re-release] | tzx | 128K | Good | Exact | Matches the reference emulator over a three minute run |
 | Super Space Invaders (1991)(The Hit Squad)[128K][re-release] | tzx | 128K | Good | Exact | Matches the reference emulator over a three minute run |
 | Super Spekulant (1985)(MGB)(pl) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Super Sports - The Olympic Challenge (1988)(Gremlin Graphics Software) | tap | 48K | Good | Exact | Picture matches the reference emulator |
@@ -418,7 +418,7 @@ Page 18 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Swords & Sorcery (1985)(PSS)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Swords & Sorcery (1985)(Summit Software)[re-release] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Swords of Bane (1986)(CCS) | tap | 48K | Good | Exact | Picture matches the reference emulator |
-| Swords of Bane (1986)(CCS) | tzx | 48K | Ahead | Exact | Gets further than the reference emulator in the same time |
+| Swords of Bane (1986)(CCS) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Swords of Bane (1986)(CCS) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Swords of Bane (1986)(CCS)[128K] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
 | Swords of Bane (1986)(CCS)[128K] | z80 | 128K | Good | Exact | Picture matches the reference emulator |
@@ -562,8 +562,8 @@ Page 18 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Tapper (1985)(U.S. Gold)[cr Vatroslav] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Tapper (1985)(U.S. Gold)[h Universe Software Corporation][t] | scl | Pentagon 128K | Good | Exact | Matches the reference emulator over a three minute run |
 | Tapper (1985)(U.S. Gold)[t] | sp | 48K | Good | Exact | Picture matches the reference emulator |
-| Tarantula (1987)(Sparklers) | tap | 48K | Ahead | Exact | Runs on while the reference emulator stays on one picture |
-| Tarantula (1987)(Sparklers) | tzx | 48K | Ahead | Exact | Runs on while the reference emulator stays on one picture |
+| Tarantula (1987)(Sparklers) | tap | 48K | Good | Exact | Picture matches the reference emulator |
+| Tarantula (1987)(Sparklers) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Tarantula (1987)(Sparklers) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Tarantula (1987)(Sparklers)[a2] | tzx | 48K | Check | Exact | Picture agrees 84% with the reference emulator |
 | Tarantula (1987)(Sparklers)[a3] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
@@ -840,7 +840,7 @@ Page 18 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Tetris (1987)(Mirrorsoft) | dsk | +3 | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
 | Tetris (1987)(Mirrorsoft)[a] | dsk | +3 | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
 | Tetris (1988)(Mastertronic Plus)[128K][re-release] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
-| Tetris (1988)(Mastertronic Plus)[re-release] | tzx | 48K | Good | Exact | Matches the reference emulator over a three minute run |
+| Tetris (1988)(Mastertronic Plus)[re-release] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Tetris (1988)(Mirrorsoft) | dsk | +3 | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
 | Tetris (1988)(Mirrorsoft) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Tetris (1988)(Mirrorsoft) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
@@ -868,7 +868,7 @@ Page 18 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Tetris (1991)(Tera Software)(ru) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Tetris (1995)(Navigator)[128K] | z80 | 128K | Good | Exact | Picture matches the reference emulator |
 | Tetris (1995)(R&S Compani)(ru)[128K] | z80 | 128K | Good | Exact | Picture matches the reference emulator |
-| Tetris (1995)(R&S Compani)[h Freeman] | trd | Pentagon 128K | Check | Exact | Picture agrees 85% with the reference emulator |
+| Tetris (1995)(R&S Compani)[h Freeman] | trd | Pentagon 128K | Ahead | Exact | Gets further than the reference emulator in the same time |
 | Tetris - The Text Adventure (1996)(CSSCGC) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Tetris 2 (1990)(Fuxoft)[128K] | tap | 128K | Good | Exact | Picture matches the reference emulator |
 | Tetris 2 (1990)(Fuxoft)[128K] | z80 | 128K | Good | Exact | Picture matches the reference emulator |
@@ -897,7 +897,7 @@ Page 18 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | That's the Spirit (1985)(The Edge Software) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | That's the Spirit (1985)(The Edge Software) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | That's the Spirit (1985)(The Edge Software) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| That's the Spirit (1985)(The Edge Software)[a] | tap | 48K | Ahead | Exact | Gets further than the reference emulator in the same time |
+| That's the Spirit (1985)(The Edge Software)[a] | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | That's the Spirit (1985)(The Edge Software)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Theatre Europe (1986)(PSS) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Theatre Europe (1986)(PSS) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
@@ -1311,7 +1311,7 @@ Page 18 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Time-Gate - Manual (1983)(Quicksilva)[a3] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Time-Gate - Manual (1983)(Quicksilva)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Time-Line (1983)(Gilsoft International)[16K] | tap | 48K | Good | Exact | Picture matches the reference emulator |
-| Time-Line (1983)(Gilsoft International)[16K] | tzx | 48K | Ahead | Exact | Runs on while the reference emulator stays on one picture |
+| Time-Line (1983)(Gilsoft International)[16K] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Time-Line (1983)(Gilsoft International)[16K] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Time-Line (1983)(Gilsoft International)[a][16K] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Timebomb (1984)(CDS Microsystems)[16K] | tap | 48K | Good | Exact | Picture matches the reference emulator |
@@ -1357,7 +1357,7 @@ Page 18 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Tiro al Blanco (1983)(Investronica)(es)[16K][aka Quackers] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Titan (1989)(Proein Soft Line)[re-release] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Titan (1989)(Titus) | tap | 48K | Good | Exact | Picture matches the reference emulator |
-| Titan (1989)(Titus) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
+| Titan (1989)(Titus) | tzx | 48K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
 | Titan (1989)(Titus) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Titan (1989)(Titus)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Titanic (1984)(R&R Software) | tap | 48K | Good | Exact | Picture matches the reference emulator |

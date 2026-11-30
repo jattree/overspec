@@ -20,7 +20,7 @@ Page 4 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Bounty Hunter, The (1989)(River Software) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Bounty Hunter, The (1989)(Zenobi Software)[re-release] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Bow, The (1987)(The Power House) | tap | 48K | Good | Exact | Picture matches the reference emulator |
-| Bow, The (1987)(The Power House) | tzx | 48K | Ahead | Exact | Runs on while the reference emulator stays on one picture |
+| Bow, The (1987)(The Power House) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Bow, The (1987)(The Power House) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Bow, The (1987)(The Power House)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Bowling 2000 (1985)(Proxima Software)(cs) | tap | 48K | Good | Exact | Picture matches the reference emulator |
@@ -137,8 +137,8 @@ Page 4 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Brian Bloodaxe (1985)(The Edge Software)[a] | tzx | 48K | Differs | Exact | Picture agrees only 6% with the reference emulator |
 | Brian Bloodaxe (1985)(The Edge Software)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Brian Clough's Football Fortunes (1987)(CDS Microsystems) | dsk | +3 | Good | Exact | Picture matches the reference emulator |
-| Brian Clough's Football Fortunes (1987)(CDS Microsystems) | tap | 48K | Ahead | Exact | Runs on while the reference emulator stays on one picture |
-| Brian Clough's Football Fortunes (1987)(CDS Microsystems) | tzx | 48K | Ahead | Exact | Runs on while the reference emulator stays on one picture |
+| Brian Clough's Football Fortunes (1987)(CDS Microsystems) | tap | 48K | Good | Exact | Picture matches the reference emulator |
+| Brian Clough's Football Fortunes (1987)(CDS Microsystems) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Brian Clough's Football Fortunes (1987)(CDS Microsystems) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Brian Clough's Football Fortunes (1987)(CDS Microsystems)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Brian Jacks Superstar Challenge (1985)(Martech Games) | tap | 48K | Good | Exact | Picture matches the reference emulator |
@@ -189,7 +189,7 @@ Page 4 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Bridge Player 2 (1984)(CP Software) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Bridge Player 2 (1984)(CP Software) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Bridge Player 2 (1984)(CP Software)(pl) | tap | 48K | Good | Exact | Picture matches the reference emulator |
-| Bridge Player 2 (1984)(CP Software)[b] | tap | 48K | Ahead | Exact | Gets further than the reference emulator in the same time |
+| Bridge Player 2 (1984)(CP Software)[b] | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Bridge Player 2 - Review (1984)(CP Software) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Bridge Player 3 (1983)(CP Software) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Bridge Player 3 (1983)(CP Software)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
@@ -701,7 +701,7 @@ Page 4 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Cargo (1983)(Cascade Games)[16K] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Cargo (1984)(Macmillan Software - Sinclair Research) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Cargo (1984)(Macmillan Software - Sinclair Research) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| Cargo (1984)(Macmillan Software - Sinclair Research)[a] | tzx | 48K | Ahead | Exact | Runs on while the reference emulator stays on one picture |
+| Cargo (1984)(Macmillan Software - Sinclair Research)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Cargo Dock (1983)(Cascade Games)[16K] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Carlisle Powerbox (1990)(Ashley Greenup) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Carlos Sainz (1990)(Musical 1)(ES)[re-release] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
@@ -744,7 +744,7 @@ Page 4 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Casanova (1989)(Iber Soft)(es) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Casanova (1989)(Iber Soft)(es) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Casanova (1989)(Iber Soft)(es)[a] | tap | 48K | Ahead | Exact | Runs on while the reference emulator stays on one picture |
-| Casanova (1989)(Iber Soft)(es)[a] | tzx | 48K | Ahead | Exact | Runs on while the reference emulator stays on one picture |
+| Casanova (1989)(Iber Soft)(es)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Cascade (1994)(Paul Howard) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Cascade (1994)(Paul Howard) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Cascade (1994)(Paul Howard) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
@@ -929,7 +929,7 @@ Page 4 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Caverns of Kontonia (1986)(Atlantis Software) | tzx | 48K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
 | Caverns of Kontonia (1986)(Atlantis Software) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Caverns of Kontonia (1986)(Atlantis Software)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| Caverns of Kontonia (1986)(Atlantis Software)[b] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
+| Caverns of Kontonia (1986)(Atlantis Software)[b] | z80 | 48K | Fails |  | The file is cut short and cannot be read |
 | Caverns Of Kontonia (1987)(Z Cobra) | tzx | 48K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
 | Caves of Doom, The (1985)(Mastertronic) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Caves of Doom, The (1985)(Mastertronic) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
@@ -1055,7 +1055,7 @@ Page 4 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Championship Jet Ski Simulator - Hard (1989)(Codemasters)[a][48-128K] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
 | Championship Run (1991)(Impulze) | dsk | +3 | Good | Exact | Picture matches the reference emulator |
 | Championship Run (1991)(Impulze) | tap | 48K | Good | Exact | Matches the reference emulator over a three minute run |
-| Championship Run (1991)(Impulze) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
+| Championship Run (1991)(Impulze) | tzx | 48K | Good | Exact | Matches the reference emulator over a three minute run |
 | Championship Run (1991)(Impulze) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Championship Run (1991)(Impulze)[128K] | z80 | 128K | Good | Exact | Picture matches the reference emulator |
 | Championship Run (1991)(Impulze)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
@@ -1219,12 +1219,12 @@ Page 4 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Chimera (1985)(Firebird Software)[t] | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Chimera (1985)(Firebird Software)[t] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Chinese Juggler, The (1984)(Ocean) | tap | 48K | Good | Exact | Picture matches the reference emulator |
-| Chinese Juggler, The (1984)(Ocean) | tzx | 48K | Good | Exact | Matches the reference emulator over a three minute run |
+| Chinese Juggler, The (1984)(Ocean) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Chinese Juggler, The (1984)(Ocean) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Chinese Juggler, The (1984)(Ocean)[a2] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Chinese Juggler, The (1984)(Ocean)[a2] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| Chinese Juggler, The (1984)(Ocean)[a] | tap | 48K | Good | Exact | Matches the reference emulator over a three minute run |
-| Chinese Juggler, The (1984)(Ocean)[a] | tzx | 48K | Good | Exact | Matches the reference emulator over a three minute run |
+| Chinese Juggler, The (1984)(Ocean)[a] | tap | 48K | Good | Exact | Picture matches the reference emulator |
+| Chinese Juggler, The (1984)(Ocean)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Chinese Juggler, The (1984)(Ocean)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Chinese Patience (1985)(Atlantis Software) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Chinese Patience (1985)(Atlantis Software) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
@@ -1430,7 +1430,7 @@ Page 4 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | CJ's Elephant Antics (1991)(Codemasters) | tzx | 48K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
 | CJ's Elephant Antics (1991)(Codemasters) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | CJ's Elephant Antics (1991)(Codemasters)[a2] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
-| CJ's Elephant Antics (1991)(Codemasters)[a] | tzx | 48K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
+| CJ's Elephant Antics (1991)(Codemasters)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | CJ's Elephant Antics (1991)(Codemasters)[t] | tap | 48K | Ahead | Exact | Runs on while the reference emulator stays on one picture |
 | CJ's Elephant Antics (1991)(Codemasters)[t] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | CJ's II - In the USA (1991)(Codemasters) | tap | 48K | Good | Exact | Matches the reference emulator over a three minute run |
@@ -1462,7 +1462,7 @@ Page 4 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Classic Trainer II (1990)(GTI Software)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Classroom Chaos (1986)(Central Solutions) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Classroom Chaos (1986)(Central Solutions) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
-| Classroom Chaos (1986)(Central Solutions)[a] | tzx | 48K | Differs | Exact | Picture agrees only 12% with the reference emulator |
+| Classroom Chaos (1986)(Central Solutions)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Claws of Despair, The (1986)(Players Software) | tap | 48K | Ahead | Exact | Runs on while the reference emulator stays on one picture |
 | Claws of Despair, The (1986)(Players Software) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Claws of Despair, The (1986)(Players Software) | z80 | 48K | Good | Exact | Picture matches the reference emulator |

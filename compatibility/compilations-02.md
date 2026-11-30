@@ -99,7 +99,7 @@ Page 2 of 2. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Tom Frost's Six Pack - Introduction + Open Door + White Door - Crisis at Christmas (1988)(Tartan Software) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Tomb of Dracula, The + It's Only Rock 'n' Roll (1983)(K-Tel Productions) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Top by Topo - Emilio Butragueno Futbol + Blackbeard (1989)(Topo Soft)(es) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
-| Top by Topo - Mad Mix Game + Score 3020 + Tuareg + Wells & Fargo (1989)(Topo Soft)(es) | dsk | +3 | Good | Exact | Picture matches the reference emulator |
+| Top by Topo - Mad Mix Game + Score 3020 + Tuareg + Wells & Fargo (1989)(Topo Soft)(es) | dsk | +3 | Ahead | Exact | Runs on while the reference emulator stays on one picture |
 | Top by Topo - Mad Mix Game + Tuareg (1989)(Topo Soft)(es) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Top by Topo - Metropolis + Rock 'n Roller + Blackbeard + Emilio Butragueno Futbol (1989)(Topo Soft)(es) | dsk | +3 | Good | Exact | Picture matches the reference emulator |
 | Top by Topo - Rock 'n Roller + Metropolis (1989)(Topo Soft)(es) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
@@ -125,7 +125,7 @@ Page 2 of 2. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Trio - Great Gurianos + 3DC (1987)(Hit-Pak) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Trio - Great Gurianos + 3DC (1987)(Zafiro Software Division)[re-release] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Trio - St. Crippens (1985)(Sparklers) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
-| Triple Decker 1 - Stagecoach + Dotty + Super Shuffle (1987)(Alternative Software) | tzx | 48K | Good | Exact | Matches the reference emulator over a three minute run |
+| Triple Decker 1 - Stagecoach + Dotty + Super Shuffle (1987)(Alternative Software) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Triple Decker 2 - 180 + Kidnap + Time Wreck (1987)(Alternative Software) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Triple Decker 2 - 180 + Kidnap + Time Wreck (1987)(System 4)[re-release] | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Triple Decker 3 - Ghostly Grange + Brainstorm + Pentomania (1987)(Alternative Software) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
@@ -217,7 +217,7 @@ Page 2 of 2. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Utility Compilation 43 (19xx)(-) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Utility Compilation 44 (19xx)(-) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Utility Compilation 45 (19xx)(-) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
-| Utility Compilation 46 (19xx)(-) | trd | Pentagon 128K | Check | Exact | Picture agrees 74% with the reference emulator |
+| Utility Compilation 46 (19xx)(-) | trd | Pentagon 128K | Check | Exact | Picture agrees 73% with the reference emulator |
 | Utility Compilation 47 (19xx)(-) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Utility Compilation 48 (19xx)(-) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Utility Compilation 49 (19xx)(-) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
@@ -304,7 +304,7 @@ Page 2 of 2. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Your Sinclair Special Adventure Offer - The Crown of Ramhotep + The Prospector (19xx)(Tartan Software) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Zap-Pak - Cybernation + Riding the Rapids (1988)(Players Software) | dsk | +3 | Good | Exact | Picture matches the reference emulator |
 | Zap-Pak - Joe Blade + Xanthius (1988)(Players Software) | dsk | +3 | Good | Exact | Picture matches the reference emulator |
-| ZX-Club 01-06 (1998)(Elders Group)(ru) | trd | Pentagon 128K | Check | Exact | Picture agrees 86% with the reference emulator |
+| ZX-Club 01-06 (1998)(Elders Group)(ru) | trd | Pentagon 128K | Check | Exact | Picture agrees 85% with the reference emulator |
 | ZX-Hard 00-01 (1999)(VTS)(ru) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | ZX-Light 01-09 (1998)(AREAsoft)(ru)[John Coder Boot] | trd | Pentagon 128K | Good | Exact | Matches the reference emulator over a three minute run |
 | ZX-Light 01-09 (1998)(AREAsoft)(ru)[MaxBoot] | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |

@@ -105,14 +105,14 @@ Page 2 of 2. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Psychoz 12-12 (2002)(Triumph Game Labs) | scl | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Real Time 01 (1996)(Jurassic Software)(ru) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Real Time 01 (1996)(Jurassic Software)(ru)[a] | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
-| Real Time 02 (1996)(Jurassic Software)(ru) | trd | Pentagon 128K | Differs | Exact | Picture agrees only 3% with the reference emulator |
-| Real Time 02 (1996)(Jurassic Software)(ru)[a] | trd | Pentagon 128K | Differs | Exact | Picture agrees only 3% with the reference emulator |
+| Real Time 02 (1996)(Jurassic Software)(ru) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
+| Real Time 02 (1996)(Jurassic Software)(ru)[a] | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | RIP 01 (1997)(Fatality)(ru) | scl | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | RIP 02 (1997)(Fatality)(ru) | scl | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | RIP 03 (1997)(Fatality)(ru) | scl | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | RIP 04 (1997)(Fatality)(ru) | scl | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | RIP 05 (1997)(Fatality)(ru) | scl | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
-| RIP 06 (1998)(Fatality)(ru) | scl | Pentagon 128K | Good | Exact | Matches the reference emulator over a three minute run |
+| RIP 06 (1998)(Fatality)(ru) | scl | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | RIP 07 (1998)(Fatality)(ru) | scl | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | RIP 08 (1998)(Fatality)(ru) | scl | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | RIP 09 (1998)(Fatality)(ru) | scl | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
@@ -462,7 +462,7 @@ Page 2 of 2. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Special Program - Issue 90 (1992)(Sipe)(it) | tzx | 48K | Good | Exact | Matches the reference emulator over a three minute run |
 | Special Program - Issue 91 (1992)(Sipe)(it) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Special Program - Issue 92 (1992)(Sipe)(it) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
-| Spectraxx - Issue 01 (1987)(Spectraxx Tape Magazine) | tzx | 48K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
+| Spectraxx - Issue 01 (1987)(Spectraxx Tape Magazine) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Spectraxx - Issue 02 (1987)(Spectraxx Tape Magazine) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Spectraxx - Issue 05 (1988)(Spectraxx Tape Magazine) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Spectraxx - Issue 08 (1988)(Spectraxx Tape Magazine)(Side A) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
@@ -490,11 +490,11 @@ Page 2 of 2. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Spectrofon 03 (1994)(Step Creative Group)(ru)[h] | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Spectrofon 04 (1994)(Step Creative Group)(ru) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Spectrofon 04 (1994)(Step Creative Group)(ru)[a] | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
-| Spectrofon 04 (1994)(Step Creative Group)(ru)[b] | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
+| Spectrofon 04 (1994)(Step Creative Group)(ru)[b] | trd | Pentagon 128K | Good | Exact | Matches the reference emulator over a three minute run |
 | Spectrofon 04 (1994)(Step Creative Group)(ru)[h] | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Spectrofon 05 (1994)(Step Creative Group)(ru) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Spectrofon 05 (1994)(Step Creative Group)(ru)[a] | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
-| Spectrofon 05 (1994)(Step Creative Group)(ru)[b] | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
+| Spectrofon 05 (1994)(Step Creative Group)(ru)[b] | trd | Pentagon 128K | Good | Exact | Matches the reference emulator over a three minute run |
 | Spectrofon 05 (1994)(Step Creative Group)(ru)[h] | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Spectrofon 06 (1994)(Step Creative Group)(ru) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Spectrofon 06 (1994)(Step Creative Group)(ru)[a2] | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
@@ -559,7 +559,7 @@ Page 2 of 2. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Spectrofon 21 (1996)(Step Creative Group)(ru)[a] | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Spectrofon 21 (1996)(Step Creative Group)(ru)[h Risc Technologies] | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Spectrofon 22 (1996)(Step Creative Group)(ru) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
-| Spectrofon 23 (1996)(Step Creative Group)(ru) | trd | Pentagon 128K | Good | Exact | Matches the reference emulator over a three minute run |
+| Spectrofon 23 (1996)(Step Creative Group)(ru) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Spectrophoby 01 (1995)(-)(ru) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Spectrophoby 02 (1995)(-)(ru) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Spectrophoby 03 (1995)(-)(ru) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
@@ -643,7 +643,7 @@ Page 2 of 2. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Spectrum Computing - Issue 10 (1984)(ASP Software)(Side A) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Spectrum Computing - Issue 10 (1984)(ASP Software)(Side B) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Spectrum Computing - Issue 10 (1984)(ASP Software)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
-| Spectrum Computing - Issue 11 (1984)(ASP Software)(Side A) | tzx | 48K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
+| Spectrum Computing - Issue 11 (1984)(ASP Software)(Side A) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Spectrum Computing - Issue 11 (1984)(ASP Software)(Side B) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Spectrum Computing - Issue 12 (1985)(ASP Software) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Spectrum Computing - Issue 12 (1985)(ASP Software)(Side A) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
@@ -903,18 +903,18 @@ Page 2 of 2. What the words mean is on the [main page](../COMPATIBILITY.md).
 | ZX-Club 08 (1998)(Elders Group)(ru)[h] | trd | Pentagon 128K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
 | ZX-Club 09 (1998)(Elders Group)(ru)(Disk 1 of 2) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | ZX-Club 09 (1998)(Elders Group)(ru)(Disk 1 of 2)[a] | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
-| ZX-Club 09 (1998)(Elders Group)(ru)(Disk 2 of 2) | trd | Pentagon 128K | Check | Exact | Picture agrees 82% with the reference emulator |
-| ZX-Club 09 (1998)(Elders Group)(ru)(Disk 2 of 2)[a] | trd | Pentagon 128K | Check | Exact | Picture agrees 82% with the reference emulator |
+| ZX-Club 09 (1998)(Elders Group)(ru)(Disk 2 of 2) | trd | Pentagon 128K | Check | Exact | Picture agrees 87% with the reference emulator |
+| ZX-Club 09 (1998)(Elders Group)(ru)(Disk 2 of 2)[a] | trd | Pentagon 128K | Check | Exact | Picture agrees 87% with the reference emulator |
 | ZX-Element 01 - Energy 09 (1997)(ZX-Legion)(ru) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | ZX-Element 01 - Energy 09 (1997)(ZX-Legion)(ru)[a2] | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | ZX-Element 01 - Energy 09 (1997)(ZX-Legion)(ru)[a3] | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | ZX-Element 01 - Energy 09 (1997)(ZX-Legion)(ru)[a] | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | ZX-Element 02 (1997)(ZX-Legion)(ru)(Disk 1 of 2)[a][password MAJESTIC] | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
-| ZX-Element 02 (1997)(ZX-Legion)(ru)(Disk 1 of 2)[h] | trd | Pentagon 128K | Differs | Exact | Picture agrees only 30% with the reference emulator |
+| ZX-Element 02 (1997)(ZX-Legion)(ru)(Disk 1 of 2)[h] | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | ZX-Element 02 (1997)(ZX-Legion)(ru)(Disk 1 of 2)[password MAJESTIC] | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
-| ZX-Element 02 (1997)(ZX-Legion)(ru)(Disk 2 of 2) | trd | Pentagon 128K | Check | Exact | Picture agrees 79% with the reference emulator |
-| ZX-Element 02 (1997)(ZX-Legion)(ru)(Disk 2 of 2)[a2] | trd | Pentagon 128K | Check | Exact | Picture agrees 79% with the reference emulator |
-| ZX-Element 02 (1997)(ZX-Legion)(ru)(Disk 2 of 2)[a] | trd | Pentagon 128K | Good | Exact | Matches the reference emulator over a three minute run |
+| ZX-Element 02 (1997)(ZX-Legion)(ru)(Disk 2 of 2) | trd | Pentagon 128K | Good | Exact | Matches the reference emulator over a three minute run |
+| ZX-Element 02 (1997)(ZX-Legion)(ru)(Disk 2 of 2)[a2] | trd | Pentagon 128K | Good | Exact | Matches the reference emulator over a three minute run |
+| ZX-Element 02 (1997)(ZX-Legion)(ru)(Disk 2 of 2)[a] | trd | Pentagon 128K | Check | Exact | Picture agrees 79% with the reference emulator |
 | ZX-Format 01 (1995)(XL-Design)(ru)[h Digital Reality] | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | ZX-Format 01 (1995)(XL-Design)(ru)[h Hacker Cris - John Stunner] | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | ZX-Format 01 (1995)(XL-Design)(ru)[h2 Digital Reality] | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
@@ -953,7 +953,7 @@ Page 2 of 2. What the words mean is on the [main page](../COMPATIBILITY.md).
 | ZX-Guide 02 (1999)(Alone Coder)(ru)[a] | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | ZX-Guide 03 (2000)(Alone Coder)(ru) | trd | Pentagon 128K | Differs | Exact | Picture agrees only 24% with the reference emulator |
 | ZX-Guide 03 (2000)(Alone Coder)(ru)[a] | trd | Pentagon 128K | Differs | Exact | Picture agrees only 24% with the reference emulator |
-| ZX-Guide 04 (2000)(Alone Coder)(ru) | trd | Pentagon 128K | Good | Exact | Matches the reference emulator over a three minute run |
+| ZX-Guide 04 (2000)(Alone Coder)(ru) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | ZX-Guide 04.5 (2002)(Alone Coder)(ru)(Disk 1 of 2) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | ZX-Guide 04.5 (2002)(Alone Coder)(ru)(Disk 2 of 2) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | ZX-Konig 03 (1995)(-)(ru) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
@@ -972,12 +972,12 @@ Page 2 of 2. What the words mean is on the [main page](../COMPATIBILITY.md).
 | ZX-Magazine 01 (1995)(LOSW - Centronix)(ru) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | ZX-Magazine 02 (1995)(LOSW - Centronix)(ru) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | ZX-News 01 (1996)(Omega Hackers Group)(ru) | scl | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
-| ZX-News 02 (1996)(Crystal Dream)(ru) | trd | Pentagon 128K | Check | Exact | Picture agrees 71% with the reference emulator |
+| ZX-News 02 (1996)(Crystal Dream)(ru) | trd | Pentagon 128K | Check | Exact | Picture agrees 76% with the reference emulator |
 | ZX-News 02 (1996)(Crystal Dream)(ru)[h] | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | ZX-News 02 (1996)(Omega Hackers Group)(ru) | scl | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | ZX-News 03 (1996)(Omega Hackers Group)(ru) | scl | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
-| ZX-News 03 (1997)(Crystal Dream)(ru) | trd | Pentagon 128K | Check | Exact | Picture agrees 51% with the reference emulator |
-| ZX-News 03 (1997)(Crystal Dream)(ru)[a] | trd | Pentagon 128K | Check | Exact | Picture agrees 51% with the reference emulator |
+| ZX-News 03 (1997)(Crystal Dream)(ru) | trd | Pentagon 128K | Check | Exact | Picture agrees 52% with the reference emulator |
+| ZX-News 03 (1997)(Crystal Dream)(ru)[a] | trd | Pentagon 128K | Check | Exact | Picture agrees 52% with the reference emulator |
 | ZX-News 04 (1996)(Omega Hackers Group)(ru) | scl | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | ZX-News 05 (1996)(Omega Hackers Group)(ru) | scl | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | ZX-News 06 (1996)(Omega Hackers Group)(ru) | scl | Pentagon 128K | Good | Exact | Picture matches the reference emulator |

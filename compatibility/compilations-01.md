@@ -87,7 +87,7 @@ Page 1 of 2. What the words mean is on the [main page](../COMPATIBILITY.md).
 | 20 Chart Busters (1988)(Beau-Jolly)(Tape 1 of 2 Side A) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | 20 Chart Busters (1988)(Beau-Jolly)(Tape 1 of 2 Side A)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | 20 Chart Busters (1988)(Beau-Jolly)(Tape 1 of 2 Side B) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
-| 20 Chart Busters (1988)(Beau-Jolly)(Tape 2 of 2 Side A) | tzx | 48K | Good | Exact | Matches the reference emulator over a three minute run |
+| 20 Chart Busters (1988)(Beau-Jolly)(Tape 2 of 2 Side A) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | 20 Chart Busters (1988)(Beau-Jolly)(Tape 2 of 2 Side B) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | 20 Game Pack (19xx)(Comet)(Tape 1 of 2 Side A) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | 20 Game Pack (19xx)(Comet)(Tape 1 of 2 Side B) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
@@ -162,7 +162,7 @@ Page 1 of 2. What the words mean is on the [main page](../COMPATIBILITY.md).
 | 40 Principales, Los - Vol. 08 - Saboteur + West Bank (19xx)(Erbe Software)[a] | dsk | +3 | Good | Exact | Picture matches the reference emulator |
 | 40 Principales, Los - Vol. 10 - Pole Position + Abu Simbel Profanation (19xx)(Erbe Software) | dsk | +3 | Good | Exact | Picture matches the reference emulator |
 | 40 Principales, Los - Vol. 10 - Super Soccer + Ramon Rodriguez (19xx)(Erbe Software) | dsk | +3 | Good | Exact | Picture matches the reference emulator |
-| 4k Intros Collection (1999)(Kazan) | trd | Pentagon 128K | Good | Exact | Matches the reference emulator over a three minute run |
+| 4k Intros Collection (1999)(Kazan) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | 5 Computer Hits (1987)(Beau-Jolly) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | 55 (1985)(PSS) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | 6 Computer Hits (1987)(Beau-Jolly) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
@@ -209,7 +209,7 @@ Page 1 of 2. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Adventure Probe Offer Tape - Talisman of Lost Souls + Corya the Warrior Sage (19xx)(The Guild) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Adventure Tape 1 (1989)(Sword) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Alchemist News 11-14 (1994)(Alchemist Research)[h Fikus] | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
-| Alchemist News 19-20 (1996)(Alchemist Research)[h] | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
+| Alchemist News 19-20 (1996)(Alchemist Research)[h] | trd | Pentagon 128K | Good | Exact | Matches the reference emulator over a three minute run |
 | Alien Planet + Lords of Magic (19xx)(The Guild)(Side A) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Alien Planet + Lords of Magic (19xx)(The Guild)(Side B) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Alien Swarm + Arena! (1983)(K-Tel Productions)(Side A)[16K] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
@@ -322,11 +322,11 @@ Page 1 of 2. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Boulder Dash + Boulder Dash II - Rockford's Riot (1985)(Monolith)(Side A) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Boulder Dash + Boulder Dash II - Rockford's Riot (1985)(Monolith)(Side B) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Buzz 01-14 (1998)(Eternity Industry)(ru) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
-| Buzz 11-15 (1998)(Eternity Industry)(ru) | trd | Pentagon 128K | Good | Exact | Matches the reference emulator over a three minute run |
+| Buzz 11-15 (1998)(Eternity Industry)(ru) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Buzz 15-16 (1998)(Eternity Industry)(ru) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Buzz 17-18 (1999)(Eternity Industry)(ru) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
-| CAFe '99 - 4k Intros Collection (1999)(Excess Team) | trd | Pentagon 128K | Good | Exact | Matches the reference emulator over a three minute run |
-| CAFe '99 - 4k Intros Collection (1999)(Excess Team)[a] | trd | Pentagon 128K | Good | Exact | Matches the reference emulator over a three minute run |
+| CAFe '99 - 4k Intros Collection (1999)(Excess Team) | trd | Pentagon 128K | Check | Exact | Picture agrees 89% with the reference emulator |
+| CAFe '99 - 4k Intros Collection (1999)(Excess Team)[a] | trd | Pentagon 128K | Check | Exact | Picture agrees 89% with the reference emulator |
 | Cambridge Colour Collection, The (1982)(Richard Francis Altwasser)[16K] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Campo de Minas + Speakeasy (1983)(Investronica)(es)(Side A) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Campo de Minas + Speakeasy (1983)(Investronica)(es)(Side B) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
@@ -457,7 +457,7 @@ Page 1 of 2. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Compendium - Shove a Sledge (1987)(Gremlin Graphics Software) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Compendium - Shove a Sledge (1987)(Gremlin Graphics Software)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Compendium - Shove a Sledge + Tiddly Drinks (1987)(Gremlin Graphics Software) | tzx | 48K | Good | Exact | Matches the reference emulator over a three minute run |
-| Compendium - Snakes and Hazards (1987)(Gremlin Graphics Software) | tap | 48K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
+| Compendium - Snakes and Hazards (1987)(Gremlin Graphics Software) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Compendium - Snakes and Hazards (1987)(Gremlin Graphics Software) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Compendium - Snakes and Hazards (1987)(Gremlin Graphics Software)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Compendium - Snakes and Hazards + X-Mas Ludo (1987)(Gremlin Graphics Software) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
@@ -540,7 +540,7 @@ Page 1 of 2. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Double Play Adventure 02 - The Traveller v3 (1986)(Double Play Adventures) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Double Play Adventure 03 - Crystal Quest (1986)(Double Play Adventures) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Double Play Adventure 03 - Crystal Quest (1986)(Double Play Adventures)[a2] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
-| Double Play Adventure 03 - Crystal Quest (1986)(Double Play Adventures)[a] | tzx | 48K | Check | Exact | Picture agrees 81% with the reference emulator |
+| Double Play Adventure 03 - Crystal Quest (1986)(Double Play Adventures)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Double Play Adventure 03 - Time Quest (1986)(Double Play Adventures) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Double Play Adventure 03 - Time Quest (1986)(Double Play Adventures)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Double Play Adventure 04 - The Golden Rose (1986)(Double Play Adventures) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
@@ -642,7 +642,7 @@ Page 1 of 2. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Flight Ace - Air Traffic Control + ATF - Advanced Tactical Fighter (1989)(Gremlin Graphics Software)[48-128K] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
 | Flights of Fantasy Vol 1 - Royal Adventures of a Common Frog + The Dragon of Notacare + Talisman (19xx)(The Guild) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Flights of Fantasy Vol 2 - Revenge of Chaos + Morgan's Seal (19xx)(The Guild) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
-| Flights of Fantasy Vol 2 - The Detective + Peneless (19xx)(The Guild) | tzx | 48K | Ahead | Exact | Runs on while the reference emulator stays on one picture |
+| Flights of Fantasy Vol 2 - The Detective + Peneless (19xx)(The Guild) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Football Manager 2 + FM2 Expansion Kit (1989)(Addictive Games)(Side A) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Football Manager 2 + FM2 Expansion Kit (1989)(Addictive Games)(Side B) | tzx | 48K | Check | Exact | The reference emulator gets further in the same time |
 | Found Yet Another Big Disk - Brian - The Novice Barbarian + Civil Service + Man About the House (1991)(Zenobi Software) | dsk | +3 | Good | Exact | Picture matches the reference emulator |
@@ -776,7 +776,7 @@ Page 1 of 2. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Games Compilation - Gunship (1995)(Softstar)[a] | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Games Compilation - Harhan (19xx)(-) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Games Compilation - Head over Heels (1994)(Zyx) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
-| Games Compilation - Head the Ball (19xx)(-) | trd | Pentagon 128K | Check | Exact | Picture agrees 84% with the reference emulator |
+| Games Compilation - Head the Ball (19xx)(-) | trd | Pentagon 128K | Check | Exact | Picture agrees 88% with the reference emulator |
 | Games Compilation - Hero Quest (19xx)(-) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Games Compilation - Hero Quest (19xx)(Recly Company) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Games Compilation - Heroes of the Lance (19xx)(-) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
@@ -869,7 +869,7 @@ Page 1 of 2. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Games Compilation - The Curse of Sherwood (1992)(PSW Soft) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Games Compilation - The Curse of Sherwood (1995)(Softstar) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Games Compilation - The Deep (1994)(Code Busters) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
-| Games Compilation - The Hobbit Collection (1995)(SIV Blader) | trd | Pentagon 128K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
+| Games Compilation - The Hobbit Collection (1995)(SIV Blader) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Games Compilation - The Jetsons (19xx)(Cobra) | trd | Pentagon 128K | Check | Exact | Picture agrees 72% with the reference emulator |
 | Games Compilation - The Main Blow (19xx)(Inforcom) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Games Compilation - The New Zealand Story (1995)(Softstar) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
@@ -908,7 +908,7 @@ Page 1 of 2. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Games Tape 3 - 3-D Noughts and Crosses + Tower of Brahma + Wipe-Out (1983)(Precision Software Engineering)[16K] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Games Tape 3 - Astro-Wars (1983)(Precision Software Engineering)[16K] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Games Tape 3 - Tasks (1983)(Gilsoft International)[16K] | tzx | 48K | Good | Exact | Matches the reference emulator over a three minute run |
-| Games Tape 3 - Time-Line (1983)(Gilsoft International)[16K] | tzx | 48K | Ahead | Exact | Runs on while the reference emulator stays on one picture |
+| Games Tape 3 - Time-Line (1983)(Gilsoft International)[16K] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Gargoyle Classics - Marsport + Heavy on the Magick (1989)(Rebound) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Gargoyle Classics - Sweevo's World + Tir Na Nog + Dun Darach (1989)(Rebound) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Gary Lancaster Tools Collection (19xx)(Gary Lancaster) | dsk | +3 | Ahead | Exact | Runs on while the reference emulator stays on one picture |
@@ -916,7 +916,7 @@ Page 1 of 2. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Gary Lineker Collection - Gary Lineker's Super Skills (1992)(Kixx)[48-128K] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
 | Gary Lineker Collection - Gary Lineker's Super Star Soccer (1992)(Kixx) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Gary Lineker Collection - Italy 1990 (1992)(Kixx)[48-128K] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
-| Gasman Demos Collection (19xx)(The Gasman) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
+| Gasman Demos Collection (19xx)(The Gasman) | trd | Pentagon 128K | Check | Exact | Picture agrees 88% with the reference emulator |
 | Genus + Guppi (1988)(Andrew Mark Daly)(Side A)[48-128K] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
 | Genus + Guppi (1988)(Andrew Mark Daly)(Side B)[48-128K] | tzx | 128K | Check | Exact | Picture agrees 83% with the reference emulator |
 | Giant's Dinner + Other Games (1984)(Fowler Software) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
@@ -1161,7 +1161,7 @@ Page 1 of 2. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Multimixx 1 - Leaderboard + Leaderboard Tournament + World Class Leaderboard - Course A + Couse B (1991)(Kixx) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Multimixx 1 - World Class Leaderboard - Course C + Couse D (1991)(Kixx) | tzx | 48K | Ahead | Exact | Runs on while the reference emulator stays on one picture |
 | Multimixx 4 - Gauntlet (1992)(Kixx)[48-128K] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
-| Multimixx 4 - Gauntlet - The Deeper Dungeons + Gauntlet II (1992)(Kixx)[48-128K] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
+| Multimixx 4 - Gauntlet - The Deeper Dungeons + Gauntlet II (1992)(Kixx)[48-128K] | tzx | 128K | Ahead | Exact | Gets further than the reference emulator in the same time |
 | Multimixx 5 - Jack the Nipper II - In Coconut Capers (1992)(Kixx) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Multimixx 5 - Monty on the Run + Auf Wiedersehen Monty (1992)(Kixx) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Music Composer + Music Writer (1987)(R.D. Foord Software)[48-128K] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
@@ -1206,7 +1206,7 @@ Page 1 of 2. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Now Games - Pyjamarama + Tales of the Arabian Nights + Falcon Patrol II (1985)(Virgin Games)[a] | tzx | 48K | Check | Exact | The reference emulator gets further in the same time |
 | Now Games 2 - Airwolf + Chuckie Egg 2 (1985)(Virgin Games) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Now Games 2 - Tir Na Nog + Cauldron + World Cup Football (1985)(Virgin Games) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
-| Now Games 3 - 007 - A View to a Kill (1986)(Virgin Games) | tzx | 48K | Ahead | Exact | Gets further than the reference emulator in the same time |
+| Now Games 3 - 007 - A View to a Kill (1986)(Virgin Games) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Now Games 3 - Nick Faldo Plays the Open + Sorcery+ + Codename Mat II + Everyone's a Wally (1986)(Virgin Games) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Now Games 4 - Dan Dare - Pilot of the Future + Back to the Future (1987)(Virgin Games) | tzx | 48K | Ahead | Exact | Runs on while the reference emulator stays on one picture |
 | Now Games 4 - Hacker + Mission Omega + Jonah Barrington's Squash (1987)(Virgin Games) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
@@ -1214,7 +1214,7 @@ Page 1 of 2. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Now Games 5 - Rebel + Prohibition + Kat Trap (1988)(Virgin Games) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Nursery Rhyme Adventure Pack (1984)(Collins Educational) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Odd Job Eddie + Witchfiend (1986)(Strobe)(Side A)[128K] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
-| Odd Job Eddie + Witchfiend (1986)(Strobe)(Side B)[128K] | tzx | 128K | Good | Exact | Matches the reference emulator over a three minute run |
+| Odd Job Eddie + Witchfiend (1986)(Strobe)(Side B)[128K] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
 | Off the Hook - Pitfall II - Lost Caverns + Psytron + The Fall Guy + Ad Astra + Sam Stoat Safebreaker (1986)(Electric Dreams Software) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Off the Hook - Splat! + Mugsy + Kong 2 - Kong Strikes Back + Chequered Flag + Blue Max (1986)(Electric Dreams Software) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Oh Sh1t Another Big Disk - Project Nova + Arnold the Adventurer III (1993)(Zenobi Software) | dsk | +3 | Good | Exact | Picture matches the reference emulator |
@@ -1277,8 +1277,8 @@ Page 1 of 2. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Pilot 01-25 (1998)(Proxima Software)(cs) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Pilot 01-28 (1998)(Proxima Software)(cs) | trd | Pentagon 128K | Check | Exact | The reference emulator gets further in the same time |
 | Pilot 26-28 (1998)(Proxima Software)(cs) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
-| Pilot 29-34 (1999)(Proxima Software)(cs) | trd | Pentagon 128K | Check | Exact | The reference emulator gets further in the same time |
-| Pilot 29-35 (1999)(Proxima Software)(cs) | trd | Pentagon 128K | Check | Exact | The reference emulator gets further in the same time |
+| Pilot 29-34 (1999)(Proxima Software)(cs) | trd | Pentagon 128K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
+| Pilot 29-35 (1999)(Proxima Software)(cs) | trd | Pentagon 128K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
 | Pipeline + S.O.S. (1985)(Consolidated Software Marketing)(Side A) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Pipeline + S.O.S. (1985)(Consolidated Software Marketing)(Side B) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Pirate 3 +3 - Smash Out! + Call Me Psycho + Holiday in Sumaria (1987)(Pirate Software) | dsk | +3 | Good | Exact | Picture matches the reference emulator |
@@ -1292,10 +1292,10 @@ Page 1 of 2. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Plus 3 Adventures - Kobyashi Naru + Shard of Inovar (1988)(Mastertronic) | dsk | +3 | Good | Exact | Picture matches the reference emulator |
 | Plus 3 Adventures - Venom (1988)(Mastertronic) | dsk | +3 | Good | Exact | Picture matches the reference emulator |
 | Plus 3 Arcades - Bosconian '87 (1987)(Mastertronic) | dsk | +3 | Good | Exact | Picture matches the reference emulator |
-| Plus 3 Arcades - Motos + Angleball (1987)(Mastertronic) | dsk | +3 | Good | Exact | Matches the reference emulator over a three minute run |
+| Plus 3 Arcades - Motos + Angleball (1987)(Mastertronic) | dsk | +3 | Good | Exact | Picture matches the reference emulator |
 | Plus 3 Biker - Action Biker + Milk Race (1987)(Mastertronic) | dsk | +3 | Good | Exact | Picture matches the reference emulator |
 | Plus 3 Biker - Kikstart 2 (1987)(Mastertronic) | dsk | +3 | Good | Exact | Picture matches the reference emulator |
-| Plus 3 Hits - Amaurote + Hyperbowl (1987)(Mastertronic) | dsk | +3 | Ahead | Exact | Gets further than the reference emulator in the same time |
+| Plus 3 Hits - Amaurote + Hyperbowl (1987)(Mastertronic) | dsk | +3 | Good | Exact | Picture matches the reference emulator |
 | Plus 3 Hits - Feud (1987)(Mastertronic) | dsk | +3 | Good | Exact | Picture matches the reference emulator |
 | Plus 3 Pack - Bounder + Thing Bounces Back (1987)(Gremlin Graphics Software) | dsk | +3 | Good | Exact | Picture matches the reference emulator |
 | Plus 3 Pack - Krakout + Future Knight (1987)(Gremlin Graphics Software) | dsk | +3 | Good | Exact | Picture matches the reference emulator |
@@ -1341,14 +1341,14 @@ Page 1 of 2. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Probably the Last Big Disk - Perseus + The Final Demand (1995)(Zenobi Software) | dsk | +3 | Good | Exact | Picture matches the reference emulator |
 | Probably the Last Big Disk - The Apprentice + Theme Park U.S.A. (1995)(Zenobi Software) | dsk | +3 | Good | Exact | Picture matches the reference emulator |
 | Project X + Cybereal (demo) (1998)(Laser Dreams) | trd | Pentagon 128K | Check | Exact | The reference emulator gets further in the same time |
-| Prophecy, The + The Gladiator (19xx)(The Guild)(Side A) | tzx | 48K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
-| Prophecy, The + The Gladiator (19xx)(The Guild)(Side B) | tzx | 48K | Check | Exact | Picture agrees 82% with the reference emulator |
+| Prophecy, The + The Gladiator (19xx)(The Guild)(Side A) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
+| Prophecy, The + The Gladiator (19xx)(The Guild)(Side B) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Proteus + Android Pit Rescue (1984)(Abacus Programs)(Side A)[16K] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Proteus + Android Pit Rescue (1984)(Abacus Programs)(Side B)[16K] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Proton 01-24 (1998)(EVP-Soft)(ru) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Proton 25-45 (1998)(EVP-Soft)(ru) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Proton 46-48 (1998)(EVP-Soft)(ru) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
-| Quattro Power (1991)(Codemasters)[48-128K] | tzx | 128K | Good | Exact | Matches the reference emulator over a three minute run |
+| Quattro Power (1991)(Codemasters)[48-128K] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
 | Quattro Racers (1991)(Codemasters)[48-128K] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
 | Quill Thrill Vol. 1 (19xx)(The Guild) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Race - Pack 4 - 3D Grand Prix Championship + Turbo Skate Fighter (1992)(Zeppelin Games) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
@@ -1501,6 +1501,6 @@ Page 1 of 2. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Sports Pack, The - Championship Baseball (1987)(Gamestar) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Sports Pack, The - GBA Championship Basketball (1987)(Gamestar) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Sports Pack, The - GFL Championship Football (1987)(Gamestar) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
-| Spy vs Spy Trilogy - Spy vs Spy (1988)(Databyte) | tzx | 48K | Check | Exact | The reference emulator gets further in the same time |
+| Spy vs Spy Trilogy - Spy vs Spy (1988)(Databyte) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Spy vs Spy Trilogy - Spy vs Spy II - The Island Caper (1988)(Databyte) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Spy vs Spy Trilogy - Spy vs Spy III - Arctic Antics (1988)(Databyte) | tzx | 48K | Ahead | Exact | Gets further than the reference emulator in the same time |

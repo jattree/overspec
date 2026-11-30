@@ -227,7 +227,7 @@ Page 7 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Empire Fights Back, The (1985)(Mastertronic)[a3] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Empire Fights Back, The (1985)(Mastertronic)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Empire Fights Back, The (1985)(Mastertronic)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| Empire! (1986)(Firebird Software) | tzx | 48K | Ahead | Exact | Gets further than the reference emulator in the same time |
+| Empire! (1986)(Firebird Software) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Empire! (1986)(Firebird Software) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Empire! (1986)(Firebird Software)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Empire, The (demo) (1997)(Virtual Vision)(ru) | trd | Pentagon 128K | Check | Exact | Picture agrees 84% with the reference emulator |
@@ -655,7 +655,7 @@ Page 7 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Explorador, El (1984)(Microparadise Software)(es) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Explorer (1984)(Clockbyte)(de) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Explorer (1986)(Electric Dreams Software) | tap | 48K | Good | Exact | Picture matches the reference emulator |
-| Explorer (1986)(Electric Dreams Software) | tzx | 48K | Ahead | Exact | Runs on while the reference emulator stays on one picture |
+| Explorer (1986)(Electric Dreams Software) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Explorer (1986)(Electric Dreams Software) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Explorer (1986)(Electric Dreams Software)[a2] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Explorer (1986)(Electric Dreams Software)[a] | tzx | 48K | Ahead | Exact | Runs on while the reference emulator stays on one picture |
@@ -722,7 +722,7 @@ Page 7 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | F-15 Strike Eagle (1986)(Microprose Software) | tzx | 48K | Ahead | Exact | Gets further than the reference emulator in the same time |
 | F-15 Strike Eagle (1986)(Microprose Software) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | F-15 Strike Eagle (1986)(Microprose Software)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| F-15 Strike Eagle (1990)(Erbe Software)[re-release] | dsk | +3 | Good | Exact | Matches the reference emulator over a three minute run |
+| F-15 Strike Eagle (1990)(Erbe Software)[re-release] | dsk | +3 | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
 | F-16 Combat Pilot (1991)(Action Sixteen)[passworded][re-release] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | F-16 Combat Pilot (1991)(Digital Integration) | dsk | +3 | Good | Exact | Picture matches the reference emulator |
 | F-16 Combat Pilot (1991)(Digital Integration)[cr Matasoft][128K] | tap | 128K | Good | Exact | Picture matches the reference emulator |
@@ -743,7 +743,7 @@ Page 7 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | F.I.R.E. (1988)(Ultrasoft)[128K] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
 | F.I.R.E. (1988)(Ultrasoft)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | F1 Tornado (1991)(Zeppelin Games)[tape master disk] | dsk | +3 | Good | Exact | Picture matches the reference emulator |
-| F1 Tornado Simulator (1991)(Zeppelin Games) | tap | 48K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
+| F1 Tornado Simulator (1991)(Zeppelin Games) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | F1 Tornado Simulator (1991)(Zeppelin Games) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | F1 Tornado Simulator (1991)(Zeppelin Games) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | F1 Tornado Simulator (1991)(Zeppelin Games)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
@@ -770,7 +770,7 @@ Page 7 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Fairlight - A Prelude (1985)(ABC Soft)[re-release] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Fairlight - A Prelude (1985)(The Edge Software) | sp | 48K | Good | Exact | Picture matches the reference emulator |
 | Fairlight - A Prelude (1985)(The Edge Software) | tap | 48K | Ahead | Exact | Runs on while the reference emulator stays on one picture |
-| Fairlight - A Prelude (1985)(The Edge Software) | tzx | 48K | Ahead | Exact | Runs on while the reference emulator stays on one picture |
+| Fairlight - A Prelude (1985)(The Edge Software) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Fairlight - A Prelude (1985)(The Edge Software) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Fairlight - A Prelude (1985)(The Edge Software)[128K] | tap | 128K | Good | Exact | Picture matches the reference emulator |
 | Fairlight - A Prelude (1985)(The Edge Software)[128K] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
@@ -967,7 +967,7 @@ Page 7 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Feline Sleepy (19xx)(Adventure Probe Software) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Feline Sleepy (19xx)(Adventure Probe Software)[128K] | z80 | 128K | Good | Exact | Picture matches the reference emulator |
 | Fergus Furgleton (1987)(Infected Software) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
-| Fernandez Must Die (1988)(Image Works) | dsk | +3 | Good | Exact | Matches the reference emulator over a three minute run |
+| Fernandez Must Die (1988)(Image Works) | dsk | +3 | Good | Exact | Picture matches the reference emulator |
 | Fernandez Must Die (1988)(Image Works) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Fernandez Must Die (1988)(Image Works) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Fernandez Must Die (1988)(Image Works) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
@@ -1009,7 +1009,7 @@ Page 7 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Field, The (1983)(Cascade Games)[16K] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Fields of Logic (1999)(Smokers Hackers Group)[h AMD] | trd | Pentagon 128K | Good | Exact | Matches the reference emulator over a three minute run |
 | Fiendish Freddy's Big Top of Fun (1991)(Mindscape International)(Disk 1 of 2 Side A) | dsk | +3 | Good | Exact | Picture matches the reference emulator |
-| Fiendish Freddy's Big Top of Fun (1991)(Mindscape International)(Disk 1 of 2 Side B) | dsk | +3 | Ahead | Exact | Runs on while the reference emulator stays on one picture |
+| Fiendish Freddy's Big Top of Fun (1991)(Mindscape International)(Disk 1 of 2 Side B) | dsk | +3 | Differs | Exact | Picture agrees only 0% with the reference emulator |
 | Fiendish Freddy's Big Top of Fun (1991)(Mindscape International)(Disk 2 of 2 Side A) | dsk | +3 | Good | Exact | Picture matches the reference emulator |
 | Fiendish Freddy's Big Top of Fun (1991)(Mindscape International)(Disk 2 of 2 Side B) | dsk | +3 | Good | Exact | Picture matches the reference emulator |
 | Fiendish Freddy's Big Top of Fun (1991)(Mindscape International)[128K] | tap | 128K | Good | Exact | Picture matches the reference emulator |
@@ -1056,7 +1056,7 @@ Page 7 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Fighting Warrior (1985)(Melbourne House) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Fighting Warrior (1985)(Melbourne House) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Fighting Warrior (1985)(Melbourne House)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
-| Figus (1998)(Image Crew) | trd | Pentagon 128K | Differs | Exact | Picture agrees only 44% with the reference emulator |
+| Figus (1998)(Image Crew) | trd | Pentagon 128K | Check | Exact | Picture agrees 52% with the reference emulator |
 | Filemon (1986)(Leczek Krecielewski)(pl) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Filler (1996)(CSSCGC) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Filler (1996)(Goblin Graphics) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
@@ -1206,10 +1206,10 @@ Page 7 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Fist II - The Legend Continues (1986)(Melbourne House) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Fist II - The Legend Continues (1986)(Melbourne House) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Fist II - The Legend Continues (1986)(Melbourne House)[a2] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| Fist II - The Legend Continues (1986)(Melbourne House)[a] | tzx | 48K | Ahead | Exact | Runs on while the reference emulator stays on one picture |
+| Fist II - The Legend Continues (1986)(Melbourne House)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Fist II - The Legend Continues (1986)(Melbourne House)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Fist II - The Legend Continues - Combat Practice (1986)(Melbourne House) | tap | 48K | Good | Exact | Picture matches the reference emulator |
-| Fist II - The Legend Continues - Combat Practice (1986)(Melbourne House) | tzx | 48K | Ahead | Exact | Runs on while the reference emulator stays on one picture |
+| Fist II - The Legend Continues - Combat Practice (1986)(Melbourne House) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Fist II - The Legend Continues - Combat Practice (1986)(Melbourne House) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Fist II - The Legend Continues - Combat Practice (1986)(Melbourne House)[a2] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Fist II - The Legend Continues - Combat Practice (1986)(Melbourne House)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
@@ -1226,7 +1226,7 @@ Page 7 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Fiveteen's (1996)(Greedy Guys Group) | trd | Pentagon 128K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
 | Fiveteen's (1996)(Greedy Guys Group)[t] | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Fiveteen's v1.0 (1996)(A.Vashin) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
-| Fizzy (1997)(Denis Rykov)(ru)[h Speed] | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
+| Fizzy (1997)(Denis Rykov)(ru)[h Speed] | trd | Pentagon 128K | Good | Exact | Matches the reference emulator over a three minute run |
 | Flak (1984)(U.S. Gold) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Flak (1984)(U.S. Gold) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Flak (1984)(U.S. Gold) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
@@ -1475,7 +1475,7 @@ Page 7 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Forgotten City (1987)(H.A.W.K. Adventuring)(Side A) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Forgotten City (1987)(H.A.W.K. Adventuring)(Side B) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Forgotten Island (1989)(Fantasy) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
-| Forgotten Past, The (1987)(Trevor Whitsey) | tzx | 48K | Check | Exact | Picture agrees 88% with the reference emulator |
+| Forgotten Past, The (1987)(Trevor Whitsey) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Forgotten Village, The (1999)(CSSCGC) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Forgotten Village, The (1999)(CSSCGC) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Forgotten Worlds (1989)(U.S. Gold) | dsk | +3 | Good | Exact | Picture matches the reference emulator |

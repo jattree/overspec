@@ -300,9 +300,9 @@ Page 1 of 2. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Blokman (1984)(Your Computer)[16K] | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Blokman (1984)(Your Computer)[16K] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Blokman (1984)(Your Computer)[16K] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| Bloody-Eyes (1985)(Special Playgames)(it)[a][aka Bug-Eyes] | tap | 48K | Good | Exact | Picture matches the reference emulator |
-| Bloody-Eyes (1985)(Special Playgames)(it)[aka Bug-Eyes] | tap | 48K | Good | Exact | Picture matches the reference emulator |
-| Bloody-Eyes (1985)(Special Playgames)(it)[aka Bug-Eyes] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
+| Bloody-Eyes (1985)(Special Playgames)(it)[a][aka Bug-Eyes] | tap | 48K | Good | Exact | Matches the reference emulator over a three minute run |
+| Bloody-Eyes (1985)(Special Playgames)(it)[aka Bug-Eyes] | tap | 48K | Good | Exact | Matches the reference emulator over a three minute run |
+| Bloody-Eyes (1985)(Special Playgames)(it)[aka Bug-Eyes] | tzx | 48K | Good | Exact | Matches the reference emulator over a three minute run |
 | Bloody-Eyes (1985)(Special Playgames)(it)[aka Bug-Eyes] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Bloques (1986)(Load 'n' Run)(es)[16K][aka Block Paint] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | BMX Rider (1983)(Sinclair Programs)[16K] | tap | 48K | Good | Exact | Picture matches the reference emulator |
@@ -429,9 +429,9 @@ Page 1 of 2. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Cavernas de Hielo (1985)(MicroHobby)(es) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Caves of Mines (1986)(Special Playgames)(it)[a][aka Life of Harry, The] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Caves of Mines (1986)(Special Playgames)(it)[aka Life of Harry, The] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| Ceasefire (1991)(Sinclair User) | tap | 48K | Ahead | Exact | Runs on while the reference emulator stays on one picture |
+| Ceasefire (1991)(Sinclair User) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Ceasefire (1991)(Sinclair User) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| Ceasefire (1991)(Sinclair User)[a] | tap | 48K | Ahead | Exact | Runs on while the reference emulator stays on one picture |
+| Ceasefire (1991)(Sinclair User)[a] | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Ceasefire (1991)(Sinclair User)[a][password PETAL] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Ceasefire (1991)(Sinclair User)[password PETAL] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Ceasefire II - Night Run (1992)(Sinclair User) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
@@ -641,8 +641,8 @@ Page 1 of 2. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Crash - Issue 76 - Presents 12 - Pokemania (1990)(Crash)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Crash - Issue 77 - Presents 13 (1990)(Crash)(Side A) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Crash - Issue 77 - Presents 13 (1990)(Crash)(Side A)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
-| Crash - Issue 77 - Presents 13 (1990)(Crash)(Side B) | tzx | 48K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
-| Crash - Issue 77 - Presents 13 (1990)(Crash)(Side B)[a] | tzx | 48K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
+| Crash - Issue 77 - Presents 13 (1990)(Crash)(Side B) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
+| Crash - Issue 77 - Presents 13 (1990)(Crash)(Side B)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Crash - Issue 77 - Presents 13 - Pokemania (1990)(Crash) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Crash - Issue 78 - Presents 14 (1990)(Crash)(Side A) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Crash - Issue 78 - Presents 14 (1990)(Crash)(Side A)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
@@ -679,8 +679,8 @@ Page 1 of 2. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Crash - Issue 84 - Presents 20 (1991)(Crash)(Tape 1 of 2 Side A)[a] | tzx | 48K | Check | Exact | Picture agrees 82% with the reference emulator |
 | Crash - Issue 84 - Presents 20 (1991)(Crash)(Tape 1 of 2 Side B) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Crash - Issue 84 - Presents 20 (1991)(Crash)(Tape 1 of 2 Side B)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
-| Crash - Issue 84 - Presents 20 (1991)(Crash)(Tape 2 of 2 Side A) | tzx | 48K | Check | Exact | Picture agrees 71% with the reference emulator |
-| Crash - Issue 84 - Presents 20 (1991)(Crash)(Tape 2 of 2 Side A)[a] | tzx | 48K | Check | Exact | Picture agrees 71% with the reference emulator |
+| Crash - Issue 84 - Presents 20 (1991)(Crash)(Tape 2 of 2 Side A) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
+| Crash - Issue 84 - Presents 20 (1991)(Crash)(Tape 2 of 2 Side A)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Crash - Issue 84 - Presents 20 (1991)(Crash)(Tape 2 of 2 Side B) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Crash - Issue 84 - Presents 20 (1991)(Crash)(Tape 2 of 2 Side B)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Crash - Issue 84 - Presents 20 - Pokemania (1991)(Crash) | tap | 48K | Good | Exact | Picture matches the reference emulator |
@@ -740,8 +740,8 @@ Page 1 of 2. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Crash - Issue 92 - Powertape 05 - Pokemania (1991)(Crash) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Crash - Issue 93 - Powertape 06 (1991)(Crash)(Side A) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Crash - Issue 93 - Powertape 06 (1991)(Crash)(Side A)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
-| Crash - Issue 93 - Powertape 06 (1991)(Crash)(Side B) | tzx | 48K | Check | Exact | The reference emulator gets further in the same time |
-| Crash - Issue 93 - Powertape 06 (1991)(Crash)(Side B)[a] | tzx | 48K | Check | Exact | The reference emulator gets further in the same time |
+| Crash - Issue 93 - Powertape 06 (1991)(Crash)(Side B) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
+| Crash - Issue 93 - Powertape 06 (1991)(Crash)(Side B)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Crash - Issue 93 - Powertape 06 - Pokemania (1991)(Crash) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Crash - Issue 94 - Powertape 07 (1991)(Crash)(Side A) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Crash - Issue 94 - Powertape 07 (1991)(Crash)(Side A)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
@@ -877,10 +877,10 @@ Page 1 of 2. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Dizzy II - Treasure Island Dizzy - Crash Special Edition (1988)(Codemasters - Crash) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Dizzy II - Treasure Island Dizzy - Crash Special Edition (1988)(Codemasters - Crash) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Dizzy II - Treasure Island Dizzy - Crash Special Edition (1988)(Codemasters - Crash)[128K][mid game] | z80 | 128K | Differs | Exact | Picture agrees only 7% with the reference emulator |
-| Dizzy III and a Half (1991)(Codemasters - Crash) | tap | 48K | Check | Exact | Picture agrees 71% with the reference emulator |
+| Dizzy III and a Half (1991)(Codemasters - Crash) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Dizzy III and a Half (1991)(Codemasters - Crash) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Dizzy III and a Half (1991)(Codemasters - Crash)[a2] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| Dizzy III and a Half (1991)(Codemasters - Crash)[a] | tap | 48K | Check | Exact | Picture agrees 71% with the reference emulator |
+| Dizzy III and a Half (1991)(Codemasters - Crash)[a] | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Dizzy III and a Half (1991)(Codemasters - Crash)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Docking (1984)(Your Computer) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Docking (1984)(Your Computer) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
@@ -1088,7 +1088,7 @@ Page 1 of 2. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Hobby Suerte - Maquina (1985)(MicroHobby)(es) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Hobby Suerte - Maquina (1985)(MicroHobby)(es)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Hobby Suerte - Moon Battle (1985)(MicroHobby)(es) | tap | 48K | Good | Exact | Picture matches the reference emulator |
-| Hobby Suerte - Moon Battle (1985)(MicroHobby)(es) | tzx | 48K | Ahead | Exact | Runs on while the reference emulator stays on one picture |
+| Hobby Suerte - Moon Battle (1985)(MicroHobby)(es) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Hobby Suerte - Moon Battle (1985)(MicroHobby)(es) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Hobby Suerte - Moon Battle (1985)(MicroHobby)(es)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Hooper (1989)(MicroHobby)(es) | tap | 48K | Good | Exact | Picture matches the reference emulator |
@@ -1127,7 +1127,7 @@ Page 1 of 2. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Hyperlane (1989)(Crash) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Hyperlane (1989)(Crash) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Hyperlane (1989)(Crash)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| Hyperlane+ (1991)(Sinclair User) | tap | 48K | Good | Exact | Matches the reference emulator over a three minute run |
+| Hyperlane+ (1991)(Sinclair User) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Hyperlane+ (1991)(Sinclair User)[a] | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Ikari Warriors (demo) (1987)(Elite Systems - Crash)[48-128K] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
 | Indiana Jones and the Last Crusade (demo) (1989)(U.S. Gold - MicroHobby) | tzx | 48K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |

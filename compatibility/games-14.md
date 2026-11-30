@@ -38,8 +38,8 @@ Page 14 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Paras (1983)(MC Lothlorien) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Paras (1983)(MC Lothlorien)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Paras (1983)(MC Lothlorien)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| Paratroopers (1983)(Rabbit Software)[16K] | tap | 48K | Ahead | Exact | Gets further than the reference emulator in the same time |
-| Paratroopers (1983)(Rabbit Software)[16K] | tzx | 48K | Ahead | Exact | Gets further than the reference emulator in the same time |
+| Paratroopers (1983)(Rabbit Software)[16K] | tap | 48K | Good | Exact | Picture matches the reference emulator |
+| Paratroopers (1983)(Rabbit Software)[16K] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Paratroopers (1983)(Rabbit Software)[16K] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Paratroopers (1983)(Rabbit Software)[a][16K] | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Paratroopers (1983)(Rabbit Software)[a][16K] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
@@ -77,7 +77,7 @@ Page 14 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Pasians (1991)(Regent Software)(cs) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Pasion por el Water (1991)(Pepsi Soft)(es) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Paso, El (1987)(Ciudadela Software)(es) | tap | 48K | Good | Exact | Picture matches the reference emulator |
-| Passiance (1995)(Denis Rykov)(ru) | trd | Pentagon 128K | Good | Exact | Matches the reference emulator over a three minute run |
+| Passiance (1995)(Denis Rykov)(ru) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Passiance Klondike v1.1 (1996)(Digital Reality) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Passiance Klondike v1.1 (1996)(Digital Reality)[128K] | z80 | 128K | Good | Exact | Picture matches the reference emulator |
 | Passing Shot (1989)(Encore)[48-128K][re-release] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
@@ -132,7 +132,7 @@ Page 14 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Pedro (1984)(Imagine Software) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Pedro (1984)(Imagine Software) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Pedro (1984)(Imagine Software)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| Pedro na Ostrove Piratov (1992)(Ultrasoft)(sk) | tzx | 48K | Differs | Exact | Picture agrees only 47% with the reference emulator |
+| Pedro na Ostrove Piratov (1992)(Ultrasoft)(sk) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Pedro na Ostrove Piratov (1992)(Ultrasoft)(sk)[128K] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
 | Pedro na Ostrove Piratov (1992)(Ultrasoft)(sk)[128K] | z80 | 128K | Good | Exact | Picture matches the reference emulator |
 | Pedro na Ostrove Piratov (1992)(Ultrasoft)(sk)[a] | tzx | 48K | Differs | Exact | Picture agrees only 47% with the reference emulator |
@@ -197,7 +197,7 @@ Page 14 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Pentagram (1986)(Ultimate Play The Game)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Pentis (1988)(Tony Raugas) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Pentis Tetris (1988)(Tony Raugas)[h Fox] | scl | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
-| Pentix (demo) (1997)(Coders Academy) | trd | Pentagon 128K | Check | Exact | Picture agrees 84% with the reference emulator |
+| Pentix (demo) (1997)(Coders Academy) | trd | Pentagon 128K | Ahead | Exact | Gets further than the reference emulator in the same time |
 | Pentomania (1987)(P. King) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Pentomania (1987)(P. King) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Pepsi Cola (1988)(Miami-Soft)(sk) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
@@ -505,7 +505,7 @@ Page 14 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Pirate Gold (1985)(Central Solutions) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Pirate Island (1983)(Work Force) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Pirates (1995)(Nicodem)(ru)[h Prestige] | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
-| Pirates (demo) (1995)(Magic Soft)(ru) | trd | Pentagon 128K | Good | Exact | Matches the reference emulator over a three minute run |
+| Pirates (demo) (1995)(Magic Soft)(ru) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Piromania (1984)(Automata UK) | tap | 48K | Ahead | Exact | Runs on while the reference emulator stays on one picture |
 | Piromania (1984)(Automata UK) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Piromania (1984)(Automata UK) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
@@ -592,7 +592,7 @@ Page 14 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Platoon (1988)(Ocean)(Side A)[48-128K] | tzx | 128K | Differs | Exact | Picture agrees only 4% with the reference emulator |
 | Platoon (1988)(Ocean)(Side B)[48-128K] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
 | Platoon (1988)(Ocean)[128K] | z80 | 128K | Good | Exact | Picture matches the reference emulator |
-| Platoon (1988)(Ocean)[48-128K] | tzx | 128K | Good | Exact | Matches the reference emulator over a three minute run |
+| Platoon (1988)(Ocean)[48-128K] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
 | Platoon (1988)(Ocean)[48-128K][SpeedLock 4] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
 | Platoon (1988)(Ocean)[48-128K][SpeedLock 6] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
 | Platoon (1988)(Ocean)[a2][128K] | z80 | 128K | Good | Exact | Picture matches the reference emulator |
@@ -792,7 +792,7 @@ Page 14 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Poogaboo (1991)(Opera Soft)(es)[48-128K][passworded] | tzx | 128K | Good | Exact | Matches the reference emulator over a three minute run |
 | Poogaboo (1991)(Opera Soft)(es)[a][passworded] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Poogaboo (1991)(Opera Soft)(es)[passworded] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| Pool (1983)(2.99)[16K][re-release] | tzx | 48K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
+| Pool (1983)(2.99)[16K][re-release] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Pool (1983)(Abrasco) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Pool (1983)(Abrasco) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Pool (1983)(Abrasco) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
@@ -810,7 +810,7 @@ Page 14 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Pool (1983)(CDS Microsystems)[16K] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Pool (1983)(CDS Microsystems)[a2][16K] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Pool (1983)(CDS Microsystems)[a][16K] | tap | 48K | Good | Exact | Picture matches the reference emulator |
-| Pool (1983)(CDS Microsystems)[a][16K] | tzx | 48K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
+| Pool (1983)(CDS Microsystems)[a][16K] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Poolsmaster (1989)(Intraset) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Poolsmaster (1989)(Intraset) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Pop Quiz '85 (1984)(Independent Software) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
@@ -971,8 +971,8 @@ Page 14 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Prince of Persia (1995)(MC Software)(ru)(ru)[h Phantasy][128K] | slt | 128K | Good | Exact | Picture matches the reference emulator |
 | Prince of Persia (1995)(MC Software)(ru)[h Another World] | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Prince of Persia (1995)(MC Software)(ru)[h Phantasy][128K] | tap | 128K | Good | Exact | Picture matches the reference emulator |
-| Prince of Persia (1995)(MC Software)(ru)[h Phantasy][128K] | tzx | 128K | Differs | Exact | Picture agrees only 1% with the reference emulator |
-| Prince of Persia (1995)(MC Software)(ru)[h Phantasy][a][128K] | tap | 128K | Differs | Exact | Picture agrees only 1% with the reference emulator |
+| Prince of Persia (1995)(MC Software)(ru)[h Phantasy][128K] | tzx | 128K | Differs | Exact | Picture agrees only 10% with the reference emulator |
+| Prince of Persia (1995)(MC Software)(ru)[h Phantasy][a][128K] | tap | 128K | Differs | Exact | Picture agrees only 10% with the reference emulator |
 | Prince of Persia (1995)(MC Software)(ru)[h Phantom Group] | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Prince of Persia (demo) (1995)(Magic Soft) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Prince of Persia (demo) (1995)(Magic Soft)[128K] | z80 | 128K | Good | Exact | Picture matches the reference emulator |
@@ -1309,7 +1309,7 @@ Page 14 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Push Off (1983)(Software Projects)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Push Off (1983)(Software Projects)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Pusher (1984)(Am-Tec) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
-| Pussy - Love Story from Titanic (demo) (1999)(Fatality) | trd | Pentagon 128K | Check | Exact | Picture agrees 77% with the reference emulator |
+| Pussy - Love Story from Titanic (demo) (1999)(Fatality) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Pustman (19xx)(Birger Larsson)(sv) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Puszka Pandory (1986)(Marcin Borkowski)(pl) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Puszka Pandory (1986)(Marcin Borkowski)(pl) | tzx | 48K | Good | Exact | Picture matches the reference emulator |

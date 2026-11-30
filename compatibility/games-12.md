@@ -281,8 +281,8 @@ Page 12 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Master of Magic, The (1986)(Mastertronic Added Dimension)[h] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Master of Orion (1997)(Phantom Family) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Master Word (1984)(Hill MacGibbon) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
-| Master, The (1986)(Artic Computing) | tap | 48K | Check | Exact | The reference emulator gets further in the same time |
-| Master, The (1986)(Artic Computing) | tzx | 48K | Check | Exact | The reference emulator gets further in the same time |
+| Master, The (1986)(Artic Computing) | tap | 48K | Good | Exact | Picture matches the reference emulator |
+| Master, The (1986)(Artic Computing) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Master, The (1986)(Artic Computing) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Master, The (1986)(Artic Computing)[a] | tap | 48K | Ahead | Exact | Runs on while the reference emulator stays on one picture |
 | Master, The (1986)(Artic Computing)[b2] | tzx | 48K | Check | Exact | The reference emulator gets further in the same time |
@@ -397,7 +397,7 @@ Page 12 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | MAX - Turrican II - The Final Fight (1991)(Erbe Software)(Side A)[48-128K] | tzx | 128K | Good | Exact | Matches the reference emulator over a three minute run |
 | MAX - Turrican II - The Final Fight (1991)(Erbe Software)(Side B)[48-128K] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
 | Max Headroom (1986)(Mind Games Espana)[re-release] | tap | 48K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
-| Max Headroom (1986)(Quicksilva) | tap | 48K | Differs | Exact | Picture agrees only 35% with the reference emulator |
+| Max Headroom (1986)(Quicksilva) | tap | 48K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
 | Max Headroom (1986)(Quicksilva) | tzx | 48K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
 | Max Headroom (1986)(Quicksilva) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Max Headroom (1986)(Quicksilva)[a2] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
@@ -691,7 +691,7 @@ Page 12 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Metropolis (1989)(Topo Soft)(es)[a2] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Metropolis (1989)(Topo Soft)(es)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Metropolis (1989)(Topo Soft)(es)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| Mexico '86 - Finals (1985)(Qual Soft) | tzx | 48K | Differs | Exact | Stays on one picture while the reference emulator runs on |
+| Mexico '86 - Finals (1985)(Qual Soft) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Mexico '86 - Qualifiers (1985)(Qual Soft) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Miami Chase (1991)(Codemasters) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Miami Cobra GT (1991)(Players Software) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
@@ -828,7 +828,7 @@ Page 12 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Midnight Resistance (1990)(Ocean)[a][128K] | tzx | 128K | Good | Exact | Picture matches the reference emulator |
 | Midnight Resistance (1990)(Ocean)[a][128K] | z80 | 128K | Good | Exact | Picture matches the reference emulator |
 | Midnight Resistance (1990)(Ocean)[cr][128K] | tap | 128K | Good | Exact | Picture matches the reference emulator |
-| Midnight Resistance (1990)(Ocean)[h AMD][t] | scl | Pentagon 128K | Check | Exact | Picture agrees 64% with the reference emulator |
+| Midnight Resistance (1990)(Ocean)[h AMD][t] | scl | Pentagon 128K | Check | Exact | Picture agrees 65% with the reference emulator |
 | Midnigth (1989)(Wazertown Works)(es) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Mig 29 Soviet Fighter (1989)(Codemasters) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Mig 29 Soviet Fighter (1989)(Codemasters) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
@@ -920,7 +920,7 @@ Page 12 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Minder (1985)(DK'Tronics) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Minder (1985)(DK'Tronics)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Minder (1985)(DK'Tronics)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| Mindfighter (1988)(Abstract Concepts) | tzx | 48K | Ahead | Exact | Runs on while the reference emulator stays on one picture |
+| Mindfighter (1988)(Abstract Concepts) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Mindfighter (1988)(Abstract Concepts)[128K] | z80 | 128K | Good | Exact | Picture matches the reference emulator |
 | Mindshadow (1985)(Activision) | tap | 48K | Differs | Exact | Picture agrees only 16% with the reference emulator |
 | Mindshadow (1985)(Activision) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
@@ -1210,12 +1210,12 @@ Page 12 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Moontorc (1991)(Atlantis Software) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Moontorc (1991)(Atlantis Software) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Moonwalker (1989)(Erbe Software)[48-128K][re-release] | tzx | 128K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
-| Moonwalker (1989)(U.S. Gold)[48-128K] | tap | 128K | Ahead | Exact | Gets further than the reference emulator in the same time |
+| Moonwalker (1989)(U.S. Gold)[48-128K] | tap | 128K | Ahead | Exact | Runs on while the reference emulator stays on one picture |
 | Moonwalker (1989)(U.S. Gold)[48-128K] | tzx | 128K | Check | Exact | The reference emulator gets further in the same time |
 | Moonwalker (1989)(U.S. Gold)[a2][48-128K] | tzx | 128K | Good | Exact | Matches the reference emulator over a three minute run |
 | Moonwalker (1989)(U.S. Gold)[a3][48-128K] | tzx | 128K | Check | Exact | Picture agrees 71% with the reference emulator |
 | Moonwalker (1989)(U.S. Gold)[a][48-128K] | tzx | 128K | Check | Exact | Picture agrees 72% with the reference emulator |
-| Moonwalker (1989)(U.S. Gold)[h][48-128K] | tzx | 128K | Check | Exact | The reference emulator gets further in the same time |
+| Moonwalker (1989)(U.S. Gold)[h][48-128K] | tzx | 128K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
 | Moonwalker (1989)(U.S. Gold)[level 1 of 3] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Moonwalker (1989)(U.S. Gold)[level 2 of 3] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Moonwalker (1989)(U.S. Gold)[level 3 of 3] | z80 | 48K | Good | Exact | Picture matches the reference emulator |

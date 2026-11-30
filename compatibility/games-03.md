@@ -295,7 +295,7 @@ Page 3 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Battle Field (1988)(Atlantis Software)[a2] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Battle Field (1988)(Atlantis Software)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Battle Field (1988)(Atlantis Software)[a] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| Battle Field (1988)(Atlantis Software)[h AMD] | scl | Pentagon 128K | Check | Exact | Picture agrees 72% with the reference emulator |
+| Battle Field (1988)(Atlantis Software)[h AMD] | scl | Pentagon 128K | Check | Exact | Picture agrees 74% with the reference emulator |
 | Battle for Midway, The (1985)(PSS) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Battle for Midway, The (1985)(PSS) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Battle for Midway, The (1985)(PSS) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
@@ -537,7 +537,7 @@ Page 3 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Bedlam (1988)(Go!)[a2][128K] | tzx | 128K | Check | Exact | Picture agrees 66% with the reference emulator |
 | Bedlam (1988)(Go!)[a2][128K] | z80 | 128K | Good | Exact | Picture matches the reference emulator |
 | Bedlam (1988)(Go!)[a3][128K] | z80 | 128K | Good | Exact | Picture matches the reference emulator |
-| Bedlam (1988)(Go!)[a][128K] | tzx | 128K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
+| Bedlam (1988)(Go!)[a][128K] | tzx | 128K | Good | Exact | Matches the reference emulator over a three minute run |
 | Bedlam (1988)(Go!)[a][128K] | z80 | 128K | Good | Exact | Picture matches the reference emulator |
 | Bedlam (1988)(IBSA)[128K][re-release] | tzx | 128K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
 | Beebul (1984)(Scorpio Gamesworld) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
@@ -1073,7 +1073,7 @@ Page 3 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Blockbusters - Gold Run (1984)(Macsen Software) | tap | 48K | Good | Exact | Picture matches the reference emulator |
 | Blockbusters - Gold Run (1984)(Macsen Software) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Blockbusters - Gold Run (1984)(Macsen Software) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| Blockbusters - Question Master (1985)(Macsen Software) | tzx | 48K | Ahead | Exact | Gets further than the reference emulator in the same time |
+| Blockbusters - Question Master (1985)(Macsen Software) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Blocked In (1983)(D. Milwain) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Blocked In (1983)(D. Milwain) | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Blocked In (1983)(D. Milwain)[a2] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
@@ -1416,7 +1416,7 @@ Page 3 of 20. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Bored of the Rings (1985)(Silversoft)(Part 1 of 3)[re-release] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Bored of the Rings (1985)(Silversoft)(Part 2 of 3)[re-release] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
 | Bored of the Rings (1985)(Silversoft)(Part 3 of 3)[re-release] | z80 | 48K | Good | Exact | Picture matches the reference emulator |
-| Bored of the Rings (1985)(Silversoft)(Side A)[a2][re-release] | tzx | 48K | Ahead | Exact | Runs on while the reference emulator stays on one picture |
+| Bored of the Rings (1985)(Silversoft)(Side A)[a2][re-release] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Bored of the Rings (1985)(Silversoft)(Side A)[a][re-release] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Bored of the Rings (1985)(Silversoft)(Side A)[re-release] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Bored of the Rings (1985)(Silversoft)(Side B)[a2][re-release] | tzx | 48K | Good | Exact | Picture matches the reference emulator |

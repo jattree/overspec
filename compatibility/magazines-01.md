@@ -173,19 +173,19 @@ Page 1 of 2. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Adventurer 06 (1997)(Auryn Creative Group)(ru) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Adventurer 06 (1997)(Auryn Creative Group)(ru)[a2] | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Adventurer 06 (1997)(Auryn Creative Group)(ru)[a] | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
-| Adventurer 07 (1998)(Cyberpunks Unity)(ru)(Disk 1 of 2) | trd | Pentagon 128K | Check | Exact | Picture agrees 81% with the reference emulator |
-| Adventurer 07 (1998)(Cyberpunks Unity)(ru)(Disk 1 of 2)[a] | trd | Pentagon 128K | Check | Exact | Picture agrees 81% with the reference emulator |
+| Adventurer 07 (1998)(Cyberpunks Unity)(ru)(Disk 1 of 2) | trd | Pentagon 128K | Check | Exact | Picture agrees 89% with the reference emulator |
+| Adventurer 07 (1998)(Cyberpunks Unity)(ru)(Disk 1 of 2)[a] | trd | Pentagon 128K | Check | Exact | Picture agrees 89% with the reference emulator |
 | Adventurer 07 (1998)(Cyberpunks Unity)(ru)(Disk 2 of 2) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Adventurer 07 (1998)(Cyberpunks Unity)(ru)(Disk 2 of 2)[a2] | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Adventurer 07 (1998)(Cyberpunks Unity)(ru)(Disk 2 of 2)[a] | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
-| Adventurer 08 (1998)(Cyberpunks Unity)(ru) | trd | Pentagon 128K | Differs | Exact | Picture agrees only 38% with the reference emulator |
-| Adventurer 08 (1998)(Cyberpunks Unity)(ru)[a] | trd | Pentagon 128K | Differs | Exact | Picture agrees only 38% with the reference emulator |
+| Adventurer 08 (1998)(Cyberpunks Unity)(ru) | trd | Pentagon 128K | Differs | Exact | Picture agrees only 48% with the reference emulator |
+| Adventurer 08 (1998)(Cyberpunks Unity)(ru)[a] | trd | Pentagon 128K | Check | Exact | The reference emulator gets further in the same time |
 | Adventurer 09 (1999)(Cyberpunks Unity)(ru) | trd | Pentagon 128K | Ahead | Exact | Gets further than the reference emulator in the same time |
 | Adventurer 09 (1999)(Cyberpunks Unity)(ru)[a] | trd | Pentagon 128K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
 | Adventurer 10 (1999)(Cyberpunks Unity)(ru) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Adventurer 10 (1999)(Cyberpunks Unity)(ru)[b] | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Adventurer 11 (2000)(Cyberpunks Unity)(ru) | trd | Pentagon 128K | Check | Exact | Picture agrees 71% with the reference emulator |
-| Adventurer 11 (2000)(Cyberpunks Unity)(ru)[a] | trd | Pentagon 128K | Check | Exact | Picture agrees 72% with the reference emulator |
+| Adventurer 11 (2000)(Cyberpunks Unity)(ru)[a] | trd | Pentagon 128K | Check | Exact | Picture agrees 71% with the reference emulator |
 | Adventurer 12 (2000)(Cyberpunks Unity)(ru)(Disk 1 of 2) | trd | Pentagon 128K | Ahead | Exact | Gets further than the reference emulator in the same time |
 | Adventurer 12 (2000)(Cyberpunks Unity)(ru)(Disk 2 of 2) | trd | Pentagon 128K | Good | Exact | Matches the reference emulator over a three minute run |
 | Adventurer 13 (2002)(Cyberpunks Unity)(ru)(Disk 1 of 2) | trd | Pentagon 128K | Ahead | Exact | Gets further than the reference emulator in the same time |
@@ -302,7 +302,7 @@ Page 1 of 2. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Black Crow 04 (2000)(Freestyle)(ru)[a] | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Black Crow 05 (2000)(Freestyle)(ru)(Disk 1 of 2) | trd | Pentagon 128K | Check | Exact | Picture agrees 84% with the reference emulator |
 | Black Crow 05 (2000)(Freestyle)(ru)(Disk 2 of 2) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
-| Black Crow 06 (2000)(Freestyle)(ru) | trd | Pentagon 128K | Differs | Exact | Picture agrees only 33% with the reference emulator |
+| Black Crow 06 (2000)(Freestyle)(ru) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Body 01 (1997)(Smokers Hackers Group)(ru) | scl | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Body 02 (1997)(Smokers Hackers Group)(ru) | scl | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Body 02 (1997)(Smokers Hackers Group)(ru)[a] | scl | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
@@ -366,7 +366,7 @@ Page 1 of 2. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Born Dead 0D (1998)(Sage Group - Extreme)(ru) | scl | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Born Dead 0E (1998)(Sage Group - Extreme)(ru) | scl | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Born Dead 0F (2000)(Sage Group - Extreme)(ru) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
-| Born Dead 10 (2000)(Sage Group - Extreme)(ru) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
+| Born Dead 10 (2000)(Sage Group - Extreme)(ru) | trd | Pentagon 128K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
 | Born Dead 10 (2000)(Sage Group - Extreme)(ru)[a] | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Buzz 01 (1997)(X-Files Hackers Group)(ru) | scl | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Buzz 02 (1997)(X-Files Hackers Group)(ru) | scl | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
@@ -384,8 +384,8 @@ Page 1 of 2. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Buzz 14 (1998)(Eternity Industry)(ru) | scl | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Buzz 15 (1998)(Eternity Industry)(ru) | scl | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Buzz 16 (1998)(Eternity Industry)(ru) | scl | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
-| Buzz 16 (1998)(Eternity Industry)(ru) | trd | Pentagon 128K | Check | Exact | Picture agrees 90% with the reference emulator |
-| Buzz 17 (1999)(Eternity Industry)(ru) | trd | Pentagon 128K | Good | Exact | Matches the reference emulator over a three minute run |
+| Buzz 16 (1998)(Eternity Industry)(ru) | trd | Pentagon 128K | Good | Exact | Matches the reference emulator over a three minute run |
+| Buzz 17 (1999)(Eternity Industry)(ru) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Buzz 18 (1999)(Eternity Industry)(ru) | scl | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Buzz 20 (2002)(Placebo)(ru) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Camel Tropy (1986)(Aquarius Edizioni)(it) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
@@ -406,19 +406,19 @@ Page 1 of 2. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Deja Vu 01 (1997)(Binary Dimension)(ru)[a2] | trd | Pentagon 128K | Differs | Exact | Picture agrees only 38% with the reference emulator |
 | Deja Vu 01 (1997)(Binary Dimension)(ru)[a] | trd | Pentagon 128K | Differs | Exact | Picture agrees only 38% with the reference emulator |
 | Deja Vu 02 (1997)(Binary Dimension)(ru) | trd | Pentagon 128K | Check | Exact | Picture agrees 70% with the reference emulator |
-| Deja Vu 02 (1997)(Binary Dimension)(ru)[a] | trd | Pentagon 128K | Check | Exact | Picture agrees 89% with the reference emulator |
+| Deja Vu 02 (1997)(Binary Dimension)(ru)[a] | trd | Pentagon 128K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
 | Deja Vu 03 (1998)(Binary Dimension)(ru) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Deja Vu 03 (1998)(Binary Dimension)(ru)[a2] | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Deja Vu 03 (1998)(Binary Dimension)(ru)[a] | trd | Pentagon 128K | Check | Exact | The reference emulator gets further in the same time |
 | Deja Vu 04 (1998)(Binary Dimension)(ru) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Deja Vu 04 (1998)(Binary Dimension)(ru)[a] | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
-| Deja Vu 05 (1998)(Binary Dimension)(ru) | trd | Pentagon 128K | Check | Exact | Picture agrees 89% with the reference emulator |
+| Deja Vu 05 (1998)(Binary Dimension)(ru) | trd | Pentagon 128K | Check | Exact | Picture agrees 88% with the reference emulator |
 | Deja Vu 06 (1998)(Binary Dimension)(ru) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Deja Vu 06 (1998)(Binary Dimension)(ru)[a] | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Deja Vu 07 (1999)(Binary Dimension)(ru) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Deja Vu 08 (1999)(Binary Dimension)(ru) | trd | Pentagon 128K | Ahead | Exact | Gets further than the reference emulator in the same time |
 | Deja Vu 08 (1999)(Binary Dimension)(ru)[a] | trd | Pentagon 128K | Ahead | Exact | Gets further than the reference emulator in the same time |
-| Deja Vu 09 (1999)(Binary Dimension)(ru) | trd | Pentagon 128K | Check | Exact | Picture agrees 52% with the reference emulator |
+| Deja Vu 09 (1999)(Binary Dimension)(ru) | trd | Pentagon 128K | Check | Exact | Picture agrees 57% with the reference emulator |
 | Deja Vu 0A (1999)(Binary Dimension)(ru) | trd | Pentagon 128K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
 | Deja Vu XX - Party Version (2000)(Binary Dimension)(ru) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Deja Vu XX - Party Version (2000)(Binary Dimension)(ru)[a] | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
@@ -449,7 +449,7 @@ Page 1 of 2. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Echo 03 (1997)(Real Software)(ru) | scl | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Echo 04 (1997)(Real Software)(ru) | scl | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Echo 05 (1998)(Real Software)(ru) | scl | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
-| Eldorado 01 (1996)(Red Scorpion)(ru) | trd | Pentagon 128K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
+| Eldorado 01 (1996)(Red Scorpion)(ru) | trd | Pentagon 128K | Check | Exact | Picture agrees 73% with the reference emulator |
 | Eldorado 02 (1996)(Red Scorpion)(ru) | trd | Pentagon 128K | Good | Exact | Matches the reference emulator over a three minute run |
 | Electra 01 (19xx)(Daxy - World Soft)(lv) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Electra 02 (19xx)(Daxy - World Soft)(lv) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
@@ -561,11 +561,11 @@ Page 1 of 2. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Hit Parade - Issue 02 (1988)(Sipe)(it)(Side B) | tzx | 48K | Good | Exact | Matches the reference emulator over a three minute run |
 | Hit Parade - Issue 03 (1988)(Sipe)(it) | tzx | 48K | Ahead | Exact | Runs on while the reference emulator stays on one picture |
 | Idea Computer - Issue 01 (198x)(Mongolfiera)(it) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
-| Insanity 01 (1999)(Light Future Group)(ru) | scl | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
+| Insanity 01 (1999)(Light Future Group)(ru) | scl | Pentagon 128K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
 | Insanity 02 (1999)(Light Future Group)(ru) | scl | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Insanity 04 (1999)(Light Future Group)(ru) | scl | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Insanity 05 (2000)(Light Future Group)(ru) | scl | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
-| Insanity 06 (2000)(Light Future Group)(ru) | scl | Pentagon 128K | Good | Exact | Matches the reference emulator over a three minute run |
+| Insanity 06 (2000)(Light Future Group)(ru) | scl | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Insanity 08 (2001)(Light Future Group)(ru) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Insanity 09 (2001)(Light Future Group)(ru) | trd | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | IzhNews 01 (1999)(Brutal Creators)(ru) | scl | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
@@ -578,7 +578,7 @@ Page 1 of 2. What the words mean is on the [main page](../COMPATIBILITY.md).
 | IzhNews 08 (2000)(Brutal Creators)(ru) | scl | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | IzhNews 09 (2000)(Brutal Creators)(ru) | scl | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | IzhNews 0A (2000)(Brutal Creators)(ru) | scl | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
-| IzhNews 0B (2000)(Brutal Creators)(ru) | scl | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
+| IzhNews 0B (2000)(Brutal Creators)(ru) | scl | Pentagon 128K | Check | Exact | Picture agrees 78% with the reference emulator |
 | IzhNews 0C (2001)(Brutal Creators)(ru) | scl | Pentagon 128K | Good | Exact | Matches the reference emulator over a three minute run |
 | IzhNews 2002 (2002)(Brutal Creators)(ru) | scl | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Joystick - Issue 01 (1987)(Joystick Electronic Magazine)(sv) | tzx | 48K | Good | Exact | Shows the same pictures as the reference emulator, at a different moment |
@@ -686,7 +686,7 @@ Page 1 of 2. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Load'n'Run - II Epoca - Issue 08 (1986)(Coedis)(es)[a] | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Load'n'Run - II Epoca - Issue 09 - Especial Deportes (1986)(Coedis)(es) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Load'n'Run - Issue 01 (1984)(Elettronica 2000)(it) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
-| Load'n'Run - Issue 02 (1984)(Elettronica 2000)(it) | tzx | 48K | Ahead | Exact | Gets further than the reference emulator in the same time |
+| Load'n'Run - Issue 02 (1984)(Elettronica 2000)(it) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Load'n'Run - Issue 03 (1984)(Elettronica 2000)(it) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Load'n'Run - Issue 04 (1984)(Elettronica 2000)(it) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
 | Load'n'Run - Issue 05 (1984)(Elettronica 2000)(it) | tzx | 48K | Good | Exact | Picture matches the reference emulator |
@@ -1361,7 +1361,7 @@ Page 1 of 2. What the words mean is on the [main page](../COMPATIBILITY.md).
 | Optron 01 (1997)(Iron Falcons)(ru) | scl | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Optron 02 (1997)(Iron Falcons)(ru) | scl | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Optron 03 (1997)(Iron Falcons)(ru) | scl | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
-| Optron 04 (1997)(Iron Falcons)(ru) | scl | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
+| Optron 04 (1997)(Iron Falcons)(ru) | scl | Pentagon 128K | Good | Exact | Matches the reference emulator over a three minute run |
 | Optron 05 (1997)(Iron Falcons)(ru) | scl | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Optron 06 (1998)(Iron Falcons)(ru) | scl | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
 | Optron 07 (1998)(Iron Falcons)(ru) | scl | Pentagon 128K | Good | Exact | Picture matches the reference emulator |
