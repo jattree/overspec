@@ -13,11 +13,12 @@ the [user guide](USER-GUIDE.md).
 3. [DeZog](#dezog)
 4. [Automated tests](#automated-tests)
 5. [Picture, sound and profiling](#picture-sound-and-profiling)
-6. [Serial ports and the Raspberry Pi](#serial-ports-and-the-raspberry-pi)
-7. [MCP server](#mcp-server)
-8. [Numbers and expressions](#numbers-and-expressions)
-9. [ZRCP reference](#zrcp-reference)
-10. [Options for programmers](#options-for-programmers)
+6. [Next cores, boards and patches](#next-cores-boards-and-patches)
+7. [Serial ports and the Raspberry Pi](#serial-ports-and-the-raspberry-pi)
+8. [MCP server](#mcp-server)
+9. [Numbers and expressions](#numbers-and-expressions)
+10. [ZRCP reference](#zrcp-reference)
+11. [Options for programmers](#options-for-programmers)
 
 ## Quick start
 
@@ -335,11 +336,25 @@ For Next programs:
   beside the program), and whether the CPU, the Copper or the DMA wrote it. A write made by a debugger or an agent
   is marked as coming from outside the machine.
 - `--nex-info FILE` prints a `.nex` file's header and exits.
-- `--next-core 3.02.05` runs the core before 3.03.03, and `--next-board 5` emulates the issue 5 board with 4 MB of
-  memory.
 
 For Spectrum programs, `--record-rzx FILE` records an RZX replay of the game named on the command line, from its
 start until OverSpec exits; useful for reproducing a bug.
+
+## Next cores, boards and patches
+
+**Cores.** The Next follows core 3.03.03 by default, as supplied with System/Next 26.11. `--next-core 3.02.05`
+runs the previous core, where memory reads at 28 MHz wait an extra clock and the DMA has no blitter. A saved
+position keeps the core it was saved with.
+
+**The 4 MB board.** `--next-board 5` emulates the issue 5 board of the Kickstarter 3 machines. A program reaches the
+second 2 MB through the blitter's physical addresses, and NextZXOS through its configuration mode's memory window.
+NextREG $0F reads 3 on this board. Replays can't be recorded on it, and online games use the 2 MB board.
+
+**NexClash patch loading screens.** A patch can name a loading screen: the game's own, from the tape, or one the
+patch carries. A `.tap` and a `.tzx` of the same tape hold the screen at different offsets, so a patch that
+accepts both gives its location in each. A real Next shows the screen while it builds the game. OverSpec builds the
+game at once, then shows the screen for two seconds with `Patching` and its row of dots on the last line, so you
+can check the screen is right before trying the patch on a Next.
 
 ## Serial ports and the Raspberry Pi
 
