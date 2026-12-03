@@ -1,5 +1,29 @@
 # OverSpec changes
 
+## 0.8.20261203
+
+Every tape in a run can be put on one Spectrum model, from the command line,
+a game's `.ini`, ZRCP or the MCP server.
+
+Saves and resume points from 0.8.20261201 remain compatible.
+
+### Spectrum
+
+- **One model for every tape.** `--machine NAME` runs every tape on the
+  model named, whatever its file name says: `16k`, `48k`, `128k`, `P2`,
+  `P2A40`, `P340`, `Pentagon`, `TC2048` or `TS2068`. `machine=NAME` in the
+  `.ini` beside a game started from the command line does the same. A
+  snapshot, a disk or a cartridge keeps its own model. A place left in a
+  tape game on another model is kept, and the game starts afresh.
+
+### For programmers
+
+- **Choose the model over ZRCP.** `get-machines` lists the models, and
+  `set-machine NAME` (or `sm`) runs every tape on one from then on. A game
+  running from a tape restarts on it.
+- **Choose the model over MCP.** The `settings` tool takes `machine`, with
+  the same names, and `status` gives the model running.
+
 ## 0.8.20261201
 
 AlpineNext runs on the emulated Raspberry Pi, with its SPI link to the Next.

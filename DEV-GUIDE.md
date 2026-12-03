@@ -751,6 +751,10 @@ files of the sound, as `--sound-export` writes them.
 The `card` tool puts files on the SD card NextZXOS is running from and reads them back: see
 [Next cores, boards and patches](#next-cores-boards-and-patches).
 
+`settings` with `machine` (`128k`, `P340` and the other names `--machine` takes) runs every tape on that model from
+then on, whatever its file name says; a game running from a tape restarts on it, which is refused while the debugger
+has the machine stopped or a replay is being recorded. `status` gives the model running.
+
 ### Looking into another machine
 
 The `remote` tool makes OverSpec the debugger of a machine somewhere else that serves DeZog's protocol: a real
@@ -869,7 +873,8 @@ OverSpec save, and `hard-reset-cpu` and `reset-cpu` restart the current game fro
 | Command | Action |
 |---|---|
 | `smartload FILE`, `snapshot-load FILE` | Load and start a program, or a snapshot or OverSpec save of the game running |
-| `snapshot-save FILE` | Save the machine: `.sav` (OverSpec's own, Spectrum or Next) or `.z80` (Spectrum) |
+| `snapshot-save FILE` | Save the machine: `.sav` (OverSpec's own, Spectrum or Next) or `.z80` (Spectrum, with all eight banks of a 128K) |
+| `get-machines`, `set-machine NAME`, `get-current-machine` | The models, by ZEsarUX's names; run tapes on one from now (a game running from a tape restarts on it); the model running |
 | `enter-cpu-step`, `exit-cpu-step` | Stop the machine for stepping, or let it run |
 | `cpu-step`, `cpu-step-over`, `run [N]` | Step, step over, or run until something stops it (or for N instructions) |
 | `get-registers`, `set-register DE=3344H` | Read the registers, or set one |

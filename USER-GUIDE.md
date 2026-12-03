@@ -211,13 +211,21 @@ Picture & sound in the game's menu has:
 | Upscaling | Original pixels, Smooth, Scale2x or Scale4x |
 | Surround | Fit at 4:3, fill the screen, or the game's artwork around it |
 | Display test | A row of 30 marks along the bottom, one lit each second, to check the picture keeps time |
-| Machine model | The Spectrum model a game runs on. Changing it restarts the game |
+| Machine model | The Spectrum model a game's tape runs on. Changing it restarts the game |
 | Next machine | Next games: how the game starts, where there is a choice (changing it restarts the game), the [picture rate](#the-picture-rate-and-timing), the [SD card speed](#the-sd-cards-speed), the [NMI and Drive buttons](#the-nmi-and-drive-buttons) and the [card's files](#the-cards-files) |
 | Recolour game | Spec256 games: paint new colours onto the graphics |
 | Record preview | Record a short clip of the game for its card in the library. Needs FFmpeg with libx264 |
 | Record replay, or Record Next replay; Export replay, Import replay | See [Replays](#replays) |
 | Save picture | Save the picture as a 960 × 720 PNG in `pictures/` in your data folder |
 | Developer view | Next games: see [The Developer view](#the-developer-view) |
+
+A tape runs on the model Machine model sets for it, or on the one its file name gives, as in `(128K)`, `(+2)`,
+`(+3)` or `TS2068`; with neither, OverSpec picks the 48K or 128K from the tape itself. `--machine NAME` runs every
+tape on one model whatever its name says. `machine=128k` in the `.ini` beside a game you start from the command line
+does the same, so a copy keeps its model under any name; like `--machine`, it lasts until OverSpec is closed, for
+every tape you open meanwhile. A snapshot, a +3 or TR-DOS disk and a cartridge always bring their own. A place you
+left in a tape game on another model is not taken up then: the game starts afresh, and the place is kept as it was.
+Online, the host's model is played.
 
 Display only changes how often you see a new picture. The Next's
 [picture rate](#the-picture-rate-and-timing) is different: it changes the emulated
@@ -591,6 +599,7 @@ dialog. Runs with no one watching (`--headless`, `--scenario`, `--mcp`,
 |---|---|
 | `--fullscreen` | Start full screen |
 | `--quit-with-game` | Quit OverSpec when the game is left, for front ends |
+| `--machine NAME` | Run tapes on this model, whatever their names say: `16k`, `48k`, `128k`, `P2` (+2), `P2A40` (+2A), `P340` (+3), `Pentagon`, `TC2048` or `TS2068`, as ZEsarUX names them |
 | `--library FOLDER` | The games folder |
 | `--data-dir FOLDER` | Keep saves and settings in this folder, for this run |
 | `--trdos ROM` | The TR-DOS ROM for Beta disk games |
