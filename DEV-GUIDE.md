@@ -53,9 +53,12 @@ To have a running OverSpec load each new build, see [Loading a build from a scri
 ## The debugger
 
 Press F12 in a Spectrum or Next game. The game stops, and beside a smaller picture you see the code, the registers
-(those that changed are highlighted), the flags, the Next's memory pages, the stack, memory, the breakpoints and the
-I/O watches. With a source map the code view shows your source; without one it shows the disassembly, with labels
-and line numbers where it has them.
+(those that changed are highlighted), the flags, the Next's memory pages, whether interrupts are on (IFF1 and IFF2)
+and whether the CPU is halted, the stack, memory, the breakpoints and the I/O watches. With a source map the code
+view shows your source; without one it shows the disassembly, with labels and line numbers where it has them.
+
+A program that executes HALT with interrupts disabled waits there until an NMI or a reset: to the player it looks
+like a game that has frozen. The debugger marks it, and while the program runs its status line says where it halted.
 
 | Key | Action |
 |---|---|
@@ -404,8 +407,9 @@ starts from its beginning, and resume points are neither read nor written.
 The **Developer view** (Picture & sound, Developer view) marks where the Copper and the DMA wrote, where interrupts
 occurred and where each sprite is; hides layers and mutes sound sources; and shows the palettes, sprite patterns,
 tile shapes, every NextREG and the sound state in place of the picture. The user guide has
-[the details](USER-GUIDE.md#the-developer-view). `--show`, `--hide`, `--mute`, `--page` and `--native` set it from
-the command line.
+[the details](USER-GUIDE.md#the-developer-view). Its pixel inspector describes where each pixel's colour came from,
+and Save graphics as PNG writes the sprite patterns, tile shapes and Layer 2 picture as PNGs of palette entries.
+`--show`, `--hide`, `--mute`, `--page`, `--native` and `--inspect` set it from the command line.
 
 For Next programs:
 
@@ -755,6 +759,43 @@ The `card` tool puts files on the SD card NextZXOS is running from and reads the
 then on, whatever its file name says; a game running from a tape restarts on it, which is refused while the debugger
 has the machine stopped or a replay is being recorded. `status` gives the model running.
 
+`settings` with `fast_forward: 1` runs frames as fast as the computer can, without sound, until `fast_forward: 0`,
+in a window as well as with `--headless`. Only the pace changes: every frame is the same as at normal speed, so
+recordings, replays and rewind are unaffected. It is refused during an online game.
+
+`registers` includes IFF1 and IFF2, and a line for a HALT the CPU is waiting in. When the CPU has halted with
+interrupts disabled, `status` says so, and so does a `continue` that runs out of frames, since no breakpoint will
+be reached.
+
+On a Next, `read_memory` and `write_memory` also take `page`, a RAM page (8K, 0 to 223) addressed by its own number
+whatever the slots hold, with `address` an offset into it that runs on into the following pages; or `layer2: 1`, the
+picture Layer 2 shows (48K or 80K from NR $12's bank, as NR $70 sets the resolution), all of it unless `length` says.
+Either reads up to 81,920 bytes at once. `path` writes the bytes read to a file, or writes a file's bytes to memory,
+instead of hex.
+
+`watch` and `watch_io` with `log: 1` stop nothing. Every access the watch matches is recorded instead, with the frame
+and the T state within it, whether the CPU, the Copper or the DMA made it, the instruction that made it (its address
+and the page there; an interrupt's stack writes are marked as such), what was read or written and the value.
+`watch_log` lists the latest 100, or `count` of them from position `from`; `path` writes all those kept (the latest
+262,144) to a tab-separated file, and `clear: 1` empties the log. A logging watch on memory is removed with `log: 1`
+as well as `remove: 1`. Logging watches and stopping watches can be set together.
+
+`pixel` tells where a pixel of a Next's picture came from, as the last frame drew it: `x` and `y` in the 320 × 240
+picture `screenshot` returns at scale 1. It gives the colour shown, the layer it came from and the layer order, then
+each layer at that pixel with its colour and palette entry: the sprite, its pattern and the pixel within it; Layer 2's
+byte as a page and offset; the tile, its attribute, its map entry and its shape; and the ULA's byte, bit and attribute.
+The first call turns the inspector on and runs one frame to fill it. The inspector records every pixel as the frame
+is drawn, with the registers as they were at that moment, so split screens and Copper effects are described exactly,
+and later calls answer at once, even while the game is paused or stopped in the debugger. It costs some speed until
+`inspect: 0` turns it off. The Developer view's Pixel inspector shows the same for the pixel under the pointer.
+
+`export` writes a Next's graphics to `path` as a PNG in which each pixel is a palette entry, with the palette the game
+displays them in and its transparent entries: `what: sprites` for the 64 8-bit patterns (`bits: 4` for the 128 4-bit
+ones), `tiles` for the shapes NR $6F points to (256 or 512, or `count`), or `layer2` for the Layer 2 picture (NR $12's
+bank unless `bank` is given, at NR $70's resolution). `offset` adds a palette offset to the patterns' or tiles' entries,
+and `second` chooses the first or second palette. The Developer view's Save graphics as PNG writes all of them to the
+pictures folder.
+
 ### Looking into another machine
 
 The `remote` tool makes OverSpec the debugger of a machine somewhere else that serves DeZog's protocol: a real
@@ -967,7 +1008,7 @@ An options file beside a game cannot set any option that opens a port or writes 
 | `--patch-options LIST` | Answer the named `.nxc` patch's menu: the game is built as chosen and starts with no menu |
 | `--card-add PATH`, `--card-folder FOLDER` | Put a file or folder on NextZXOS's SD card as it boots (`/HOME` unless a folder is given) |
 | `--next-core VERSION`, `--next-board ISSUE` | The Next's core (`3.03.03` or `3.02.05`) and board (`2` or `5`) |
-| `--show`, `--hide`, `--mute`, `--page`, `--native` | The Developer view |
+| `--show`, `--hide`, `--mute`, `--page`, `--native`, `--inspect` | The Developer view |
 | `--uart-esp`, `--uart-pi`, `--uart-joy-left`, `--uart-joy-right` | Connect the Next's UARTs |
 | `--pi-spi`, `--pi-spi-hz`, `--pi-sound`, `--nextpi-sound`, `--pi-speed` | The Raspberry Pi's link, its sound and its timing |
 | `--ui-script FILE`, `--ui-capture MS FILE` | Drive the interface from a script, or capture it after MS milliseconds and exit |

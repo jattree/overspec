@@ -1,5 +1,33 @@
 # OverSpec changes
 
+## 0.8.20261204
+
+For Next programmers: a pixel inspector, graphics saved as PNG files, memory
+read by page, and watchpoints that log.
+
+Saves and resume points from 0.8.20261203 remain compatible.
+
+### For programmers
+
+- **Pixel inspector.** In Picture & sound, Developer view, Pixel inspector:
+  point at the picture to see where a pixel's colour came from: the layer
+  shown and the layer order, each layer's palette entry, the sprite and the
+  pixel in its pattern, the tile and its attribute, or the byte of Layer 2
+  or of the screen. It records each frame as it is drawn, so split screens
+  and Copper effects are described exactly, and it works while the game is
+  paused. `--inspect` turns it on, and the MCP server's `pixel` tool asks it.
+- **Graphics as PNG.** Developer view, Save graphics as PNG writes the sprite
+  patterns, the tile shapes and the Layer 2 picture to the pictures folder
+  as PNGs of palette entries, with the game's palette and its transparent
+  colour. The MCP server's `export` tool writes each of them.
+- **Memory by page over MCP.** `read_memory` and `write_memory` take a Next
+  RAM page by its own number, or the whole Layer 2 picture, and can read to
+  or write from a file.
+- **Watchpoints that log.** Over MCP, `watch` and `watch_io` with `log: 1`
+  record every access instead of stopping: the frame, the instruction and its
+  page, whether the CPU, the Copper or the DMA made it, and the byte.
+  `watch_log` reads them back or writes them to a file.
+
 ## 0.8.20261203
 
 Every tape in a run can be put on one Spectrum model, from the command line,

@@ -27,6 +27,7 @@ file.
 | Task | Where |
 |---|---|
 | Rewind a few seconds | F6, or Rewind 5 seconds in the game's menu |
+| Fast forward | Hold the key below Escape |
 | Save and restore a position | F5 and F9 |
 | Continue where you left off | Player settings, Resume games |
 | The Spectrum's keyboard on screen | F3 |
@@ -37,6 +38,7 @@ file.
 | Boot NextZXOS from your own SD card image | More, Settings, NextZXOS |
 | AlpineNext (the Next's Raspberry Pi) and WiFi | More, Settings, NextZXOS, Pi and WiFi |
 | Copper, DMA and sprite marks, layers, sound sources | Picture & sound, Developer view (Next games) |
+| Where a pixel's colour came from | Developer view, Pixel inspector |
 | The Next's full 640 × 256 picture | Developer view, Picture: whole display |
 | The debugger | F12 in a Spectrum or Next game |
 | Options kept in a file | `overspec.ini`, see [Options and the command line](#options-and-the-command-line) |
@@ -113,6 +115,7 @@ OverSpec uses its own file browser.
 | F4 | Controls |
 | F5 | Save a position |
 | F6 | Rewind |
+| The key below Escape (held) | Fast forward |
 | F7, F8 | The Next's [NMI and Drive buttons](#the-nmi-and-drive-buttons) (Next games started through NextZXOS) |
 | F9 | Restore the saved position |
 | F10 | Pause or resume |
@@ -142,6 +145,10 @@ saving again replaces it. A Next game started through NextZXOS keeps a separate
 saved position from the same game started with Fast start.
 
 F6 rewinds a few seconds. Press it again to go further back.
+
+Hold the key below Escape, left of 1, to fast forward: the game runs as fast as your computer allows, without
+sound, until you let go. The game plays exactly as it would at normal speed, only sooner. Fast forward is off during
+an online game.
 
 With **Resume games** on (Player settings), a game you have played for more than
 about five seconds continues where you left it the next time you start it. The
@@ -542,6 +549,18 @@ sound. Nothing in it changes the game or what is saved.
 - **Picture: whole display** in place of **Picture: 320 by 240**: the Next's full
   640 × 256 output, with its whole border and both halves of each pixel in Timex
   hi-res, Layer 2's 640-wide mode and 80-column tilemaps. It is shown at 5:4.
+- **Pixel inspector**: point at the picture, and the pixel under the pointer is
+  outlined, with a card saying where its colour came from: the layer shown and
+  the layer order, then for each layer its colour and palette entry, the sprite
+  and the pixel in its pattern, the tile and its attribute, and the byte of
+  Layer 2 or of the screen it was drawn from. It describes the frame as it was
+  drawn, so it is exact for split screens and Copper effects, and it works
+  while the game is paused. The game runs a little slower while it is on.
+- **Save graphics as PNG**: the sprite patterns (as 8-bit and as 4-bit
+  patterns), the tile shapes and the Layer 2 picture, each saved as a PNG in
+  the pictures folder. Each pixel is a palette entry and the palette is the
+  game's own, with its transparent colour, so a paint program opens them as
+  the game's own graphics.
 
 ## Troubleshooting
 
@@ -620,6 +639,7 @@ dialog. Runs with no one watching (`--headless`, `--scenario`, `--mcp`,
 | `--mute beeper,dacs,ay1,ay2,ay3` | Developer view: sound muted (`ay1a` and so on for one channel) |
 | `--page N` | Developer view page: 1 palettes, 2 sprite patterns, 3 tile shapes, 4 NextREGs, 5 the sound |
 | `--native` | The whole display |
+| `--inspect` | Developer view: the pixel inspector on |
 | `--debugger`, `--zrcp`, `--mcp`, `--stopped`, `--break-at`, `--headless`, `--scenario` and more | For programmers: see the developer guide's [Options for programmers](DEV-GUIDE.md#options-for-programmers) |
 | `--help` | A short summary |
 

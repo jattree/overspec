@@ -34,11 +34,11 @@ Get it from the [Releases page](https://github.com/jattree/overspec/releases/lat
 | Mac, Apple Silicon (macOS 13 or later) | `overspec-…-macos-arm64.dmg` | Open it and drag OverSpec to Applications. |
 | Mac, Intel (macOS 13 or later) | `overspec-…-macos-x86_64.dmg` | Open it and drag OverSpec to Applications. |
 
-**The newest version is 0.8.20261203.** Every tape can be put on one Spectrum model for a whole run, from the command
-line or from the `.ini` beside a game. In 0.8.20261201 before it, AlpineNext came to the emulated Raspberry Pi, over
-its SPI link to the Next; a game started through NextZXOS became ready much sooner; an SD card image opens like a game;
-and 149 NexClash patches come with OverSpec, each finding your own copy of its game anywhere in your games folder.
-Saved positions from 0.8.20261201 carry over. The [changelog](CHANGELOG.md) has every version.
+**The newest version is 0.8.20261204.** Saved positions from 0.8.20261203 carry over. In 0.8.20261203 before it,
+every tape could be put on one Spectrum model for a whole run, from the command line or from the `.ini` beside a game.
+In 0.8.20261201, AlpineNext came to the emulated Raspberry Pi, over its SPI link to the Next; a game started through
+NextZXOS became ready much sooner; an SD card image opens like a game; and 149 NexClash patches come with OverSpec,
+each finding your own copy of its game anywhere in your games folder. The [changelog](CHANGELOG.md) has every version.
 
 - **Windows:** the setup program and the programs it installs are code signed. SmartScreen can still show a notice
   for a download few people have run yet: choose "More info", then "Run anyway".
