@@ -35,7 +35,7 @@ file.
 | Cheats and game options | Game options in the game's menu |
 | Pixels, upscaling, colour boost | Picture & sound in the game's menu |
 | Boot NextZXOS from your own SD card image | More, Settings, NextZXOS |
-| The Next's Raspberry Pi and WiFi | More, Settings, NextZXOS, Pi and WiFi |
+| AlpineNext (the Next's Raspberry Pi) and WiFi | More, Settings, NextZXOS, Pi and WiFi |
 | Copper, DMA and sprite marks, layers, sound sources | Picture & sound, Developer view (Next games) |
 | The Next's full 640 × 256 picture | Developer view, Picture: whole display |
 | The debugger | F12 in a Spectrum or Next game |
@@ -96,6 +96,7 @@ their own views. Pictures are hidden unless you tick them in Show.
 | Refresh library | Scan your games folder again |
 | Full screen | Switch between full screen and a window |
 | Settings | Settings, the same as Player settings in a game |
+| User guide | This guide, opened in your browser from the copy that came with OverSpec |
 | About OverSpec | The version |
 | Quit OverSpec | Quit |
 
@@ -121,6 +122,10 @@ OverSpec uses its own file browser.
 The arrow keys work the joystick, and Tab or right Alt fires. Shift is Caps Shift
 and Ctrl is Symbol Shift. Controls chooses the joystick: Kempston, Cursor, Sinclair
 1, Sinclair 2 or QAOP. A controller's buttons can be set for each game.
+
+A Next program can read a pad with more buttons than a joystick. Its A, B and C
+are the comma, full stop and slash keys, B being fire, and its Start is the
+backslash. On a controller they are X, A, B and Start.
 
 On the on-screen keyboard (F3) with a controller, A presses the selected key, X and
 Y toggle Caps Shift and Symbol Shift, the shoulder buttons are Space and Enter, and
@@ -157,7 +162,7 @@ Restoring a position, rewinding and resuming all put back the same things:
 | Changes NextZXOS made to its SD card | Yes |
 | Files a Next game started with Fast start writes, such as high scores and settings | No: they stay as the game last wrote them |
 | The Next's clock | Set to this computer's current time |
-| NextPi and WiFi connections | No |
+| AlpineNext and WiFi connections | No |
 
 A Next game started with Fast start keeps its own files in `files/` in your data
 folder; the game's original files are never changed.
@@ -207,7 +212,7 @@ Picture & sound in the game's menu has:
 | Surround | Fit at 4:3, fill the screen, or the game's artwork around it |
 | Display test | A row of 30 marks along the bottom, one lit each second, to check the picture keeps time |
 | Machine model | The Spectrum model a game runs on. Changing it restarts the game |
-| Next machine | Next games: how the game starts, where there is a choice (changing it restarts the game), the [picture rate](#the-picture-rate-and-timing), the [SD card speed](#the-sd-cards-speed) and the [NMI and Drive buttons](#the-nmi-and-drive-buttons) |
+| Next machine | Next games: how the game starts, where there is a choice (changing it restarts the game), the [picture rate](#the-picture-rate-and-timing), the [SD card speed](#the-sd-cards-speed), the [NMI and Drive buttons](#the-nmi-and-drive-buttons) and the [card's files](#the-cards-files) |
 | Recolour game | Spec256 games: paint new colours onto the graphics |
 | Record preview | Record a short clip of the game for its card in the library. Needs FFmpeg with libx264 |
 | Record replay, or Record Next replay; Export replay, Import replay | See [Replays](#replays) |
@@ -230,17 +235,30 @@ the Next. They are listed as one game, and OverSpec asks which to play. **Prefer
 version** in Player settings chooses the one it starts without asking, when that
 version is present. Kinds that Show hides are left out of a game's versions.
 
-A NexClash patch needs your own copy of the release it was made for, beside the
-patch file. To get a patch, open Updates, choose **Download patch + notes**, then
+A NexClash patch holds only the changes to a game, so it needs your own copy of the
+release it was made for. OverSpec looks for that file beside the patch, then
+anywhere in your games folder, under any name, and remembers where it found it.
+With no copy there, Play says which file the patch needs and lets you choose it.
+The patches that come with OverSpec work the same way: each plays once your copy
+of its game is in your games folder.
+
+To get a newer patch, open Updates, choose **Download patch + notes**, then
 **Add to library**: OverSpec finds your matching original and puts the patch beside
 it.
 
 In a patched game, **Game options** has switches marked On and Off that change the
 game as you play, and Setup items that need a restart, so save a position first. A
 patch can include a sentence describing how it changes the way the game plays, or
-saying that it doesn't; Game options shows it under the switches. A patch for a game
-that fills the Next's memory, such as R-Type, has no room for its own start-up menu:
-the game starts without it and says so, and its switches are in Game options.
+saying that it doesn't; Game options shows it under the switches.
+
+A patch for a game that fills the Next's memory, such as Hysteria 1.1, has no room
+to carry its start-up menu inside the game. OverSpec runs the patch's menu by itself
+first, and when you press Enter there it builds the game with what you chose, as the
+patch's loader does on a real Next. Started through NextZXOS, the game goes on a
+card made for that choice the first time you choose it. A game you return to where
+you left it skips the menu and is built as you chose; **Restart game** shows the
+menu again. In a run with no one to ask (`--headless`, a scenario, an agent) and in
+an online game, such a patch is built with nothing chosen.
 
 Some patches show a loading screen while the game is prepared. OverSpec shows it
 for two seconds after you press Enter on the patch's menu, so you can check it
@@ -302,9 +320,12 @@ or 128K snapshot that runs on the Next with the Next's own hardware enabled.
 
 ### NextZXOS from your own card
 
-To boot NextZXOS you need two files of your own, which OverSpec doesn't supply:
+To boot NextZXOS you need two files, which OverSpec doesn't supply:
 
-- **The Next's FPGA boot ROM:** a file of exactly 8,192 bytes.
+- **The Next's FPGA boot ROM.** Its official source is the ZX Next FPGA core: download
+  [bootrom.vhd](https://gitlab.com/SpectrumNext/ZX_Spectrum_Next_FPGA/-/raw/master/cores/zxnext/src/rom/bootrom.vhd)
+  and choose that file. OverSpec reads the ROM out of it. An 8,192-byte `.rom` file
+  of the same ROM works too.
 - **A raw SD card image:** a byte-for-byte copy of a whole SD card, usually an
   `.img` file of hundreds of megabytes or more. A folder of the card's files, or a
   ZIP of them, won't work. Make one from your own Next's card with a disk imaging
@@ -322,6 +343,12 @@ Then:
 
 F1 switches between NextZXOS and your library.
 
+Once the boot ROM is chosen, opening an SD card image starts NextZXOS from it: drop
+the image on the window, choose it in Open a file, or name it on the command line
+(`overspec card.img`). OverSpec knows a card image by its partition table and FAT
+file system, whatever the file is called. The card in the settings stays as it was,
+and each card you open keeps its own changes and its own place.
+
 Your card image is never written to. Changes NextZXOS and its programs make to the
 card are kept in `sd/` in your data folder, and saved positions and rewind include
 them (see [What gets restored](#what-gets-restored)).
@@ -330,6 +357,12 @@ them (see [What gets restored](#what-gets-restored)).
 NextZXOS, as on the machine. It needs the NextZXOS 26.11a card image with its
 matching boot ROM, and Python 3 and mtools on this computer. It works on Linux and
 on a Mac.
+
+The first time, OverSpec makes a card for the game and then runs NextZXOS at full
+speed to the moment the game itself begins ("Starting through NextZXOS"), so you
+arrive at the game's first screen, as on the machine. That start is kept: the next
+time you play the game it begins there at once. With WiFi on, or with something
+plugged into one of the Next's serial ports, NextZXOS is started in full each time.
 
 ### The NMI and Drive buttons
 
@@ -352,9 +385,13 @@ choose these, and OverSpec follows.
 
 The picture rate is the emulated machine's own frame rate, so changing it changes
 what the program sees: a game that times itself by frames runs nearly a fifth
-faster at 60 Hz than at 50 Hz, music included. At 60 Hz the Next draws shorter frames and
-runs at about 59 frames a second; that is the real machine's timing, not OverSpec
-falling behind. The Pentagon's timing is always 50 Hz.
+faster at 60 Hz than at 50 Hz, music included. The Pentagon's timing is always 50 Hz.
+
+The Next's processor runs at 3.5 MHz, an eighth of its 28 MHz clock, where a 128K's
+runs at 3.5469 MHz. So on the 128K and +3's timing the Next shows 49.4 frames a
+second at 50 Hz and 58.2 at 60 Hz (50.1 and 59.2 on the 48K's timing). Its sound
+chips run at 1.75 MHz, so the same music plays about 23 cents lower than on a 128K.
+That is the Next's own timing, not OverSpec falling behind.
 
 You can change the rate yourself, as the 50/60 Hz key of a real Next does: in the
 game's menu, Picture & sound, Next machine, Picture rate. Your choice lasts until
@@ -366,6 +403,41 @@ or while a replay is being recorded.
 The Next's clock uses this computer's local time, set when a Next program starts or
 a saved position is restored. A program can't set it. There is no clock in an
 online game.
+
+### Putting files on NextZXOS's card
+
+While NextZXOS is running you can put files from this computer on its SD card:
+
+1. Drop a file or a folder on OverSpec's window and choose **Copy to the card**.
+2. In the NextZXOS Browser press **M** (reMount), then **Y**. The files are then in `HOME` on the card. Typing
+   `REMOUNT` in NextBASIC, or starting NextZXOS again, does the same.
+
+To choose the card folder, or to copy files the other way, use [the card's files](#the-cards-files).
+
+OverSpec copies at that moment and not before, because NextZXOS remembers parts of the card while it runs and
+would overwrite a change made behind its back. Until then nothing on the card changes, and a file you rebuild in
+the meantime is copied as it is at the reMount. A file already on the card with the same name is replaced. Your
+card image itself is never altered: like everything NextZXOS writes, the files go in OverSpec's private copy of the
+changes, which holds about 30 MB.
+
+### The card's files
+
+**Card files**, on the Next machine page (the game's menu, Picture & sound, Next machine), shows the folders and
+files of the card NextZXOS is running from. It opens on `HOME`.
+
+| To | Do this |
+|---|---|
+| Open a folder | Choose it. **Up**, or Backspace, goes back |
+| Copy a file to this computer | Choose it. It goes in `from-card` in your data folder; press **O** to open that folder |
+| Put a file or a folder on the card | Drop it on the page, or choose **Add a file** or **Add a folder**. It goes in the card folder being shown |
+| Make a folder on the card | Choose **New folder**, type its name and press Enter |
+
+What you put on the card, and a new folder, wait as dropped files do: the page says how many are waiting, and they
+go on at the next reMount (**M**, then **Y**, in the NextZXOS Browser). The page then shows them. A new folder goes
+inside a folder the card already has, not at the card's top level.
+
+The page shows the card as it stands on this computer. A file NextZXOS has only just written may not be there
+until NextZXOS has finished with it.
 
 ### The SD card's speed
 
@@ -408,26 +480,42 @@ silent in an online game. With WiFi on, NextZXOS boots in full each time.
 
 ### The Raspberry Pi
 
-Some Spectrum Next machines have a Raspberry Pi Zero running NextPi, which some
-programs use for music and other work. OverSpec can run the real NextPi behind its
-Next, using QEMU.
+Spectrum Next machines with a Raspberry Pi Zero run AlpineNext on it, which Next
+programs use for music, file transfers and other work. OverSpec can run the real
+AlpineNext behind its Next, using QEMU.
 
-You need QEMU (`qemu-system-arm`) installed, and a folder with NextPi's kernel,
-device tree and card image, which OverSpec doesn't supply:
+You need QEMU installed (`qemu-system-arm` and `qemu-img`), and AlpineNext's card
+image, which OverSpec doesn't supply:
 
-```
-NextPi/
-  kernel.img        NextPi's kernel
-  something.dtb     its device tree (any name ending .dtb)
-  nextpi.qcow2      its card image (.qcow2 or .img)
-```
+1. Download AlpineNext (about 780 MB) from the official
+   [System/Next download page](https://www.specnext.com/latestdistro/).
+2. Decompress the `.xz` file (7-Zip on Windows, `xz -d` on Linux or a Mac), and put
+   the `.img` file it gives in a folder of its own.
 
-Open More, Settings, NextZXOS, Pi and WiFi, set **Behind the Next** to NextPi, run
-by QEMU, and choose the folder in **NextPi folder**. NextPi starts with the first
-Next program you play, takes about a minute from cold, and stops when you quit
-OverSpec. **Start NextPi now** and **Stop NextPi** are on the same page, which
-shows when NextPi is ready. NextPi's card image is never changed. The Next hears
-NextPi's sound when the Next program turns it on.
+OverSpec reads AlpineNext's kernel and device tree from the card image itself. An
+older NextPi card image works the same way.
+
+Open More, Settings, NextZXOS, Pi and WiFi, set **Behind the Next** to AlpineNext,
+run by QEMU, and choose the folder in **AlpineNext folder**. AlpineNext starts with
+the first Next program you play, takes about a minute from cold, and stops when you
+quit OverSpec. **Start the Pi now** and **Stop the Pi** are on the same page, which
+shows when it is ready. The card image is never changed. The Next hears the Pi's
+sound when the Next program turns it on.
+
+AlpineNext's SPI link to the Next works too, once a Next program turns it on (NextREG
+$A0 bit 1). AlpineNext's `nextspi` tool reads and writes the Next's memory, NextREGs
+and CPU registers as on a real Next. Large transfers run at about the real Next's
+speed, about 170 KB a second at its usual 2 MHz clock; small ones are slower, about
+400 a second.
+
+**Pi speed** sets how fast the Pi is. **Fast**, the default, is for playing: the Pi
+runs as fast as your computer can run it, so games that use it run as well as on a
+real Next or better. **Real Next** is for making and testing programs that use the
+Pi: the Next sees a Pi as fast as a real one, even when that means the game runs
+slower than real time on your computer. Changing it restarts the Pi.
+
+AlpineNext's WiFi services and its web debugger aren't available under QEMU, because
+the emulated Pi's only network connection is its link to OverSpec.
 
 ### The Developer view
 
@@ -454,7 +542,7 @@ sound. Nothing in it changes the game or what is saved.
 | New games don't appear | More, Refresh library |
 | A game continues where you left it, and you wanted a fresh start | Restart game in the game's menu |
 | The controls don't work | Check the joystick choice in Controls (F4), and the game's own control menu: many games ask which joystick or keys to use |
-| A NexClash patch can't find its original | The patch needs your own copy of the exact release it was made for, in the same folder as the patch |
+| A NexClash patch says it needs your copy of the game | It needs the exact release it was made for: Play names the file and its length. Put it anywhere in your games folder and choose More, Refresh library, or choose the file when asked. Another release of the same game won't do |
 | Online play refuses the game | Both players need the same game file and the same version of OverSpec, and a Next game must use Fast start |
 | A Next program stops or misbehaves with Fast start | It may need NextZXOS: set up [your own card](#nextzxos-from-your-own-card) and choose Start: NextZXOS in Picture & sound, Next machine |
 | The games folder you chose is refused | Choose the folder your games are in, not a whole drive or your home folder |
@@ -535,7 +623,7 @@ OverSpec runs on its own. A few features need other software on your computer:
 | The system's file dialogs | zenity or kdialog | Linux (Windows and macOS have their own) |
 | Record preview | FFmpeg with libx264 | All |
 | Prepare games on Play (NextZXOS) | Python 3 and mtools | Linux and Mac |
-| NextPi behind the Next | QEMU (`qemu-system-arm`) | Wherever QEMU is installed |
+| AlpineNext behind the Next | QEMU (`qemu-system-arm` and `qemu-img`) | Wherever QEMU is installed |
 
 ## Your files, updates and reports
 
@@ -547,8 +635,8 @@ Your saves, settings and pictures are kept in your data folder:
 On any system, `$XDG_DATA_HOME/overspec` is used instead when `XDG_DATA_HOME` is set.
 
 Saved positions are in `saves/`, files a Next game writes in `files/`, NextZXOS's
-card changes in `sd/`, saved pictures in `pictures/` and recorded replays in
-`replays/`.
+card changes in `sd/`, files copied off NextZXOS's card in `from-card/`, saved
+pictures in `pictures/` and recorded replays in `replays/`.
 
 To use another folder, open Player settings, Storage, browse to it and choose
 **Use for saves and settings**. OverSpec uses it from the next start and doesn't

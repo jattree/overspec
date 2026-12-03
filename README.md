@@ -34,14 +34,13 @@ Get it from the [Releases page](https://github.com/jattree/overspec/releases/lat
 | Mac, Apple Silicon (macOS 13 or later) | `overspec-…-macos-arm64.dmg` | Open it and drag OverSpec to Applications. |
 | Mac, Intel (macOS 13 or later) | `overspec-…-macos-x86_64.dmg` | Open it and drag OverSpec to Applications. |
 
-**The newest version is 0.8.20261129.** The Spectrum Next becomes the machine real Nexts run today, core 3.03.03
-with its blitter, and can be the Kickstarter 3's 4 MB board. Its timing was measured on a real Next, and the link to
-its Raspberry Pi can run at the pace of the Pi Zero inside one. Spectrum games can be recorded as RZX replays, and a
-replay opens and plays like a game. OverSpec can look up the games it cannot name, if you let it. Saved positions from
-0.7.20261122 carry over. The [changelog](CHANGELOG.md) has every version.
+**The newest version is 0.8.20261201.** AlpineNext runs on the emulated Raspberry Pi, over its SPI link to the Next.
+A game started through NextZXOS is ready much sooner, and an SD card image opens like a game. 149 NexClash patches now
+come with OverSpec, and each one finds your own copy of its game anywhere in your games folder. Saved positions from
+0.8.20261129 carry over. The [changelog](CHANGELOG.md) has every version.
 
-- **Windows:** the setup program is not code signed yet, so SmartScreen will warn you. Choose "More info", then
-  "Run anyway".
+- **Windows:** the setup program and the programs it installs are code signed. SmartScreen can still show a notice
+  for a download few people have run yet: choose "More info", then "Run anyway".
 - **Mac:** the app is signed and notarised by Apple, so it opens like any other.
 - **Already have it?** From 0.6.20261118 on Windows, and 0.6.20261116 on Linux and Mac, OverSpec offers new versions
   by itself. On Windows, 0.6.20261117 and older could not make a secure connection once installed, so they never
@@ -104,8 +103,9 @@ where, and lets you change it.
 ## Games in the box
 
 OverSpec comes with something to play for every kind of display it supports, each in its own folder with a picture:
-Timex, multicolour, ULAplus, ZX-Uno and Radastan, Gigascreen, SPECTRA, Spec256 games in 256 colours, and NexClash
-`.nxc` patches. A patch is not a game: it needs your own copy of the game it changes.
+Timex, multicolour, ULAplus, ZX-Uno and Radastan, Gigascreen, SPECTRA, Spec256 games in 256 colours, and 149 NexClash
+`.nxc` patches. A patch is not a game: it needs your own copy of the game it changes, which OverSpec finds anywhere in
+your games folder, under any name.
 
 They are optional. The Windows setup program has a tick box for each folder, and on Linux `install.sh --no-games`
 leaves them out. `games/CREDITS.txt` in the package lists every title, whose it is and what is recorded about passing

@@ -30,11 +30,14 @@ overspec game.nex --stopped
 ```
 
 The debugger window opens showing your source, with the program counter on the first instruction. Press S to step
-one instruction, N to step over a call, F5 to run, and F12 to close the debugger and let the program run.
+to the next line of your source, N to do the same without stopping in the calls that line makes, F5 to run, and F12
+to close the debugger and let the program run. Tab switches to the disassembly, where S and N step single
+instructions.
 
 OverSpec finds the source map by name: `game.sld` beside `game.nex`. Keep your source files where the source map
 says they are. Without a source map, `game.sym` or `game.map` beside the program (sjasmplus `--sym`, or a z88dk map
-file) gives the debugger your labels.
+file) gives the debugger your labels. For a C program, z88dk's map also carries the source lines and the
+variables: see [C programs](#c-programs).
 
 `--break-at ADDRESS` sets a breakpoint before anything runs and lets the program run until it reaches it. The
 address is a number, `$8000`, or one of your labels, such as `--break-at main`. With `--stopped` or `--break-at` the
@@ -57,15 +60,16 @@ and line numbers where it has them.
 | Key | Action |
 |---|---|
 | F5 or C | Run until a breakpoint |
-| S or Space | Step one instruction |
-| N | Step over a CALL, RST, DJNZ, a repeating block instruction such as LDIR, or HALT |
+| S or Space | Step one instruction; in the source view, step to the next source line |
+| N | Step over a CALL, RST, DJNZ, a repeating block instruction such as LDIR, or HALT; in the source view, step to the next source line without stopping in the calls the line makes |
 | O | Step out of the current routine |
 | P | Stop |
 | B, or click the margin | Toggle a breakpoint on the selected line |
 | I | Add or remove an I/O watch (below) |
 | Up, Down, Page Up, Page Down | Move the selected line |
 | Tab | Switch between source and disassembly |
-| M | Point the memory view at HL, SP, IX, DE or PC in turn |
+| M | Point the memory view at HL, SP, IX, DE or PC in turn; for a C program, its variables come after PC |
+| R | Show another machine in the debugger (below), or this one again |
 | F12 or Escape | Close the debugger |
 
 A breakpoint set in the disassembly applies only to the memory page that was mapped at that address when you set
@@ -74,6 +78,83 @@ that line was assembled to, each in its own page. In the Next's ROM a breakpoint
 
 If you close the debugger while breakpoints or watches are set, the game runs on and the debugger opens again when
 one is hit. If the game was paused when you opened the debugger, it is paused again when you close it.
+
+### Stepping by source lines
+
+While the code view shows source, S and N step by line: the program runs until it reaches a different source line.
+A line made of several instructions (a macro, or a line of C) is one step. Code without source, such as a ROM
+routine or a library, is run through, so a call into it has returned before the step ends. A loop that is a
+single line goes round once per step. A breakpoint, a watch or a break instruction on the way stops the step
+there.
+
+S follows a call into a routine that has source. N runs the calls a line makes to their return first; `RST $08`
+is treated as an esxDOS call, which returns past the byte after it. Press Tab for the disassembly to step single
+instructions.
+
+A step over (N, or the `step` tool's `over`) ends when the call returns, and that is also true of a routine that
+leaves a value on the stack for its caller, as some compiler helpers do. If the routine calls itself, the step
+runs on to the outer call's return.
+
+### C programs
+
+Build with z88dk's debug information and a map file, with either of its compilers:
+
+```
+zcc +zxn -clib=sdcc_iy -debug -m main.c -o game -create-app -subtype=nex
+overspec game.nex --break-at _main
+```
+
+`game.map` beside `game.nex` is read like a source map. It gives the debugger:
+
+- **The C source.** The code view shows your `.c` files, with the program counter's line marked. Keep the files
+  where they were compiled, or beside the map.
+- **Breakpoints on lines**, such as `main.c:27`, set with B or the `breakpoint` tool.
+- **Steps by line.** S goes to the next C line and into your own functions; N stays in the current function. A
+  step that leaves a function stops in the middle of the line that called it, where the call returns.
+- **Variables.** Press M until the memory view shows them: the variables of the function the program is in, then
+  the program's globals and each file's statics. Each has its value, its C type and where it is. Structs, arrays,
+  pointers and strings are shown as C writes them: `where = {x = 9, y = 110 'n'}`, `table = {1, 2, 3, 4}`,
+  `text = $8E52 "hello"`.
+
+A local variable is found from its function's frame, which a function built with `-debug` sets up as it starts
+(in IX or IY with zsdcc, in memory with sccz80). On a function's first line the frame is not set up yet, and
+OverSpec works out where it will be, so the arguments already read correctly. A variable the compiler keeps in
+registers is shown from those registers; it is only right while the function is using it. A variable the compiler
+removed is listed as kept nowhere.
+
+Line numbers come from the map, which records where each line's code begins. Where two lines begin at the same
+address, the later one is shown, because the earlier one made no code of its own. Code in banked sections that
+share an address range with other banked code is not matched to lines.
+
+### Another machine in the debugger
+
+The same window can debug a machine somewhere else that serves DeZog's protocol: a real Next running the dezogif
+stub over its WiFi, another OverSpec started with `--debugger PORT`, or another emulator.
+
+1. On a real Next, load the stub and press the NMI button, so that the stub is listening.
+2. Open the program you are working on in OverSpec and press F12, then **R**.
+3. Type the machine's address as `HOST:PORT` (`192.168.1.20:11000`, or `localhost:11000`) and press Enter.
+
+The window then shows that machine: its code, registers, memory pages, stack and memory, read over the link and
+kept until it runs. Where the picture was, a panel names the machine. The source map and symbols loaded for the
+program open in OverSpec are used for it, so the code view shows your source and breakpoints can be set on source
+lines.
+
+| Key | For the other machine |
+|---|---|
+| F5, S, N, O, P | Run, step, step over, step out and stop, as for OverSpec's own: S and N go by source line in the source view |
+| M | The memory view, and a C program's variables as the other machine has them |
+| B, or click the margin | Toggle a breakpoint (32 at most, by address) |
+| L | Load the program open in OverSpec onto it: a `.nex`'s banks, memory map, SP and PC |
+| D | Detach: let it go |
+| R | Show OverSpec's own machine again; R once more returns to the other, still attached |
+
+A real Next's stub starts with no program's registers, so press **L** first: that puts your program on the Next
+with its start address and stack, ready to run or step. OverSpec's own machine stays stopped where it was while
+you look at the other, so the same program can be stepped on both and compared. I/O watches, the picture and the
+sound are OverSpec's own machine's only. What a stub can and cannot do (breakpoints in RAM only, steps that do not
+stop in ROM) is under [Looking into another machine](#looking-into-another-machine), where the agent's `remote`
+tool for the same machine is described.
 
 ### I/O watches
 
@@ -305,10 +386,14 @@ step is malformed.
 `--data-dir` is required with `--headless`, so a test run never touches your settings, and it leaves out your games
 and the bundled ones. `--headless` and `--scenario` work only on the command line.
 
+A game returns to where it was last left, from the resume point in the data folder's `saves`, in a run with no
+display too. A test or a measurement that uses a data folder again should give `--cold`: every game of the run then
+starts from its beginning, and resume points are neither read nor written.
+
 ### Other test tools
 
 - `--record-rzx FILE` with `--headless` and a scenario records what the scenario plays as an RZX replay (Spectrum
-  games only).
+  games only). `--record-next-replay FILE` does the same for a Next game, as a Next replay.
 - `--control tcp:PORT` lets a test harness save and restore the machine while it runs. Send `save NAME`,
   `load NAME`, `pause` or `resume` as lines of text; each is answered `ok`, or `error` and the reason, between two
   frames. Saves go in the data folder's `states/`.
@@ -340,6 +425,46 @@ For Next programs:
 For Spectrum programs, `--record-rzx FILE` records an RZX replay of the game named on the command line, from its
 start until OverSpec exits; useful for reproducing a bug.
 
+For Next programs, `--record-next-replay FILE` records a Next replay of the game named on the command line, a `.nex`
+or a `.nxc` patch, from its first frame until OverSpec exits, with a window or without a display:
+
+- The game starts directly for that run, whatever the player's setting, because a replay of a start through
+  NextZXOS is limited to 30 seconds and tied to this computer's card. The game's saved start setting and resume
+  point are left alone.
+- A patch whose build carries its menu has the menu in the replay. A patch whose menu runs by itself is recorded
+  from the game's own start, built as chosen.
+- A restart, or a saved position taken up, starts the recording again from there, so the replay always ends where
+  the run did. A rewind takes the recording back with it.
+- As OverSpec exits it writes `FILE.part`, plays it back in `overspec-next-preview` to compare every frame's
+  picture, sound and machine state, and renames it to `FILE`. With a window, the window closes first. The check
+  takes about a fifth of the time played.
+- Exit status 0 means `FILE` holds the checked replay; standard error says `Next replay written: FILE, N frames`.
+  Status 1 means none was written, and standard error says why (`no Next replay written: ...`): under two seconds
+  played, the game never started, or the playback differed. An earlier `FILE` is then left as it was, and a replay
+  that failed its check is kept as `FILE.failed`.
+
+The limits are a Next replay's: 60 minutes, at least 100 frames, and an even number of frames (an odd last frame
+is dropped). `overspec-next-preview FILE --verify` checks a replay again at any time.
+
+`overspec-next-preview FILE --render SOUND.wav` renders a replay for a video, once through and as fast as it goes:
+
+```
+overspec-next-preview game.rzx --render game.wav --render-times game.times |
+  ffmpeg -f rawvideo -pix_fmt rgba -s 640x512 -framerate 875000/17727 -i - -i game.wav out.mkv
+```
+
+- Every frame's whole display goes to standard output: 640 by 512 pixels of R, G, B, A bytes, the machine's 256
+  rows each written twice, the same picture as a `screenshot` with `native`.
+- The sound those frames made goes to `SOUND.wav`, stereo at 44,100 Hz. It is the mix `--sound-export` writes, and
+  each frame's samples follow the frame before's, so the pictures and the sound keep step exactly.
+- `--render-times FILE` lists each frame's number, the sample it begins at and its length in T states at 3.5 MHz.
+  A frame of 70,908 T states lasts 893.44 samples (49.36 frames a second, the rate above); a program that changes
+  the machine's timing changes that, as a patched 48K game does when its menu hands over to the game (69,888 T
+  states, 50.08 frames a second). Use the list where the rate changes within a replay.
+- Each frame is checked against the recording as it is rendered. Standard error ends with a line such as
+  `rendered: frames=152 width=640 height=512 pixels=rgba samples=135803 rate=44100 t_states=10778016 clock=3500000`;
+  the exit status is 1 if the replay differed or a file could not be written.
+
 ## Next cores, boards and patches
 
 **Cores.** The Next follows core 3.03.03 by default, as supplied with System/Next 26.11. `--next-core 3.02.05`
@@ -349,6 +474,55 @@ position keeps the core it was saved with.
 **The 4 MB board.** `--next-board 5` emulates the issue 5 board of the Kickstarter 3 machines. A program reaches the
 second 2 MB through the blitter's physical addresses, and NextZXOS through its configuration mode's memory window.
 NextREG $0F reads 3 on this board. Replays can't be recorded on it, and online games use the 2 MB board.
+
+**A patch's menu answered on the command line.** `--patch-options LIST` builds the `.nxc` named on the command
+line with the menu's choices already made, and starts the game with no menu:
+
+```
+overspec --patch-options "Enhanced colours,Smooth scrolling" game.nxc
+```
+
+- LIST is names between commas, in any case. A line's name switches the line on; `NAME=STATE` puts it in the state
+  of that name or number (`Language=English`); a state's own name is enough where only one line has it.
+- LIST can instead be one digit for each line of the menu, in the menu's order: 0 is off, a trainer or a toggle
+  is on at 1, a set line has its sets from 1, and the fix line is always 1.
+- Lines not named stay off, trainers too. An empty LIST builds the game with nothing chosen.
+- The lines are set in the order given, as the menu's keys would set them, and the patch's rules apply after
+  each: a line that another needs comes on with it. Naming the fix line (often `Original colours`) changes
+  nothing, since it is always on.
+- Standard error says what is switched on: `OverSpec: patch options: Smooth scrolling=On, Centred view=On`, or
+  `patch options: none`.
+- A name the menu does not have, a state the line does not have, lines the rules do not allow together, or a
+  file that is not a patch ends OverSpec with status 1 before any window opens, and standard error says why
+  (`OverSpec: --patch-options: ...`).
+- For that run the game starts directly and from its beginning, as with `--record-next-replay`; the saved start
+  setting, resume point and the choice kept from the menu are left alone. It works with a window, with
+  `--headless`, and for a patch a scenario loads, where the list fits that patch's menu.
+
+**Files on NextZXOS's SD card.** A build can go straight onto the card NextZXOS boots from, and come back off it:
+
+```
+overspec --card-add build/game.nex --card-add assets --card-folder /HOME/dev card.img
+```
+
+- `--card-add PATH` (as many as you like) names a file or a folder, which goes with everything in it.
+  `--card-folder FOLDER` is the card folder they go in, `/HOME` unless given; it must already be on the card.
+  They are copied as NextZXOS boots, before it reads the card.
+- While NextZXOS runs, the MCP tool `card` does the same and more: `put` (a `path` on this computer, a `card`
+  folder), `mkdir` (a new folder's whole `card` path, made at the same moment), `list` (a `card` folder), `get` (a
+  `card` file copied to `path`) and `status`. Dropping a file on the
+  window offers the same copy.
+- A `put` waits until the card is next reset, which NextZXOS does when it boots and when it mounts its cards
+  again: **M** then **Y** in the Browser, or `REMOUNT`. NextZXOS has closed its files and forgotten its view of
+  the card at that moment, so the change cannot be overwritten from stale data. The file is read from your
+  computer then, so the latest build is what lands. Standard error and `status` say what went on:
+  `OverSpec: On the card in /HOME: 3 files`.
+- Each `put` goes on whole or not at all. FAT16 and FAT32 cards are supported, with long names; a file of the
+  same name is replaced. One file can be up to 24 MB, and the private journal that holds every change to the card
+  takes about 30 MB in all. The card image is never written.
+- `get` and `list` read the card as it stands, without what NextZXOS has not yet written to it.
+- Nothing is copied during online play or while a replay is being recorded; what is waiting goes on at the
+  first reset after.
 
 **NexClash patch loading screens.** A patch can name a loading screen: the game's own, from the tape, or one the
 patch carries. A `.tap` and a `.tzx` of the same tape hold the screen at different offsets, so a patch that
@@ -403,11 +577,24 @@ Control messages are sent in place of a length. All numbers are little-endian.
 | `$8005` | 4 bytes, ignored | `$8005` and the Next's time in microseconds (8 bytes), at once |
 | `$8003` | Sample count, 1 to 1024 (4 bytes), then the samples | `$8003` and the number of samples waiting to be played |
 | `$8004` | Sample rate in Hz (4 bytes) | `$8004` and the rate in force |
+| `$8007` | Byte count, 0 to 4096 (4 bytes), then that many bytes | None: the bytes are skipped. Use it to pad what you send |
+| `$8008` | 4 bytes, ignored | None. OverSpec stops waiting for your next message; a Pi held to its own time (below) runs in real time until it sends another |
 
 A `$8002` or `$8006` wait is at most 10 seconds, after any `--pi-speed` multiplier; send a longer one in parts. After
 each reply, OverSpec briefly waits for the next message, so a program that sends its next message at once stays in
 step with the Next's clock. `$8005` gives the Next's time, which counts forward only, so the program can keep time by the emulated
 machine rather than by this computer's clock.
+
+With `--pi-spi connect:HOST:PORT`, OverSpec connects to a program that is listening, rather than listening itself,
+and treats it as a Pi with a clock of its own, such as the one QEMU runs. While it is connected, the Next runs in step
+with real time, each frame spread over its own length, so a message is acted on as soon as it arrives. A reply is
+held back until real time reaches the end of a long transaction, and OverSpec does not wait for the next message.
+
+With `--pi-speed` as well, a Pi that OverSpec connects to is held to its own time instead. It reports its time with
+`$8002`, and after each reply the Next waits for its next message, for up to a quarter of a second of real time, so
+the Next goes on only as far as the Pi's time has. `$8008` lets the Next run in real time until the Pi's next
+message. [AlpineNext at a real Pi's speed](#alpinenext-at-a-real-pis-speed) describes how OverSpec uses this for
+the Pi it runs.
 
 ### Pi sound
 
@@ -416,17 +603,64 @@ rate set with `$8004` (44,100 Hz unless set). Send a little ahead of time and pa
 program decides whether the Pi's sound is heard, with NextREG $A2 (the Pi's I2S input). The Next's own sound is not
 sent to the Pi.
 
-The Next's NextPi software, running in QEMU with its serial port listening, can also connect:
+The Pi's own system, AlpineNext (or NextPi on older cards), can stand behind the Next as well. The user guide's
+[The Raspberry Pi](USER-GUIDE.md#the-raspberry-pi) covers the usual way: choose its card image in the settings,
+and OverSpec starts it in QEMU and sets up its sound and its SPI link. To run QEMU yourself instead, with the Pi's
+serial ports listening on 5555 and 5556 and its SPI link forwarded to 5557:
 
 ```
-overspec --uart-pi connect:127.0.0.1:5555 --pi-sound connect:127.0.0.1:5556 --nextpi-sound
+overspec --uart-pi connect:127.0.0.1:5555 --pi-sound connect:127.0.0.1:5556 --pi-spi connect:127.0.0.1:5557 --nextpi-sound
 ```
 
-`--pi-sound` takes NextPi's sound stream from a second port: each piece of sound is the letters `MZPI`, a WAV header
-and the samples.
-`--nextpi-sound` makes OverSpec send NextPi one setup command each time the serial connection reaches its `SUP>`
-prompt, so that NextPi writes its sound to that port; nothing on NextPi's card is changed. OverSpec does not start
-QEMU or supply NextPi.
+QEMU's side of the SPI link is a USB network adapter on QEMU's user network, closed to everything but the one port
+the Pi connects to, 10.0.2.100:5557:
+`-netdev user,id=pispi,restrict=on,guestfwd=tcp:10.0.2.100:5557-tcp:127.0.0.1:5557,,server=on,,wait=off,,nodelay=on -device usb-net,netdev=pispi`.
+Give the serial ports `nodelay=on` as well (`-serial tcp:127.0.0.1:5555,server=on,wait=off,nodelay=on`): without
+it, QEMU holds back the second TCP segment of a message until the first is acknowledged, which takes 40 ms. The
+kernel command line needs `dwc_otg.fiq_enable=0 dwc_otg.fiq_fsm_enable=0 dwc_otg.nak_holdoff=0`: the Pi's USB
+driver hangs at the first device on QEMU's USB controller when it uses the FIQ, as it does on a real Pi.
+
+`--pi-sound` takes the Pi's sound stream from the second port: each piece of sound is the letters `MZPI`, a WAV
+header and the samples. `--nextpi-sound` makes OverSpec send the Pi a setup command each time the serial connection
+reaches its `SUP>` prompt (AlpineNext and NextPi both show it). It sends the sound to that port, and starts a small
+program of OverSpec's, `pi-guest/overspec-spi.c`, that serves `/dev/spidev0.0` through CUSE (character devices in user space) and passes each SPI
+message to the `--pi-spi` link over the USB network adapter, using the protocol above: each chip-select period is
+one transaction. It puts the adapter in its RNDIS configuration and pads each message with `$8007` to whole TCP
+segments, because QEMU's USB controller passes on a transfer of 1536 bytes or less 64 bytes at a time, a quarter of
+a millisecond apart, and only full RNDIS frames are longer than that. AlpineNext's own tools, `nextspi` and `nextspi.py`, then reach the Next unchanged. Nothing on the card
+is changed. When the setup is done, OverSpec prints `UART Pi: set up; the Next has the line`. What the Next sends
+during the setup waits for it; what it sends before the line to the Pi is up is lost, as over a wire with nothing
+at the other end. Started this way, OverSpec neither starts QEMU nor supplies the Pi's system.
+
+The helper is C, built for the Pi Zero (ARMv6, static) by `pi-guest/build.sh` into `desktop/pi_spi_helper.h`, which
+OverSpec carries, so building OverSpec needs no ARM compiler. Rebuilding the helper needs Docker able to run ARM
+containers. `review-tools/check_fixes.sh` runs the helper on this computer against a stand-in for the link, and
+fails when the header was built from an older source.
+
+The helper serves an SPI message in one CUSE request: it reads the transfer list and the bytes to send straight out
+of the calling program's memory (`process_vm_readv`) and writes the answer back the same way, where the kernel's way
+takes three requests, and it sends a change of clock in the same write as the transfer. It makes one connection and
+keeps it: QEMU's forwarded port is a single stream to OverSpec for every connection the Pi makes to it, and hands
+what OverSpec sends to whichever of those connections it finds first, so a connection closed and made again can lose
+its answers to the old one. QEMU also accepts the Pi's connection whether or not OverSpec is connected, and drops what
+the Pi sends meanwhile. So the helper uses the connection only once OverSpec has answered a `$8005` on it, within a
+second, and asks again after an answer that has not come in 20 seconds. Until then programs on the Pi get zeros, as
+with no Next, and the helper asks again a second later. While an answer is late it sends a segment of `$8007`
+padding every 20 ms: QEMU's user network can hold back what OverSpec sent until the Pi sends something more, and
+without the padding an answer after a three-segment one waited 20 seconds. Even so, each transaction
+costs the emulated Pi about 2 ms besides its bytes, most of it in QEMU's Pi Zero switching between processes and in
+its USB network, where a real Pi's costs about 0.1 ms. Small transfers run at about 400 a second; 4 KB transfers at
+about 170 KB a second at 2 MHz, about a real Next's rate, or 450 KB a second at 10 MHz.
+
+When OverSpec starts QEMU itself, it reads the kernel (and AlpineNext's initramfs and `cmdline.txt`) and
+`bcm2708-rpi-zero.dtb` from the card image's first partition into `pi/` in the data folder. The device tree gets
+two changes in place, each keeping its length: the second serial port (`uart1`, the mini UART) is switched on, for
+the sound, and the power manager (`brcm,bcm2835-pm`) is renamed so no driver takes it, as QEMU does not model it
+and AlpineNext's kernel stops when it probes it. AlpineNext's command line gets `8250.nr_uarts=1`, without which
+its kernel makes no port for the mini UART. QEMU takes an SD card only in 512 KB steps, so an image of another size
+is reached through `pi/card.qcow2`, a thin overlay made with `qemu-img`; QEMU runs with `-snapshot`, and the card
+image is only ever read. Its serial ports listen on 11555 and 11556 and its forwarded SPI port on 11557, all on
+this computer only, unless `--pi-spi` is given, in which case the SPI link is left out.
 
 ### Measured Pi Zero timing
 
@@ -460,6 +694,35 @@ A complete invocation:
 overspec game.nex --pi-spi tcp:11400 --pi-speed real
 ```
 
+### AlpineNext at a real Pi's speed
+
+**Pi speed** on the Pi and WiFi page has two settings for the Pi that OverSpec runs in QEMU. **Fast**, the default,
+runs the Pi as fast as QEMU goes and keeps the Next to real time. Each transaction costs the emulated Pi about 2 ms,
+but its computing runs at your computer's speed, so a Next program that has the Pi do heavy work runs as well as on
+a real Next or better. **Real Next** gives the Next a Pi of a real one's speed, whatever your computer's:
+
+- QEMU runs with `-icount shift=1`, so the Pi's clock counts its instructions, 2 nanoseconds each, the same on any
+  computer. A Pi Zero's ARM1176 at 700 MHz takes about that, one instruction with another.
+- The helper runs with `--timed`. It measures the program's time between transfers on that clock, less the 55
+  microseconds each CUSE request costs the emulated Pi, which a real Pi's spidev does not. It sends that time with
+  `$8002` in the same write as the transfer, and every 2 ms while the program computes. After 50 ms with no request
+  it sends `$8008`: AlpineNext's tape keys service reads the Next's status ten times a second, and between its reads
+  the Next runs in real time.
+- The link costs what `--pi-speed real` gives: 10 MHz at most, 104 microseconds a transfer, 13 periods a byte. The
+  Pi's time is taken as it is reported.
+- After each reply the Next waits for the Pi's next message.
+
+So the Next sees the Pi's time and not QEMU's. When QEMU runs slower than a real Pi, the Next runs slower than real
+time, and its sound with it. Under `-icount`, QEMU takes about 100 microseconds of your computer's time for each
+access to an emulated device's registers, and the USB network the link runs over makes many, so a program that
+talks to the Next all the time runs much slower than real time: the GTA port ran about 7 times slower on a 2024
+laptop, while the Next saw it at the pace the Pi's clock gave. Changing the speed restarts the Pi. `--pi-speed` on
+the command line selects Real Next too, with its own figures if you give numbers.
+
+Not modelled yet: the Pi's own clock also counts the time each transaction spends in QEMU and OverSpec, about 1 ms,
+where a real Pi's spidev returns after 0.1 ms; and the Pi's serial line and sound run in real time, not in step with
+the Next. The 2 ns figure is a first estimate, to be measured against a Pi Zero in a Next.
+
 ## MCP server
 
 With `--mcp`, OverSpec is an MCP server that an AI agent drives over standard input and output. For Claude Code:
@@ -477,9 +740,80 @@ breakpoints such as `b[score] > 10 && a != 0`, the call stack, the source around
 watches on ports, NextREGs and sound chip registers. The F12 window and the agent see each other's breakpoints and
 watches.
 
+`step` with `line: 1` steps to the next source line, and with `over: 1` as well it does not stop in the calls
+that line makes. `variables` lists a C program's variables as the F12 window does: those of the current function,
+with `all: 1` the globals too, or with `name` a single variable. See [C programs](#c-programs).
+
 The `sound` tool reports a Next's sound state: what the three sound chips, the DACs and the beeper hold, with each
 channel's tone as a note; the latest sound writes, each with the instruction and source line that made it; and
 files of the sound, as `--sound-export` writes them.
+
+The `card` tool puts files on the SD card NextZXOS is running from and reads them back: see
+[Next cores, boards and patches](#next-cores-boards-and-patches).
+
+### Looking into another machine
+
+The `remote` tool makes OverSpec the debugger of a machine somewhere else that serves DeZog's protocol: a real
+Next running the dezogif stub over its WiFi (press the Next's NMI button first, so the stub is listening), another
+OverSpec started with `--debugger PORT`, or another emulator's debugger port.
+
+| Action | What it does |
+|---|---|
+| `attach` | Connect to `target`, written `HOST:PORT` with a numeric address or `localhost` (`192.168.1.20:11000`) |
+| `status` | What is attached, the protocol version it speaks, whether it is running, its last stop and how many breakpoints are set |
+| `registers` | The target's registers and its memory slots |
+| `read_memory` | `length` bytes (up to 4,096) from `address`, as the target's processor sees them |
+| `disassemble` | `count` instructions from `address`, or from the target's PC when no address is given |
+| `stack` | The words on the target's stack, and the calls among them: where each returns to and where it was called from |
+| `nextreg` | One Next register of the target |
+| `variables` | A C program's variables on the target: the current function's, with `all: 1` the globals too, or the one called `name` |
+| `set_register` | Set `register_name` (`pc`, `sp`, `af`, `bc`, `de`, `hl`, `ix` or `iy`) to `value` |
+| `write_memory` | Write `bytes` (hex, up to 1,024) at `address` |
+| `load` | Put the `.nex` file at `path` on the target: its banks, memory map, SP and PC |
+| `breakpoint` | Set a breakpoint at `address`; with `remove: 1` take it out; with nothing, list them (32 at most) |
+| `continue` | Let the target run, to the address `to` when given; answers where it stopped, or after `seconds` (5 unless given) that it is still running |
+| `step` | Run one instruction; with `line: 1`, run to the next source line |
+| `over` | Run one instruction, a call or a repeating instruction to its end; with `line: 1`, run to the next source line without stopping in calls |
+| `out` | Run to where the current routine returns |
+| `pause` | Stop a target that was let run |
+| `detach` | Let the target go |
+
+Addresses can be symbols from the map loaded in this OverSpec, and source lines and C variables come from that map
+too: load the program's `.sld` or z88dk `.map` with the `symbols` tool, or open the program in this OverSpec. A
+step by lines on a target is made of single-instruction steps, so a long line takes a moment over WiFi; it gives
+up after 4,000 instructions without reaching another line. What is read from a stopped target is kept until
+it runs or is changed, so reading the same place twice costs one request. A target that is slow, silent or sends
+something that is not the protocol is given up on after a few seconds, and the tool says why; OverSpec itself
+never waits on it. What is asked of a target is never done to OverSpec's own machine.
+
+**On a real Next.** The dezogif stub, entered with the NMI button, does not hold the registers of the program it
+interrupted: every register reads 0, and a run would restart the machine from address 0, so it is refused until a
+program has been loaded or `pc` and `sp` have been set. The stub is for a program the debugger starts: `load` a
+`.nex` (or write code and set `pc` and `sp`), set breakpoints, then `continue`.
+
+- **Breakpoints.** The stub keeps none of its own. OverSpec has it change the byte at each breakpoint before a
+  run and puts the bytes back when the target stops, so memory you read while it is stopped is the program's
+  own. A breakpoint must be at an instruction's first byte, in RAM. A run that begins on a breakpoint is stepped
+  off it first.
+- **Steps.** A step is a run to wherever the instruction can go next, worked out from the instruction, so it
+  cannot stop in ROM: a call or restart into ROM runs to its end, `RST $08` is taken to be an esxDOS call, which
+  returns past the byte after it, and a conditional jump back to itself (`DJNZ $`) runs until it falls through.
+- **Loading.** `load` sends the program's banks and sets the memory map, full speed, SP and PC as the `.nex` loader
+  does. It does not send the file's loading screen, palette or Copper program, and it refuses a program that reads
+  on from its own file as it runs, which only a start from the card can give it.
+- **Pausing.** While the program runs, the stub interrupts it once a frame, with an NMI from a Copper list, to
+  listen for a pause. `pause` then stops the program wherever it is, and the answer gives the address its
+  registers hold. A program that sets up its own Copper list replaces the stub's, and `pause` has no effect until
+  you press the NMI button. The once-a-frame interruption also shows up in timing measurements.
+- **Coming back.** After `detach` the stub keeps the program and its registers, so you can attach again and carry
+  on. Power-cycle the Next when you have finished: the program you loaded has replaced what was in memory.
+- If the line is lost while the target runs, breakpoint bytes may still be in its memory: `status` says so, and
+  loading the program again clears them.
+
+These notes were checked against dezogif_ng 2.2.1 (DZRP 2.1) on a real Next, with a C program built by z88dk:
+breakpoints, steps by instruction and by source line, the call stack, C variables, run and pause.
+
+Another OverSpec or an emulator that keeps breakpoints itself is given them as they are set, and can stop anywhere.
 
 ## Numbers and expressions
 
@@ -617,12 +951,16 @@ An options file beside a game cannot set any option that opens a port or writes 
 | `--headless`, `--scenario FILE` | Run with no display; run a scenario |
 | `--data-dir FOLDER` | Use FOLDER for settings and saves; required with `--headless` |
 | `--state FILE.sav` | Open the named game as that save left it, paused |
+| `--cold` | Start every game from its beginning; resume points are neither read nor written |
 | `--control tcp:PORT` | Accept a test harness's `save`, `load`, `pause` and `resume` commands |
 | `--exit-opcode` | Exit at DD 00, with A as the exit status |
 | `--profile FILE`, `--history FILE` | Write a Next program's time at each address, or its last 4,096 instructions |
 | `--sound-export PREFIX`, `--sound-log FILE` | Write a Next program's sound as files, or its last sound writes |
 | `--nex-info FILE` | Print a `.nex` file's header |
 | `--record-rzx FILE` | Record an RZX replay of the named Spectrum game |
+| `--record-next-replay FILE` | Record a Next replay of the named Next game, checked as OverSpec exits |
+| `--patch-options LIST` | Answer the named `.nxc` patch's menu: the game is built as chosen and starts with no menu |
+| `--card-add PATH`, `--card-folder FOLDER` | Put a file or folder on NextZXOS's SD card as it boots (`/HOME` unless a folder is given) |
 | `--next-core VERSION`, `--next-board ISSUE` | The Next's core (`3.03.03` or `3.02.05`) and board (`2` or `5`) |
 | `--show`, `--hide`, `--mute`, `--page`, `--native` | The Developer view |
 | `--uart-esp`, `--uart-pi`, `--uart-joy-left`, `--uart-joy-right` | Connect the Next's UARTs |

@@ -1,5 +1,67 @@
 # OverSpec changes
 
+## 0.8.20261201
+
+AlpineNext runs on the emulated Raspberry Pi, with its SPI link to the Next.
+Games started through NextZXOS are ready much sooner, and an SD card image
+can be opened like a game. 149 NexClash patches come with OverSpec, and each
+finds your copy of its game anywhere in your games folder.
+
+Saves and resume points from 0.8.20261129 remain compatible.
+
+### Spectrum Next
+
+- **AlpineNext on the Raspberry Pi.** The emulated Pi boots AlpineNext from
+  its official card image, with its SPI link to the Next. Pi speed on the Pi
+  page, or `--pi-speed`, holds the Next and the Pi to a real Pi Zero's pace.
+- **Faster start through NextZXOS.** A game started through NextZXOS is
+  ready as soon as its program begins. Bubble Bobble starts in 12 seconds
+  where it took 54.
+- **Open an SD card image directly.** Opening a card image, or dropping one
+  on the window, boots NextZXOS from it. The card chosen in the settings is
+  left as it was.
+- **Boot ROM from the FPGA core.** The boot ROM chooser accepts the core's
+  `bootrom.vhd` file.
+- **Sound and frame timing.** The Next's sound chips run from the Next's own
+  1.75 MHz clock, and its frame rate is 49.36 Hz with the +3's timing.
+- **Faster writes to the SD card.** NextZXOS no longer waits for a timeout
+  after each sector it writes.
+- **Joypad buttons.** A Next joypad's A, B, C and Start buttons are on the
+  comma, full stop, slash and backslash keys, and a controller's Start is
+  the pad's Start.
+- **A patch's own menu.** A NexClash patch whose build has no room for its
+  menu shows the menu first, then starts the game as chosen. The choice is
+  kept for next time. Patches for R-Type 1.1 and 1.2 open, known bad dumps
+  are refused with the patch's own message, and a colours option that
+  starts switched on is shown that way.
+
+### NexClash patches
+
+- **149 patches.** The patches that come with OverSpec are now the 149
+  published for 147 games, each in its current version.
+- **Your copy of the game, wherever it is.** A patch plays from your own copy
+  of its game anywhere in your games folder, under any name. It no longer has
+  to sit beside the patch.
+- **Play says what a patch needs.** With no copy of the game, Play names the
+  file the patch was made for and lets you choose it. Before, it showed one
+  line at the bottom of the window.
+
+### Library
+
+- **Search from the keyboard.** The / key that opens Search is no longer
+  typed into the search box the first time it is pressed.
+
+### For programmers
+
+- **Record and render Next replays.** `--record-next-replay FILE` records a
+  Next game from start-up. `overspec-next-preview FILE --render SOUND.wav`
+  renders a replay as frames and sound for a video.
+- **Answer a patch's menu on the command line.** `--patch-options LIST`
+  builds a patch with the named options switched on.
+- **`--cold`** starts a game from its beginning, with no resume point read
+  or written.
+- **Guides.** The user guide and the developer guide are rewritten.
+
 ## 0.8.20261129
 
 OverSpec now emulates Spectrum Next core 3.03.03, including its blitter, and
