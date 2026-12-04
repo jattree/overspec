@@ -11,6 +11,7 @@ file.
 - [The library](#the-library)
 - [Playing a game](#playing-a-game)
 - [Saved positions and rewind](#saved-positions-and-rewind)
+- [Marking a moment](#marking-a-moment)
 - [Replays](#replays)
 - [Picture and sound](#picture-and-sound)
 - [Versions of a game](#versions-of-a-game)
@@ -26,9 +27,10 @@ file.
 
 | Task | Where |
 |---|---|
-| Rewind a few seconds | F6, or Rewind 5 seconds in the game's menu |
+| Rewind, and step back frame by frame | F6, or Rewind 5 seconds in the game's menu |
 | Fast forward | Hold the key below Escape |
 | Save and restore a position | F5 and F9 |
+| Mark a moment to look at later | Insert (⌘D on a Mac), see [Marking a moment](#marking-a-moment) |
 | Continue where you left off | Player settings, Resume games |
 | The Spectrum's keyboard on screen | F3 |
 | Joystick and keys | F4, or Controls in the game's menu |
@@ -39,6 +41,7 @@ file.
 | AlpineNext (the Next's Raspberry Pi) and WiFi | More, Settings, NextZXOS, Pi and WiFi |
 | Copper, DMA and sprite marks, layers, sound sources | Picture & sound, Developer view (Next games) |
 | Where a pixel's colour came from | Developer view, Pixel inspector |
+| A character's poses as one picture | Developer view, Animation sheet |
 | The Next's full 640 × 256 picture | Developer view, Picture: whole display |
 | The debugger | F12 in a Spectrum or Next game |
 | Options kept in a file | `overspec.ini`, see [Options and the command line](#options-and-the-command-line) |
@@ -114,13 +117,14 @@ OverSpec uses its own file browser.
 | F3 | The Spectrum's keyboard on screen |
 | F4 | Controls |
 | F5 | Save a position |
-| F6 | Rewind |
+| F6 | [Rewind](#saved-positions-and-rewind), and look back frame by frame |
 | The key below Escape (held) | Fast forward |
 | F7, F8 | The Next's [NMI and Drive buttons](#the-nmi-and-drive-buttons) (Next games started through NextZXOS) |
 | F9 | Restore the saved position |
 | F10 | Pause or resume |
 | F11 | Full screen |
 | F12 | The debugger (Spectrum and Next games) |
+| Insert (⌘D on a Mac) | [Mark this moment](#marking-a-moment) (controller: Share, Capture or the touchpad) |
 
 The arrow keys work the joystick, and Tab or right Alt fires. Shift is Caps Shift
 and Ctrl is Symbol Shift. Controls chooses the joystick: Kempston, Cursor, Sinclair
@@ -144,7 +148,31 @@ F5 saves a position and F9 restores it. Each game has one saved position, and
 saving again replaces it. A Next game started through NextZXOS keeps a separate
 saved position from the same game started with Fast start.
 
-F6 rewinds a few seconds. Press it again to go further back.
+F6 rewinds: the game stops and shows how it was five seconds ago, with a bar
+under the picture. From there you can look at any frame of the last 20 seconds
+or so:
+
+| Key | In the rewind bar |
+|---|---|
+| Left, Right | A frame back or on; hold to keep going |
+| Shift with Left or Right | A second back or on |
+| F6 | Five seconds further back |
+| Home, End | As far back as it goes; the newest frame |
+| Enter or F10 | Play from here: the game goes on from this frame, and what came after it is gone |
+| Escape or Backspace | Back to live: the game as it was when you pressed F6, nothing lost |
+
+With a controller, the pad steps a frame, the shoulder buttons a second, A plays
+from here and B goes back to live. Rewind 5 seconds in the game's menu opens the
+bar too.
+
+Every frame is the one that was shown, made again from the keys and joystick
+you gave it then, so a moment that went by too fast to see (what hit you, a
+frame that flickered) can be looked at frame by frame. With the pixel inspector
+on (Developer view), it describes the frame shown, and who wrote each byte as it
+stood then. While you watch a replay, or while the debugger is open, F6 rewinds
+five seconds and plays on, as before; the debugger does not open while you look
+back. A mark's lead-up being played (below) waits too: back at live it goes on to
+the marked frame, and playing from an earlier frame ends it.
 
 Hold the key below Escape, left of 1, to fast forward: the game runs as fast as your computer allows, without
 sound, until you let go. The game plays exactly as it would at normal speed, only sooner. Fast forward is off during
@@ -173,6 +201,34 @@ Restoring a position, rewinding and resuming all put back the same things:
 
 A Next game started with Fast start keeps its own files in `files/` in your data
 folder; the game's original files are never changed.
+
+## Marking a moment
+
+Seen something odd while playing? Press Insert (⌘D on a Mac; on a controller, the
+Share or Capture button, or a PlayStation pad's touchpad) and play on. The game does
+not stop: OverSpec keeps the moment in a folder of its own in `marks/` in your data
+folder, and says where in the corner.
+
+| File | What it holds |
+|---|---|
+| `marked.png` | The frame on the screen |
+| `strip.png` | The eleven frames before it, every fifth (about a second), and the marked frame last, read left to right, row by row |
+| `mark.txt` | The game, its file and the file's SHA-256 checksum, a NexClash patch's menu choices and the trainers on, the machine, OverSpec's version, the frame and how long the game had run, and a Notes line for what you saw |
+| `marked.sav` | The machine at that frame |
+| `lead-up.sav` | The machine three or four seconds before, with the keys, joysticks and Next mouse of every frame after |
+
+Drop `lead-up.sav` on OverSpec while the same game runs, and those seconds play again
+exactly as they went, and stop on the marked frame; F10 plays on from there. Each
+frame's picture is checked against the one kept. If something reached the machine
+that a mark does not keep (the other player online, AlpineNext, WiFi, a UART), the
+replay stops where it first differs and says so. Drop `marked.sav` to go straight to
+the frame. With the game named on the command line, `--state` opens either, except
+for a Next game started through NextZXOS: drop the file on it instead.
+
+A mark can be made once the game has started, and not while the debugger has it
+stopped part way through a frame. A patch whose menu is inside the game makes its
+choices there, where OverSpec cannot see them: `mark.txt` then lists only the
+trainers that are on.
 
 ## Replays
 
@@ -556,11 +612,38 @@ sound. Nothing in it changes the game or what is saved.
   Layer 2 or of the screen it was drawn from. It describes the frame as it was
   drawn, so it is exact for split screens and Copper effects, and it works
   while the game is paused. The game runs a little slower while it is on.
+  While it is on, OverSpec also keeps who last wrote every byte of memory,
+  sprite pattern, palette entry and sprite attribute, and the card says it
+  for the layer shown: the frame, whether the CPU, the Copper or the DMA
+  wrote it, and the instruction that did and its page. For a copy (LDIR and
+  the other block moves, OTIR, or the DMA) it gives the place the byte was
+  copied from, then the write that first brought it in: the game's file and
+  the byte in it, even when NextZXOS read the file from the SD card, or the
+  routine that made the byte. Turn the inspector on before you start the
+  game, or start OverSpec with `--inspect`: a game then starts from its
+  beginning, not where you left it nor from a kept NextZXOS start, so its
+  loading is seen.
 - **Save graphics as PNG**: the sprite patterns (as 8-bit and as 4-bit
   patterns), the tile shapes and the Layer 2 picture, each saved as a PNG in
   the pictures folder. Each pixel is a palette entry and the palette is the
   game's own, with its transparent colour, so a paint program opens them as
   the game's own graphics.
+- **Animation sheet**: every pose a character takes, once, as a picture. With
+  the pixel inspector on, click one of the character's sprites in the picture:
+  it and the sprites it is built from (its anchor and the sprites relative to
+  it) are outlined, and clicking another adds that one's too, so a character
+  made of separate sprites can be chosen whole; clicking a chosen one again
+  leaves it out. Choose **Animation sheet: record** and play. Each frame, the
+  chosen sprites are taken as they were drawn, in the colours shown, and each
+  pose that differs from those before is kept, with the frame it was first
+  seen: a flash or a palette change is a pose of its own even when the
+  sprite's pattern is the same. The poses are lined up by where the first
+  chosen sprite was drawn, so a walk cycle stands on one line wherever the
+  character walked, and a sprite that moves away from the others makes a
+  pose of its own. Choose the row again to save the sheet in the pictures
+  folder, the poses in rows of eight, each with its first frame under it.
+  A click on a sprite while the inspector is on chooses it and is not given
+  to the game's mouse; a click elsewhere is.
 
 ## Troubleshooting
 
@@ -576,6 +659,8 @@ sound. Nothing in it changes the game or what is saved.
 | A Beta disk game doesn't start | Put `trdos.rom` in your games folder, or give it with `--trdos` |
 
 ## For programmers
+
+In a Next game, right-click a pixel with the inspector on to set a breakpoint on the code that wrote it. In F12, G shows RAM as pixels, H opens the profiler, and U steps back one instruction within the frame.
 
 OverSpec is a development platform as well as a player. Press F12 in a Spectrum or
 Next game for the debugger, which shows your program's source when sjasmplus's

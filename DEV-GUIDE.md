@@ -408,8 +408,18 @@ The **Developer view** (Picture & sound, Developer view) marks where the Copper 
 occurred and where each sprite is; hides layers and mutes sound sources; and shows the palettes, sprite patterns,
 tile shapes, every NextREG and the sound state in place of the picture. The user guide has
 [the details](USER-GUIDE.md#the-developer-view). Its pixel inspector describes where each pixel's colour came from,
-and Save graphics as PNG writes the sprite patterns, tile shapes and Layer 2 picture as PNGs of palette entries.
+Save graphics as PNG writes the sprite patterns, tile shapes and Layer 2 picture as PNGs of palette entries, and
+Animation sheet keeps each pose of the sprites clicked while the inspector is on as one picture.
 `--show`, `--hide`, `--mute`, `--page`, `--native` and `--inspect` set it from the command line.
+
+In the local Next debugger (F12), these controls work on the machine you are running.
+
+| Control | What it does |
+|---|---|
+| Right-click a game pixel with the inspector on | Choose the pattern, attribute, screen byte or palette entry whose CPU writer you want to break on. The breakpoint uses the recorded PC and RAM page. An agent can list the same choices with `writer_break {"x":65,"y":56}` and set one with `"choice":1`. Pause first when inspecting a moving object. |
+| G | Browse the 224 CPU-addressable RAM pages as pixels. J accepts a hexadecimal page and offset such as `04:1000`. Left and Right move one byte, Up and Down one row, and Page Up and Page Down one 8K page. The brackets change bytes per row, V cycles 1, 4 and 8 bits per pixel, Z changes zoom and K changes palette. |
+| H | Open the instruction profiler. C runs the program and P stops it to refresh the list. Click a hotspot to read the code in the physical page it executed from, even after the program has paged it out. H returns to the list, then to the code view. |
+| U | Undo one executed instruction at a debugger stop. U can be repeated within the current video frame. An agent can do the same with `reverse_step`. The debugger records while attached. An edit, input change or access to external storage starts a new history. Replay recording, PSG export and connected Pi or serial devices limit when a step is available. |
 
 For Next programs:
 
@@ -784,10 +794,43 @@ as well as `remove: 1`. Logging watches and stopping watches can be set together
 picture `screenshot` returns at scale 1. It gives the colour shown, the layer it came from and the layer order, then
 each layer at that pixel with its colour and palette entry: the sprite, its pattern and the pixel within it; Layer 2's
 byte as a page and offset; the tile, its attribute, its map entry and its shape; and the ULA's byte, bit and attribute.
-The first call turns the inspector on and runs one frame to fill it. The inspector records every pixel as the frame
+The first call turns the inspector on and runs one frame to fill it (while rewound, the frame shown is made again
+instead, and live stays there to go back to). The inspector records every pixel as the frame
 is drawn, with the registers as they were at that moment, so split screens and Copper effects are described exactly,
 and later calls answer at once, even while the game is paused or stopped in the debugger. It costs some speed until
 `inspect: 0` turns it off. The Developer view's Pixel inspector shows the same for the pixel under the pointer.
+`pixel` also says who wrote each layer's bytes, as `wrote` does: the sprite's pattern byte and its attribute 3, Layer
+2's byte, the tile map entry and shape byte, the ULA's byte and attribute, and each palette entry.
+
+`mark` marks the frame, as the player's Insert key does: a folder in the data folder's `marks` with `marked.png`,
+`strip.png` (the eleven frames before it, every fifth), `mark.txt` (the game, its file's SHA-256, a patch's choices,
+the machine, the version and the frame), `marked.sav`, and `lead-up.sav`: the machine three or four seconds before,
+followed by what the machine was given on each frame after (the keys by rows, both joysticks, the Next mouse's moves
+and buttons) and a hash of each frame's picture. The answer is the folder and the text. `load_state` of a lead-up says
+how many frames it holds; the frames run after it are given those inputs, each picture is checked, and the run ends,
+paused, on the marked frame, or on the first frame whose picture differs. A lead-up is an ordinary save with its frames
+after it, so an older OverSpec refuses it as damaged. `--state` plays one too.
+
+`wrote` tells who last wrote a byte of a Next and where its value came from. While the inspector is on, OverSpec keeps
+the last write to every byte of RAM (and of the DivMMC's memory on a machine started through NextZXOS), every sprite
+pattern byte, every palette entry and every sprite attribute byte. Ask with `address` (as paged now) or `page` and
+`offset`, `pattern` (0 to 16383), `palette` (0 to 7, numbered as NR $43 numbers them) and `entry`, or `sprite` and
+`byte` (attribute 0 to 4; 3, the one holding the pattern, by default), with `length` for a run of up to 256. Each answer
+gives the frame as `status` counts it and the T state in it, then who wrote: the CPU and the address and page of the
+instruction, the Copper and its instruction number, the DMA and the instruction that started it, OverSpec's NEX
+loader, esxDOS reading a file for the program, or a debugger. A copy names its source: RAM copied by LDI, LDIR and
+their relations, OTIR, OUTINB or the DMA, with the page and offset; a port read by INI or the DMA; a byte of the SD
+card, with the card's file and the place in it; or a file, with the place in it. A copy is followed by the write that
+first brought the byte in, so a pattern the DMA copied from a buffer names the file NextZXOS read it from, or the
+routine that made it. Writes during a start through NextZXOS are marked as the start's. A byte written from a
+register (`LD (HL),A` after `LD A,(DE)`) counts as made by that write: copies are followed, registers are not. Writes
+are kept from the moment the inspector comes on: `--inspect` keeps them from the first frame, and while they are kept
+a game starts from its beginning rather than from a resume point or a kept NextZXOS start. Asked while the inspector
+is off, `wrote` turns it on and says so. A state loaded forgets what was kept. A rewind puts the record back as it was
+at the point it goes back to: each rewind point keeps the entries as they were before their first change after it,
+so a byte written before the point and again since says who wrote it first. That history is at most about 3 million
+entries (some 130 MB); past that the oldest points' go first, and `wrote` says a byte with nothing kept may have
+been given up for room.
 
 `export` writes a Next's graphics to `path` as a PNG in which each pixel is a palette entry, with the palette the game
 displays them in and its transparent entries: `what: sprites` for the 64 8-bit patterns (`bits: 4` for the 128 4-bit
@@ -795,6 +838,30 @@ ones), `tiles` for the shapes NR $6F points to (256 or 512, or `count`), or `lay
 bank unless `bank` is given, at NR $70's resolution). `offset` adds a palette offset to the patterns' or tiles' entries,
 and `second` chooses the first or second palette. The Developer view's Save graphics as PNG writes all of them to the
 pictures folder.
+
+`rewind` looks back as F6 does, by the frame: the game stops and shows an earlier frame, made again from the rewind
+points and what the machine was given on each frame since (about 24 seconds back). `frames` is how many frames
+before live, `step` moves on (positive) or back from the frame shown, and with neither it goes five seconds back,
+or five further. Each frame's picture is checked against the one shown at the time: a frame that comes out
+otherwise (a network, a Pi or a UART gave the machine something the log does not keep) is said, and stepping stops
+there. `screenshot`, `pixel`, `wrote` and the other tools that read the machine describe the frame shown; what
+`wrote` says was written is what had been by then. With the inspector on, each frame is made from a rewind point,
+where the record can be put back, so a step back takes longer. `live` goes back to live as the machine was, and the
+inspector describes the live frame as it was drawn, split screens included; `play`
+plays on from the frame shown and gives up the frames after it, paused or running as before, and running frames plays
+on from it too. A lead-up being played (`mark`) waits while rewound: `live` goes on with it, `play` ends it. No
+debugger attaches while rewound (`break`, DeZog, ZRCP and F12 are refused until `live` or `play`).
+
+`animation` makes a contact sheet of a character's poses. `sprite` chooses a sprite and its group (its anchor and the
+sprites relative to it); `sprites` a list of numbers, for a character made of separate anchors. Recording starts at
+once and the inspector is turned on: each frame run after it (`run`, `keys`, `joystick`), the chosen sprites' pixels
+are taken as the frame drew them, in their final colours, and a pose that differs from every one kept is kept, with
+its first frame as `status` counts it. A pose is placed by where the first chosen sprite was drawn in the frame, so
+poses of a moving character line up, the same pose seen elsewhere on the screen is the same pose, and the same pixels
+placed differently from that sprite (one moved from its anchor) are a pose of their own. `path` then writes the sheet
+as a PNG (the poses in rows of eight, at three, two or one times their size, no more than 2,048 pixels either way,
+each with its first frame under it) and
+answers with each pose's first frame and how many frames it was shown. Up to 256 poses and 3,000 frames are kept.
 
 ### Looking into another machine
 

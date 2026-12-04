@@ -1,5 +1,42 @@
 # OverSpec changes
 
+## 0.8.20261205
+
+Rewind by the frame, marked moments, and who wrote every byte a Next draws.
+
+Saves and resume points from 0.8.20261204 remain compatible.
+
+- **Rewind, frame by frame.** F6 now stops the game and shows it five seconds
+  ago, with a bar under the picture, and keeps the game as it was. Left and
+  Right step a frame (hold to keep going), Shift a second, F6 five seconds
+  further, Home and End the oldest and newest frames, about 20 seconds back.
+  Enter or F10 plays on from the frame shown; Escape or Backspace goes back to
+  live with nothing lost. Every frame is the one that was shown, made again
+  from what you pressed then. A controller steps with the pad and shoulders,
+  A plays from here and B goes back. Rewind 5 seconds in the game's menu opens
+  it too.
+- **Mark a moment.** Insert (Command-D on a Mac; a controller's Share, Capture
+  or touchpad button) keeps the moment without stopping the game, in the data
+  folder's `marks`: the picture, a strip of the frames before it, a text of
+  the game, its checksum, a patch's choices and the frame, the machine then,
+  and its lead-up. Dropping the lead-up on OverSpec plays the seconds before
+  the mark again, exactly, and stops on it.
+
+### For programmers
+
+- **Who wrote it.** With the Next's pixel inspector on, each pixel also says
+  who last wrote the bytes behind it, its sprite attribute and its palette
+  entry: the frame and T state, and the instruction and its RAM page, the
+  Copper, the DMA and the instruction that started it, the NEX loader or
+  esxDOS. A copy keeps where its byte came from: RAM, a ROM, a port, the SD
+  card (with the file and place in it) or a file. Rewound, it describes the
+  frame shown. The MCP server's `wrote` tool asks about any byte.
+- **Animation sheet.** Click sprites with the inspector on, then choose
+  Animation sheet in the Developer view and play: every distinct pose is
+  kept once, in the colours shown and lined up, and saved as one PNG with the
+  frame each was first seen. The MCP server's `animation` tool does the same.
+- **Over MCP:** `mark` and `rewind` do what Insert and F6 do.
+
 ## 0.8.20261204
 
 For Next programmers: a pixel inspector, graphics saved as PNG files, memory
