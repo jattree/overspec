@@ -660,7 +660,7 @@ sound. Nothing in it changes the game or what is saved.
 
 ## For programmers
 
-In a Next game, right-click a pixel with the inspector on to set a breakpoint on the code that wrote it. In F12, G shows RAM as pixels, H opens the profiler, and U steps back one instruction within the frame.
+In a Next game, right-click a pixel with the inspector on to set a breakpoint on the code that wrote it. Under **Other layers at this pixel**, you can choose the original ULA bitmap or attribute writer behind an enhanced sprite. In F12, G shows RAM as pixels, H opens the profiler, and U steps back one instruction within the frame.
 
 OverSpec is a development platform as well as a player. Press F12 in a Spectrum or
 Next game for the debugger, which shows your program's source when sjasmplus's

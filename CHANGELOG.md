@@ -1,5 +1,17 @@
 # OverSpec changes
 
+## 0.8.20261206
+
+Who wrote a mirrored or rotated tile's pixel, put right.
+
+Saves and resume points from 0.8.20261205 remain compatible.
+
+### For programmers
+
+- **Who wrote it** names the right shape byte for a pixel of a mirrored or
+  rotated tile. It named the byte at the same place in the tile as drawn
+  unturned.
+
 ## 0.8.20261205
 
 Rewind by the frame, marked moments, and who wrote every byte a Next draws.
