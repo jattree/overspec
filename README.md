@@ -34,15 +34,16 @@ Get it from the [Releases page](https://github.com/jattree/overspec/releases/lat
 | Mac, Apple Silicon (macOS 13 or later) | `overspec-…-macos-arm64.dmg` | Open it and drag OverSpec to Applications. |
 | Mac, Intel (macOS 13 or later) | `overspec-…-macos-x86_64.dmg` | Open it and drag OverSpec to Applications. |
 
-**The newest version is 0.8.20261206.** It puts right which byte the Next's pixel inspector says was written for a
-pixel of a mirrored or rotated tile. Saved positions from 0.8.20261205 carry over. In 0.8.20261205, F6 began rewinding
-frame by frame: the game stops, and any frame of the last 20 seconds or so can be looked at, then played on from or
-left for live again with nothing lost; and Insert marks a moment without stopping the game, keeping its picture, the
-machine and the seconds before it to play again. In 0.8.20261203, every tape could be put on one Spectrum model for a
-whole run, from the command line or from the `.ini` beside a game. In 0.8.20261201, AlpineNext came to the emulated
-Raspberry Pi, over its SPI link to the Next; a game started through NextZXOS became ready much sooner; an SD card
-image opens like a game; and 149 NexClash patches come with OverSpec, each finding your own copy of its game anywhere
-in your games folder. The [changelog](CHANGELOG.md) has every version.
+**The newest version is 0.8.20261207.** Next games take less of the computer's time (Warhawk under a third of what it
+took), and there is a tool for people patching Next games, described in the [changelog](CHANGELOG.md). Saved positions
+from 0.8.20261206 carry over. In 0.8.20261205, F6 began rewinding frame by frame: the game stops, and any frame of the
+last 20 seconds or so can be looked at, then played on from or left for live again with nothing lost; and Insert marks
+a moment without stopping the game, keeping its picture, the machine and the seconds before it to play again. In
+0.8.20261203, every tape could be put on one Spectrum model for a whole run, from the command line or from the `.ini`
+beside a game. In 0.8.20261201, AlpineNext came to the emulated Raspberry Pi, over its SPI link to the Next; a game
+started through NextZXOS became ready much sooner; an SD card image opens like a game; and 149 NexClash patches come
+with OverSpec, each finding your own copy of its game anywhere in your games folder. The [changelog](CHANGELOG.md) has
+every version.
 
 - **Windows:** the setup program and the programs it installs are code signed. SmartScreen can still show a notice
   for a download few people have run yet: choose "More info", then "Run anyway".

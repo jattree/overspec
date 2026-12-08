@@ -1,5 +1,31 @@
 # OverSpec changes
 
+## 0.8.20261207
+
+Campaigns: a patched Next game checked against the original's own play.
+Next games take less of the computer's time.
+
+Saves and resume points from 0.8.20261206 remain compatible.
+
+- **Faster Next games.** A loop that waits for a raster line, or for a byte
+  in memory that an interrupt clears, now runs straight to the next event
+  that can end it, with the same picture, sound and machine state at every
+  frame. Without the speed limit, Warhawk runs about 3.5 times as fast and
+  Angry Bloaters about 1.5 times. Other Next games gain 10 to 30 percent
+  from less work between instructions and a quicker layer mix.
+
+### For programmers
+
+- **Campaigns.** `tools/campaign_runner.py`, which comes with OverSpec and
+  needs Python 3.9 or later, records the inputs a classic RZX replay reads at
+  the original game's input routine and feeds them, in order, to the patched
+  Next game when it polls. Rules on the patched game's code say where it must
+  get to and what it must never meet. The first time each is met, OverSpec
+  keeps the picture and a lead-up that plays to that frame again, with a
+  gallery and a report saying pass or fail, and where an input no longer
+  matched. Over MCP the tool is `campaign_slice`, and `load` takes
+  `paused: true` to start a game before its first frame.
+
 ## 0.8.20261206
 
 Who wrote a mirrored or rotated tile's pixel, put right.

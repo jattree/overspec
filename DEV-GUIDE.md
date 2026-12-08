@@ -393,6 +393,34 @@ A game returns to where it was last left, from the resume point in the data fold
 display too. A test or a measurement that uses a data folder again should give `--cold`: every game of the run then
 starts from its beginning, and resume points are neither read nor written.
 
+### Replay-driven campaigns
+
+A patch can move the frame on which a game polls its controls. A campaign records the ports and values returned at the original game's input routine, then supplies them in order when the enhanced game polls. The source and target can use different addresses. A changed port or a missing input produces a failing verdict with the read number, PC and port. Separate rules check that the game also reaches the expected places.
+
+The runner needs Python 3.9 or later. It comes with OverSpec, in its `tools` folder (on a Mac, `OverSpec.app/Contents/Resources/tools`), and is `review-tools/campaign_runner.py` in a source checkout. It drives the OverSpec it came with; `--overspec PATH`, given before the command, names another. This example takes the controls from a classic NARC RZX and runs the enhanced build. Place a copy of the supplied `narc.json` (in the `campaign` folder beside the runner) beside the game, the symbols and the trace. File paths in the manifest are relative to it. The output folder must be new.
+
+```sh
+python3 review-tools/campaign_runner.py record narc.rzx inputs.bin --read-pc '$9c33' --read-pc '$9c34'
+python3 review-tools/campaign_runner.py run narc.json campaign-results
+python3 review-tools/campaign_runner.py review campaign-results/sector-0/lead-up.json
+```
+
+The reader PC is the PC **after decoding the IN instruction**, while the port is being read. Each input record holds the port's low byte, its high byte, then the value. Recording uses a cold, paused RZX and checks that playback reached its end. The target manifest's `startup` steps go through the game's real menus. The first matching read after startup takes record zero. This works for conversions that keep the original sequence of reads. The frame budget catches a game that stops polling. Extra reads fail unless the manifest explicitly requests `allow_eof`, in which case the report counts how many read the live port after the trace ended.
+
+A rule names an instruction with `pc` (an address or symbol) and optionally its 8K `page`. The `when`, `key` and named `fields` expressions use the debugger's registers, memory, symbols and NextREGs. The values are measured just before the instruction. `input_offset` counts matched reads and `input_done` tests whether all have been consumed. With `data_page`, expression reads at addresses below $2000 use that physical 8K page. This can read a renderer's variables while the original game has a different page mapped there.
+
+```json
+{"name":"missing-pose","pc":"actor.find","page":24,"when":"b[hl] == $ff",
+ "key":"b[nativebank] * 65536 + w[nativeptr]",
+ "fields":{"bank":"b[nativebank]","address":"w[nativeptr]"},"expect_keys":[]}
+```
+
+Every match counts. The first appearance of each key saves the completed frame, with an optional `delay` in frames for scenery that takes time to draw. `labels` names the keys in the gallery. `capture: false` counts without writing pictures. `expect_keys` requires exactly that set of keys and `expect_hits` checks the total. A `finish: true` rule must be reached within `max_frames`, then `tail_frames` can let the ending draw. A failed artwork assertion still collects the later sectors. `report.json` holds the verdict, counts and event details. `gallery.html` shows the pictures.
+
+Each captured event has a normal OverSpec checkpoint, its short input stream and a `lead-up.json` scenario. The bundle uses the same game file and any symbol file named by the scenario. The `review` command plays the lead-up in the window, checks the captured picture and leaves the machine paused. For an unattended check, run `overspec --headless --cold --data-dir test-data --scenario lead-up.json`. Both use the saved picture's hash. Captures use the Next's whole display once two frames are available from the checkpoint.
+
+Agents can use the same `campaign_slice` MCP tool directly. Load with `paused: true` to start before the first frame. Give `frames` (1–300), `read_pcs`, the trace `path` and a record `offset`, or use `record: true` during classic RZX playback. Inspection without an input trace needs only the rules and frame count. A rule's optional `seen` object maps previously seen decimal keys to their counts. A new key returns at the end of that frame. The reply contains frames advanced, next input offset, per-rule hit counts and the first observations. The machine stays paused between calls.
+
 ### Other test tools
 
 - `--record-rzx FILE` with `--headless` and a scenario records what the scenario plays as an RZX replay (Spectrum
