@@ -2,6 +2,8 @@
   <img src="assets/readme/hero.svg" width="100%" alt="OverSpec, your Spectrum universe: classic Spectrum games, colour editions and Spectrum Next games, picked from one library and played from the sofa. For Windows, Linux and Mac.">
 </p>
 
+<p align="center"><a href="https://ko-fi.com/jonoverdoesit"><img src="https://img.shields.io/badge/Support%20JonOverDoesIt-Ko--fi-FF5E5B?logo=kofi&logoColor=white" alt="Support JonOverDoesIt on Ko-fi"></a></p>
+
 <p align="center">
   <a href="https://github.com/jattree/overspec/releases/latest"><b>Download</b></a>
   &nbsp;·&nbsp; <a href="USER-GUIDE.md">User guide</a>
